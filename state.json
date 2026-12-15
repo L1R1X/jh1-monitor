@@ -68790,6 +68790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh163638463": {
+      "uid": "jh163638463",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #30 和からし(マット)",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=163638463",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh163638434": {
       "uid": "jh163638434",
       "name": "ロデオクラフト ノア NOA Jr 1.4g #3 Any キャメル",
@@ -71855,6 +71865,16 @@
       "name": "ロデオクラフト ノア NOA-B 2.6g #25 ミルクココア（マット）",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=158482828",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh158482808": {
+      "uid": "jh158482808",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #24 ダークオリーブ（マット）",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158482808",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -79975,6 +79995,16 @@
       "name": "ロデオクラフト ノア NOA-B 2.6g #38 透過チャート",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=150855596",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh150855584": {
+      "uid": "jh150855584",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #20 白龍",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=150855584",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101361,5 +101391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T02:34:47.502420+03:00"
+  "last_check": "2026-12-16T02:45:05.467939+03:00"
 }
