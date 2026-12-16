@@ -5840,16 +5840,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161129": {
-      "uid": "jh193161129",
-      "name": "ALFRED クリアアルフ 0.8g #T-05 撒き餌クリアベージュ",
-      "price": "805 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161129",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161101": {
       "uid": "jh193161101",
       "name": "ALFRED クリアアルフ 0.8g #T-02 フロッグクリアオリーブ",
@@ -5865,16 +5855,6 @@
       "name": "ALFRED クリアアルフ 0.8g #T-01 マットクリアオリーブ",
       "price": "805 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193161087",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193161056": {
-      "uid": "jh193161056",
-      "name": "ALFRED クリアアルフ 0.5g #T-07 クリアピンク",
-      "price": "805 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161056",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -13200,6 +13180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190950432": {
+      "uid": "jh190950432",
+      "name": "なぶら家 accuracy アキュラシー0.6g #NO.81 金角",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190950432",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190950423": {
       "uid": "jh190950423",
       "name": "なぶら家 accuracy アキュラシー0.6g #NO.80 ウィード",
@@ -13795,6 +13785,16 @@
       "name": "ロデオクラフト ノア NOA 1.8g #14 蛍光イエロー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190934082",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190934076": {
+      "uid": "jh190934076",
+      "name": "ロデオクラフト ノア NOA 1.8g #13 ブラック",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190934076",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -53805,16 +53805,6 @@
       "name": "ノリーズ BOON 鱒玄人 ブーン 3.5g #018 オリーブグリーン",
       "price": "446 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=176474864",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh176474861": {
-      "uid": "jh176474861",
-      "name": "ノリーズ BOON 鱒玄人 ブーン 3.5g #017 カラシ",
-      "price": "446 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=176474861",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101101,5 +101091,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T14:54:32.675688+03:00"
+  "last_check": "2026-12-16T15:06:32.363719+03:00"
 }
