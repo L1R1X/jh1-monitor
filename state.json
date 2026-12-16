@@ -5640,16 +5640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193245381": {
-      "uid": "jh193245381",
-      "name": "ムカイ Wave-Mo ウェブモ 40HF #カラオリRG",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193245381",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193245364": {
       "uid": "jh193245364",
       "name": "ムカイ Wave-Mo ウェブモ 40HF #オリオリグロー",
@@ -70800,6 +70790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh158868531": {
+      "uid": "jh158868531",
+      "name": "FPBルアーズ ビーハート 2.8g #6 ハイドチャート",
+      "price": "540 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158868531",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh158868525": {
       "uid": "jh158868525",
       "name": "FPBルアーズ ビーハート 2.8g #5 青銀",
@@ -100731,5 +100731,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T23:14:21.613699+03:00"
+  "last_check": "2026-12-16T23:25:46.798772+03:00"
 }
