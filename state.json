@@ -26583,8 +26583,18 @@
     "jh188051907": {
       "uid": "jh188051907",
       "name": "TIMON PaniCra' DR #エンドパンプキン",
-      "price": "1,235 ¥(税込)",
+      "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188051907",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188051872": {
+      "uid": "jh188051872",
+      "name": "TIMON PaniCra' DR #ショボクレレッドグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051872",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101481,5 +101491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T05:24:25.165260+03:00"
+  "last_check": "2026-12-16T05:35:41.186213+03:00"
 }
