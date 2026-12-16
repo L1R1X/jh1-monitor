@@ -44400,26 +44400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180900518": {
-      "uid": "jh180900518",
-      "name": "なぶら家 CHIP チップ 0.4g #NO.21 悶絶コパー",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180900518",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180900489": {
-      "uid": "jh180900489",
-      "name": "なぶら家 Pridge プリッジ 0.8g #NO.68 富士蛍",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180900489",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180900487": {
       "uid": "jh180900487",
       "name": "なぶら家 Pridge プリッジ 0.8g #NO.67 悶絶ジル",
@@ -100701,5 +100681,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T02:34:44.599362+03:00"
+  "last_check": "2026-12-17T02:45:18.777100+03:00"
 }
