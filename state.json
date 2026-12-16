@@ -14390,16 +14390,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190927398": {
-      "uid": "jh190927398",
-      "name": "ノリーズ LOKI 鱒玄人 ロキ 1.2g #MK02 チャートライダー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190927398",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190913401": {
       "uid": "jh190913401",
       "name": "ロデオクラフト ノア NOAJr0.9g #96 2020井野カラー2",
@@ -16030,41 +16020,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190432043": {
-      "uid": "jh190432043",
-      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #8 えんまルーチェ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190432043",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190432040": {
-      "uid": "jh190432040",
-      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #6 Tボールチョコ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190432040",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190432035": {
       "uid": "jh190432035",
       "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #2 枝豆監督",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190432035",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190432028": {
-      "uid": "jh190432028",
-      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #1 桃色監督",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190432028",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -19755,16 +19715,6 @@
       "name": "TIMON ティーグラベル 1.4g #119 タッキーGペレット",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189659470",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189659431": {
-      "uid": "jh189659431",
-      "name": "TIMON ティーグラベル 1.4g #115 タッキーピンク",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189659431",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100791,5 +100741,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T22:05:44.355488+03:00"
+  "last_check": "2026-12-16T22:14:12.984714+03:00"
 }
