@@ -48760,16 +48760,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179281151": {
-      "uid": "jh179281151",
-      "name": "ユニチカ 強靭エステル 240m 1.5LB(0.25号)",
-      "price": "1,155 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179281151",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179206274": {
       "uid": "jh179206274",
       "name": "ムカイ POGO Smaller #LP4 BBスペシャル",
@@ -100801,5 +100791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T20:06:21.583553+03:00"
+  "last_check": "2026-12-16T20:15:39.647238+03:00"
 }
