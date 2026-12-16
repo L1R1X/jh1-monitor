@@ -1,5 +1,105 @@
 {
   "items": {
+    "jh195262102": {
+      "uid": "jh195262102",
+      "name": "パームス リトルダイナー グランデガノフ 31S #ラストホタル",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195262102",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261994": {
+      "uid": "jh195261994",
+      "name": "パームス リトルダイナー グランデガノフ 31S #ひのえ2",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261994",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261993": {
+      "uid": "jh195261993",
+      "name": "パームス リトルダイナー グランデガノフ 31S #黄身だけのオレンジ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261993",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261990": {
+      "uid": "jh195261990",
+      "name": "パームス リトルダイナー グランデガノフ 31S #かべるね",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261990",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261986": {
+      "uid": "jh195261986",
+      "name": "パームス リトルダイナー グランデガノフ 31S #隠しほたる",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261986",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261983": {
+      "uid": "jh195261983",
+      "name": "パームス リトルダイナー グランデガノフ 31S #ゴールデンドロップ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261983",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261981": {
+      "uid": "jh195261981",
+      "name": "パームス リトルダイナー グランデガノフ 31S #くっきぃ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261981",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261980": {
+      "uid": "jh195261980",
+      "name": "パームス リトルダイナー グランデガノフ 31S #クワトロスプラッシュ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261980",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261977": {
+      "uid": "jh195261977",
+      "name": "パームス リトルダイナー グランデガノフ 31S #マットピンク",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261977",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261971": {
+      "uid": "jh195261971",
+      "name": "パームス リトルダイナー グランデガノフ 31S #雪化粧",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261971",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195177380": {
       "uid": "jh195177380",
       "name": "ロブルアー バービーガール F #ギャラクシーペレット【1091】",
@@ -7317,16 +7417,6 @@
       "link": "https://fishing-shop-jh.com/?pid=192635401",
       "shop": "JH",
       "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192592497": {
-      "uid": "jh192592497",
-      "name": "ロブルアー/城峰オリカラ バービーガール F",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=192592497",
-      "shop": "JH",
-      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -80440,6 +80530,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh149316165": {
+      "uid": "jh149316165",
+      "name": "TIMON ちび パニクラDR-SS #TKグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=149316165",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh149316158": {
       "uid": "jh149316158",
       "name": "TIMON ちび パニクラDR-SS #静岡美人",
@@ -100543,7 +100643,7 @@
     "jh95803723": {
       "uid": "jh95803723",
       "name": "TIMON ちび パニクラDR-SS #ショボクレレッドグロー",
-      "price": "1,235 ¥(税込)",
+      "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=95803723",
       "shop": "JH",
       "extra": "",
@@ -101381,5 +101481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T05:15:53.243694+03:00"
+  "last_check": "2026-12-16T05:24:25.165260+03:00"
 }
