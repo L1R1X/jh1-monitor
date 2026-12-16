@@ -99000,16 +99000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh99972325": {
-      "uid": "jh99972325",
-      "name": "FOREST MIU ミュー 2.2g #NO.13 オレンジストライプ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=99972325",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh99972316": {
       "uid": "jh99972316",
       "name": "FOREST MIU ミュー 2.2g #NO.12 オリーブ",
@@ -101401,5 +101391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T10:06:18.900117+03:00"
+  "last_check": "2026-12-16T10:15:52.839880+03:00"
 }
