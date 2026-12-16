@@ -5000,16 +5000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193462201": {
-      "uid": "jh193462201",
-      "name": "DAIWA PRESSO LTD AGS 61MF",
-      "price": "56,700 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193462201",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193453053": {
       "uid": "jh193453053",
       "name": "【予約】DAYSPROUT×SLPWORKS ST SF2000SS-P-SLPW 黒い特務機4号機",
@@ -31195,6 +31185,16 @@
       "name": "FOREST 2025第25弾MIU ミュー 2.8g #NO.1 スタートダッシュ",
       "price": "495 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186124045",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh186124031": {
+      "uid": "jh186124031",
+      "name": "FOREST 2025第25弾MIU ミュー 1.4g #NO.10 TI・蛍",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186124031",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101291,5 +101291,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T12:15:53.926776+03:00"
+  "last_check": "2026-12-16T12:24:57.827713+03:00"
 }
