@@ -37130,16 +37130,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh183756769": {
-      "uid": "jh183756769",
-      "name": "ValkeIN ブラックブラスト 1.8g #シルバーエンド【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183756769",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh183756764": {
       "uid": "jh183756764",
       "name": "ValkeIN ブラックブラスト 1.8g #ゴールドエンド【1091】",
@@ -83480,16 +83470,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146629967": {
-      "uid": "jh146629967",
-      "name": "ValkeIN アストラル 2.4g #12 チャート",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146629967",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146629962": {
       "uid": "jh146629962",
       "name": "ValkeIN アストラル 2.4g #8 ピンク",
@@ -100821,5 +100801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T19:15:54.235647+03:00"
+  "last_check": "2026-12-16T19:25:14.846427+03:00"
 }
