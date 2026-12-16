@@ -50640,6 +50640,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh178576367": {
+      "uid": "jh178576367",
+      "name": "VELVETARTS VA手甲グローブ",
+      "price": "3,600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178576367",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh178565659": {
       "uid": "jh178565659",
       "name": "ラッキークラフト ワウ 37F #カニオレフリー",
@@ -101441,5 +101451,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T06:14:20.594328+03:00"
+  "last_check": "2026-12-16T06:26:05.152931+03:00"
 }
