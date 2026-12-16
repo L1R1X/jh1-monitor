@@ -38070,16 +38070,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh183507490": {
-      "uid": "jh183507490",
-      "name": "スミス 団子魚 DR-Low #08.サンドペレットRG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183507490",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh183507489": {
       "uid": "jh183507489",
       "name": "スミス 団子魚 DR-Low #07.トリックブラウンRG",
@@ -38105,16 +38095,6 @@
       "name": "スミス 団子魚 DR-Low #04.グラッシー",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183507477",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh183507473": {
-      "uid": "jh183507473",
-      "name": "スミス 団子魚 DR-Low #03.エレクトリックRG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183507473",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100200,6 +100180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh97771999": {
+      "uid": "jh97771999",
+      "name": "オフィスユーカリ ザ・巻き トリガー 1.6g #G17 ブルーニスト",
+      "price": "435 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=97771999",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh97771981": {
       "uid": "jh97771981",
       "name": "オフィスユーカリ ザ・巻き トリガー 1.6g #G07 チャート黒",
@@ -100800,6 +100790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95314408": {
+      "uid": "jh95314408",
+      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #047ライトブラウン＋",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95314408",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95314398": {
       "uid": "jh95314398",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #046ライトグレイ＋",
@@ -101371,5 +101371,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T04:45:22.275222+03:00"
+  "last_check": "2026-12-16T04:55:50.889204+03:00"
 }
