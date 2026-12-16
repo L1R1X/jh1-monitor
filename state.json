@@ -3413,10 +3413,10 @@
     "jh193728434": {
       "uid": "jh193728434",
       "name": "ロデオクラフト RCライオンフック サービスパック #8",
-      "price": "1,805 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=193728434",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -4195,16 +4195,6 @@
       "name": "deps バズジェット TM #22 スモークビーベリー",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193532302",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193532294": {
-      "uid": "jh193532294",
-      "name": "deps バズジェット TM #21 イチゴジャム",
-      "price": "1,375 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193532294",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -88810,16 +88800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138608836": {
-      "uid": "jh138608836",
-      "name": "サウリブ Shaath シャース 1.9g #SP07 カラオレ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138608836",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138608803": {
       "uid": "jh138608803",
       "name": "サウリブ Shaath シャース 1.6g #SP09 カラエロ",
@@ -90015,16 +89995,6 @@
       "name": "FPBルアーズ ビリーブ 2.1g #7 ムーンライト",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=136446144",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136446141": {
-      "uid": "jh136446141",
-      "name": "FPBルアーズ ビリーブ 2.1g #6 ハイドチャート",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136446141",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101021,5 +100991,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T16:15:48.366720+03:00"
+  "last_check": "2026-12-16T16:25:47.729375+03:00"
 }
