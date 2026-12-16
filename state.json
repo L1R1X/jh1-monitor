@@ -650,16 +650,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194527775": {
-      "uid": "jh194527775",
-      "name": "ValkeIN ブラックブラスト 1.8g #メロンソーダ【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194527775",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194527743": {
       "uid": "jh194527743",
       "name": "ValkeIN ブラックブラスト 2.2g #ブロンズエンド【1091】",
@@ -29790,16 +29780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh186462886": {
-      "uid": "jh186462886",
-      "name": "ValkeIN ブラックブラスト 1.8g #AJM10 【安島SECRET】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=186462886",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh186462880": {
       "uid": "jh186462880",
       "name": "ValkeIN ブラックブラスト 1.8g #AJM9 【安島SECRET】",
@@ -44395,6 +44375,26 @@
       "name": "なぶら家 CHIP チップ 0.4g #NO.22 悶絶ジル",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180900523",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180900518": {
+      "uid": "jh180900518",
+      "name": "なぶら家 CHIP チップ 0.4g #NO.21 悶絶コパー",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180900518",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180900489": {
+      "uid": "jh180900489",
+      "name": "なぶら家 Pridge プリッジ 0.8g #NO.68 富士蛍",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180900489",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100681,5 +100681,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T02:45:18.777100+03:00"
+  "last_check": "2026-12-17T02:55:47.342807+03:00"
 }
