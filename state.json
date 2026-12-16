@@ -41200,16 +41200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh182232240": {
-      "uid": "jh182232240",
-      "name": "オフィスユーカリ B-SPARK 2.5g #2 グロー",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=182232240",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh182232165": {
       "uid": "jh182232165",
       "name": "オフィスユーカリ B-SPARK 2.5g #1 Rグロー",
@@ -47465,16 +47455,6 @@
       "name": "New Drawer Hunt ハント 0.7g #フォックステイル【有頂天】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180083850",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180079603": {
-      "uid": "jh180079603",
-      "name": "TIMON ロミー 3.9g #218 ダイゴマシマシウズラ",
-      "price": "495 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180079603",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101051,5 +101031,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T15:34:51.468896+03:00"
+  "last_check": "2026-12-16T15:45:57.805295+03:00"
 }
