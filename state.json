@@ -30410,16 +30410,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh186304324": {
-      "uid": "jh186304324",
-      "name": "ValkeIN サーヴァントスピア 1.1g #PSLT6 リミテッドゴールドUV/ブラック",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=186304324",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh186303933": {
       "uid": "jh186303933",
       "name": "ValkeIN アストラル 2.4g #PSLT6 リミテッドゴールドUV/ブラック",
@@ -63420,16 +63410,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh168351193": {
-      "uid": "jh168351193",
-      "name": "ValkeIN サーヴァントスピア 1.1g #AJM11【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168351193",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh168351156": {
       "uid": "jh168351156",
       "name": "ValkeIN サーヴァントスピア 1.1g #AJM10【安島SECRET】",
@@ -63505,16 +63485,6 @@
       "name": "ValkeIN サーヴァントスピア 1.1g #AJM2【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168349963",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh168349882": {
-      "uid": "jh168349882",
-      "name": "ValkeIN サーヴァントスピア 1.1g #AJM1【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168349882",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -64665,16 +64635,6 @@
       "name": "ValkeIN サーヴァントスピア 1.1g #LT5 ブルーフィニッシュ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167690277",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167690272": {
-      "uid": "jh167690272",
-      "name": "ValkeIN サーヴァントスピア 1.1g #LT4 グリーンフィニッシュ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167690272",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101351,5 +101311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T11:36:09.832889+03:00"
+  "last_check": "2026-12-16T11:44:50.806969+03:00"
 }
