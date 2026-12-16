@@ -81600,16 +81600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh148662541": {
-      "uid": "jh148662541",
-      "name": "サウリブ marcus マルカス 1.5g #SP007 カラオレ",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=148662541",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh148662417": {
       "uid": "jh148662417",
       "name": "サウリブ marcus マルカス 1.1g #SP14 プチオレ",
@@ -84005,16 +83995,6 @@
       "name": "ValkeIN アストラル 2.4g #20 イエローオレンジ／ブラック",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146629985",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146629980": {
-      "uid": "jh146629980",
-      "name": "ValkeIN アストラル 2.4g #19 レッド／ゴールド",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146629980",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101431,5 +101411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T07:34:44.037516+03:00"
+  "last_check": "2026-12-16T07:44:36.362087+03:00"
 }
