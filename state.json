@@ -10580,16 +10580,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191589209": {
-      "uid": "jh191589209",
-      "name": "Khor フレア 0.9g #マダムオリーブ【1091】",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191589209",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191589196": {
       "uid": "jh191589196",
       "name": "Khor フレア 0.9g #ゴールドエンド【1091】",
@@ -27965,16 +27955,6 @@
       "name": "ロデオクラフト JEKYLL 1.8g #73 K.F",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187617177",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187617060": {
-      "uid": "jh187617060",
-      "name": "ロデオクラフト JEKYLL 1.8g #72 K.FVI",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187617060",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -78680,16 +78660,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh153856916": {
-      "uid": "jh153856916",
-      "name": "サウリブ marcus マルカス 0.7g #SD005 マッドオリーブ",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=153856916",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh153856909": {
       "uid": "jh153856909",
       "name": "サウリブ marcus マルカス 0.7g #SD004 マッドからし",
@@ -84600,6 +84570,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146004137": {
+      "uid": "jh146004137",
+      "name": "FPBルアーズ ベリーズ 0.5g #8 W.Oパール",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146004137",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh146004134": {
+      "uid": "jh146004134",
+      "name": "FPBルアーズ ベリーズ 0.5g #7 和芥子パール",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146004134",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146004121": {
       "uid": "jh146004121",
       "name": "FPBルアーズ ベリーズ 0.5g #6 夜櫻パール",
@@ -86995,6 +86985,16 @@
       "name": "サウリブ Shaath シャース 1.3g #SP11 メタルー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=140221662",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh140221657": {
+      "uid": "jh140221657",
+      "name": "サウリブ Shaath シャース 1.3g #SP10 頂鱒",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140221657",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100701,5 +100701,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T23:45:47.688692+03:00"
+  "last_check": "2026-12-16T23:55:49.570324+03:00"
 }
