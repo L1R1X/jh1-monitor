@@ -2640,16 +2640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193890850": {
-      "uid": "jh193890850",
-      "name": "DAIWA ワブクラJr.25F DR#桜ミストレッドグロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890850",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193890838": {
       "uid": "jh193890838",
       "name": "DAIWA ワブクラJr.25F DR#胡麻塩レッドグロー",
@@ -46465,16 +46455,6 @@
       "name": "Deep Paradox Gravity 1.35g #11 キラービー",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180494319",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180494309": {
-      "uid": "jh180494309",
-      "name": "Deep Paradox Gravity 1.35g #10 オッシーフロッグ改",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180494309",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100841,5 +100821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-16T18:35:14.917495+03:00"
+  "last_check": "2026-12-16T18:45:11.922075+03:00"
 }
