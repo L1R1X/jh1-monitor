@@ -72600,16 +72600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh157987077": {
-      "uid": "jh157987077",
-      "name": "ウォーターランド アルミん 5.0g #REG",
-      "price": "850 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=157987077",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh157987054": {
       "uid": "jh157987054",
       "name": "ウォーターランド アルミん 5.0g #PIG",
@@ -74405,16 +74395,6 @@
       "name": "New Drawer Hunt GRANDE 1.3g #T-29 リボルバー(UV)",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=156809253",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh156809248": {
-      "uid": "jh156809248",
-      "name": "New Drawer Hunt GRANDE 1.3g #T-28 開眼ブルオリ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156809248",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101851,5 +101831,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T09:54:34.315303+03:00"
+  "last_check": "2026-12-17T10:05:15.388602+03:00"
 }
