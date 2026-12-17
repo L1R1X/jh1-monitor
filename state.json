@@ -22970,6 +22970,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188984239": {
+      "uid": "jh188984239",
+      "name": "ロデオクラフト RC DEEP CRA-PEA #RCポテトヘッド",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188984239",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188984233": {
       "uid": "jh188984233",
       "name": "ロデオクラフト RC DEEP CRA-PEA #20井野",
@@ -78580,16 +78590,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154667795": {
-      "uid": "jh154667795",
-      "name": "ロデオクラフト ノア NOA-S 1.0g #79 K.F IV",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154667795",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154667789": {
       "uid": "jh154667789",
       "name": "ロデオクラフト ノア NOA-S 1.0g #76 K.F II",
@@ -101901,5 +101901,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T12:14:35.660193+03:00"
+  "last_check": "2026-12-17T12:24:19.664960+03:00"
 }
