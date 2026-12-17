@@ -1,15 +1,5 @@
 {
   "items": {
-    "jh195275593": {
-      "uid": "jh195275593",
-      "name": "VEXION スプリットリングマスター プライヤー NANO",
-      "price": "2,090 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195275593",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195274577": {
       "uid": "jh195274577",
       "name": "ラッキークラフト ワウ 37F #バインド【HERO'S】",
@@ -35,6 +25,16 @@
       "name": "ラッキークラフト WAH ワウ 33F #シュバルツ【HERO'S】",
       "price": "1,400 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195274559",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274255": {
+      "uid": "jh195274255",
+      "name": "【予約】Deep Paradox TYSON 1.6g #全色セット15枚入り",
+      "price": "9,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274255",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -95990,6 +95990,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh113802620": {
+      "uid": "jh113802620",
+      "name": "DAYSPROUT ディスプラウト イーグルプレイヤーMR S+ #E-6 春ピンジェラート",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=113802620",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh113802327": {
       "uid": "jh113802327",
       "name": "DAYSPROUT ディスプラウト イーグルプレイヤーMR S+ #E-15 ベリーブルーチョコ",
@@ -101171,5 +101181,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T08:04:56.510014+03:00"
+  "last_check": "2026-12-17T08:15:41.262548+03:00"
 }
