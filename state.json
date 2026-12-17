@@ -6423,10 +6423,10 @@
     "jh192975606": {
       "uid": "jh192975606",
       "name": "ラッキークラフト WAH ワウ 33F #満月【HERO'S】",
-      "price": "1,400 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=192975606",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -10195,16 +10195,6 @@
       "name": "スミス HIKINAMI ヒキナミ HF #08 エレクトリックRG",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191763158",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh191763139": {
-      "uid": "jh191763139",
-      "name": "スミス HIKINAMI ヒキナミ HF #07 アサヒグロー",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191763139",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -28125,16 +28115,6 @@
       "name": "NOSENTIC -GABU- 24S #2 カノ着火ファイア",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187633679",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187633677": {
-      "uid": "jh187633677",
-      "name": "NOSENTIC -GABU- 24S #1 お祈りレッド",
-      "price": "1,650 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187633677",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -58205,16 +58185,6 @@
       "name": "FPBルアーズ ビーハート 3.5g #1 ハンターレッド",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173329838",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh173296682": {
-      "uid": "jh173296682",
-      "name": "コーモラン マーカーステッカー #PINK",
-      "price": "450 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=173296682",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -96600,6 +96570,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh112551148": {
+      "uid": "jh112551148",
+      "name": "P-Adapter RIGHT 【れんけつ君】 *右巻専用",
+      "price": "2,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=112551148",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh112473252": {
       "uid": "jh112473252",
       "name": "ValkeIN ハイバースト1.6g #LT7",
@@ -101571,5 +101551,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T16:35:46.368321+03:00"
+  "last_check": "2026-12-17T16:45:29.001750+03:00"
 }
