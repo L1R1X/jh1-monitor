@@ -49160,16 +49160,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179281255": {
-      "uid": "jh179281255",
-      "name": "ユニチカ 低伸度ナイロン 240m 3LB(0.6号)",
-      "price": "1,155 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179281255",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179281233": {
       "uid": "jh179281233",
       "name": "ユニチカ 低伸度ナイロン 240m 2LB(0.4号)",
@@ -77400,6 +77390,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154934129": {
+      "uid": "jh154934129",
+      "name": "FPBルアーズ ビリーブ 2.5g #2 レディネイル",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154934129",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154934124": {
       "uid": "jh154934124",
       "name": "FPBルアーズ ビリーブ 2.5g #1 オレ金",
@@ -101521,5 +101521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T17:25:57.624642+03:00"
+  "last_check": "2026-12-17T17:34:50.926214+03:00"
 }
