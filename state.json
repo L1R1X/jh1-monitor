@@ -52060,16 +52060,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh177967368": {
-      "uid": "jh177967368",
-      "name": "ValkeIN UVルアーライト #ブルー",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=177967368",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh177961972": {
       "uid": "jh177961972",
       "name": "DAYSPROUT チャタクラDR-HW #C-20 ベリーブルーチョコ",
@@ -101431,5 +101421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T21:54:35.652627+03:00"
+  "last_check": "2026-12-17T22:04:50.279898+03:00"
 }
