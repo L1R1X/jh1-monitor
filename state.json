@@ -5880,16 +5880,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161143": {
-      "uid": "jh193161143",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #16 PAPA オレ",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161143",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161135": {
       "uid": "jh193161135",
       "name": "ALFRED クリアアルフ 0.8g #T-06 イトミミズ",
@@ -34710,6 +34700,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh184666171": {
+      "uid": "jh184666171",
+      "name": "ロデオクラフト ファットモカJr DR F #20井野",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184666171",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh184665791": {
       "uid": "jh184665791",
       "name": "ロデオクラフト ファットモカJr DR F #19早乙女",
@@ -36985,6 +36985,16 @@
       "name": "ロデオクラフト モカDR SS 2HOOK #19早乙女",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183883906",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183883806": {
+      "uid": "jh183883806",
+      "name": "ロデオクラフト ファットモカJr DR SS #FOCUSオリーブ",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183883806",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -82800,6 +82810,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh147149418": {
+      "uid": "jh147149418",
+      "name": "なぶら家 Exceed エクシード 3.4g #NO.10 悶絶ホワイトⅡ",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=147149418",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh147149412": {
       "uid": "jh147149412",
       "name": "なぶら家 Exceed エクシード 3.4g #NO.9 フラッシュピンク",
@@ -101261,5 +101281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T05:54:30.238053+03:00"
+  "last_check": "2026-12-17T06:05:02.547638+03:00"
 }
