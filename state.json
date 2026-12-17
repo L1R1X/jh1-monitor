@@ -250,26 +250,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195173862": {
-      "uid": "jh195173862",
-      "name": "HERO'S dopamine 1.6g #8 デカマスピンク",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173862",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195173857": {
-      "uid": "jh195173857",
-      "name": "HERO'S dopamine 1.6g #7 愛されオリーブ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173857",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195173827": {
       "uid": "jh195173827",
       "name": "HERO'S dopamine 1.6g #4 ロジカルシルバー",
@@ -3600,6 +3580,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193850015": {
+      "uid": "jh193850015",
+      "name": "ムカイ バックストローク 45HS #グリーンチャートピンク",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193850015",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193850010": {
+      "uid": "jh193850010",
+      "name": "ムカイ バックストローク 45HS #ブルパレッドテール",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193850010",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193850007": {
       "uid": "jh193850007",
       "name": "ムカイ バックストローク 45HS #チャートオレンジ",
@@ -6345,16 +6345,6 @@
       "name": "アンデッドファクトリー レム 23SSSR #月吠",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193146565",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193137236": {
-      "uid": "jh193137236",
-      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #クロラナット",
-      "price": "1,375 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193137236",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101871,5 +101861,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T11:15:55.763608+03:00"
+  "last_check": "2026-12-17T11:24:37.406016+03:00"
 }
