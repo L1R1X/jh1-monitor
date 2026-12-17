@@ -1,5 +1,55 @@
 {
   "items": {
+    "jh195279169": {
+      "uid": "jh195279169",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-05【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279169",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195279109": {
+      "uid": "jh195279109",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-04【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279109",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195279099": {
+      "uid": "jh195279099",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-03【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279099",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195279093": {
+      "uid": "jh195279093",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-02【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279093",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195279059": {
+      "uid": "jh195279059",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-01【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279059",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -7745,16 +7795,6 @@
       "name": "ディスプラウト Reccoa 1.6g #2 グリーンメタル",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192571160",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192571156": {
-      "uid": "jh192571156",
-      "name": "ディスプラウト Reccoa 1.6g #1 アカオレゴールド",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192571156",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -53360,16 +53400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh177106849": {
-      "uid": "jh177106849",
-      "name": "ValkeIN サーヴァントスピア 1.4g #20 イエローオレンジ/ブラック",
-      "price": "501 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=177106849",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh177106844": {
       "uid": "jh177106844",
       "name": "ValkeIN サーヴァントスピア 1.4g #15 シルバー/ブル",
@@ -64765,16 +64795,6 @@
       "name": "サウリブ Shaath Fe フィー 0.6g #002 コパーピンク",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167890220",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167890174": {
-      "uid": "jh167890174",
-      "name": "サウリブ Shaath Fe フィー 0.6g #001 金GUV",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890174",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -94180,16 +94200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh127549129": {
-      "uid": "jh127549129",
-      "name": "FOREST FIX フィックス 2.5g #NO.9 クイーンレッド",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=127549129",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh127549121": {
       "uid": "jh127549121",
       "name": "FOREST FIX フィックス 2.5g #NO.8 イーストグリーン",
@@ -101851,5 +101861,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T11:44:27.369553+03:00"
+  "last_check": "2026-12-17T11:55:14.452177+03:00"
 }
