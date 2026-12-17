@@ -5873,10 +5873,10 @@
     "jh193161224": {
       "uid": "jh193161224",
       "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
-      "price": "605 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=193161224",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -6595,16 +6595,6 @@
       "name": "FULLCLIP ファストクリップ 15V2 FPU-040 #SPL",
       "price": "4,895 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192818431",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192818264": {
-      "uid": "jh192818264",
-      "name": "ロデオクラフト RC WAH ワウ 33HF♪ #まほ丸ダブル",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192818264",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101211,5 +101201,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T06:56:12.806091+03:00"
+  "last_check": "2026-12-17T07:05:50.373039+03:00"
 }
