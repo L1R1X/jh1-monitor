@@ -9090,16 +9090,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191995617": {
-      "uid": "jh191995617",
-      "name": "ロデオクラフト ノア NOA-S 1.0g #US-10 イエロー/ミルクココア【有頂天】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191995617",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191995164": {
       "uid": "jh191995164",
       "name": "DAIWA ワブクラJr.25SS SR#ひよこピヨちゃん",
@@ -31880,6 +31870,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186011240": {
+      "uid": "jh186011240",
+      "name": "バリバス ピースパッ！サジーズ VAAC-74",
+      "price": "1,900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186011240",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh185984573": {
       "uid": "jh185984573",
       "name": "ムカイ バックストローク 55S #レッドグローグリングロー",
@@ -32605,6 +32605,16 @@
       "name": "ノリーズ CHIBI ZX 1.8g ＃17 カラシ",
       "price": "670 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=185505626",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh185505594": {
+      "uid": "jh185505594",
+      "name": "ノリーズ CHIBI ZX 1.8g ＃11 アイスシルバー",
+      "price": "670 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=185505594",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -52240,6 +52250,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh178012524": {
+      "uid": "jh178012524",
+      "name": "バリバス S.Tエリア SVG ナイロン #2lb 0.35号",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178012524",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh178012458": {
       "uid": "jh178012458",
       "name": "バリバス S.Tエリア スーパーエステル ネオオレンジ #0.5号 2.3lb",
@@ -55515,16 +55535,6 @@
       "name": "ロデオクラフト ノア NOA-S 1.0g #96 2020井野カラー2",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=175616836",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh175616757": {
-      "uid": "jh175616757",
-      "name": "ロデオクラフト ノア NOA-S 1.0g #95 2020松本カラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=175616757",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -72600,6 +72610,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh157987077": {
+      "uid": "jh157987077",
+      "name": "ウォーターランド アルミん 5.0g #REG",
+      "price": "850 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157987077",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh157987054": {
       "uid": "jh157987054",
       "name": "ウォーターランド アルミん 5.0g #PIG",
@@ -74395,6 +74415,16 @@
       "name": "New Drawer Hunt GRANDE 1.3g #T-29 リボルバー(UV)",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=156809253",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh156809248": {
+      "uid": "jh156809248",
+      "name": "New Drawer Hunt GRANDE 1.3g #T-28 開眼ブルオリ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156809248",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101831,5 +101861,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T10:05:15.388602+03:00"
+  "last_check": "2026-12-17T10:09:53.508499+03:00"
 }
