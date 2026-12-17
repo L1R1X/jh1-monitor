@@ -31880,16 +31880,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh186011240": {
-      "uid": "jh186011240",
-      "name": "バリバス ピースパッ！サジーズ VAAC-74",
-      "price": "1,900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=186011240",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh185984573": {
       "uid": "jh185984573",
       "name": "ムカイ バックストローク 55S #レッドグローグリングロー",
@@ -43795,6 +43785,16 @@
       "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #95 2020松本カラー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181116713",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181116652": {
+      "uid": "jh181116652",
+      "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #90 ゴブラン",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181116652",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101851,5 +101851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T09:45:09.801731+03:00"
+  "last_check": "2026-12-17T09:54:34.315303+03:00"
 }
