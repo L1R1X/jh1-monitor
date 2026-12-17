@@ -16800,6 +16800,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190313655": {
+      "uid": "jh190313655",
+      "name": "スミス スティルエリア T2 #51 サーフェスワカサギBTZ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190313655",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190313205": {
       "uid": "jh190313205",
       "name": "スミス スティルエリア 48HF #55 チラリオレンジBTZ",
@@ -28765,6 +28775,16 @@
       "name": "ValkeIN ハイバースト2.4g #イケイケゴールド【有頂天】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187431344",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187431322": {
+      "uid": "jh187431322",
+      "name": "ValkeIN ハイバースト1.6g #イケイケゴールド【有頂天】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187431322",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101861,5 +101881,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T10:09:53.508499+03:00"
+  "last_check": "2026-12-17T10:14:26.502328+03:00"
 }
