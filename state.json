@@ -6420,16 +6420,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192975606": {
-      "uid": "jh192975606",
-      "name": "ラッキークラフト WAH ワウ 33F #満月【HERO'S】",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=192975606",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192975605": {
       "uid": "jh192975605",
       "name": "ラッキークラフト WAH ワウ 33F #新月【HERO'S】",
@@ -10195,6 +10185,16 @@
       "name": "スミス HIKINAMI ヒキナミ HF #08 エレクトリックRG",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191763158",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191763139": {
+      "uid": "jh191763139",
+      "name": "スミス HIKINAMI ヒキナミ HF #07 アサヒグロー",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191763139",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101551,5 +101551,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T16:45:29.001750+03:00"
+  "last_check": "2026-12-17T16:56:22.126028+03:00"
 }
