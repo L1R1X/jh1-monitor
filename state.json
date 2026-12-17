@@ -15900,16 +15900,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190531203": {
-      "uid": "jh190531203",
-      "name": "LEVITATION スプールスリーブ #スモーク",
-      "price": "990 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190531203",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190525933": {
       "uid": "jh190525933",
       "name": "アイジェットリンク ワキザシ 0.8g #放流2号",
@@ -101451,5 +101441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T18:16:09.694741+03:00"
+  "last_check": "2026-12-17T18:25:27.749262+03:00"
 }
