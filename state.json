@@ -10570,16 +10570,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191589196": {
-      "uid": "jh191589196",
-      "name": "Khor フレア 0.9g #ゴールドエンド【1091】",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191589196",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191588380": {
       "uid": "jh191588380",
       "name": "アンデッドファクトリー レム 23FSR #カフェシャレッドグロー【1091】",
@@ -86600,16 +86590,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh140477675": {
-      "uid": "jh140477675",
-      "name": "ValkeIN アイチューナー #ブルー",
-      "price": "1,045 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140477675",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh140259734": {
       "uid": "jh140259734",
       "name": "ValkeIN ハイバースト1.4g #55 蛍光オレンジ",
@@ -91200,6 +91180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh131635794": {
+      "uid": "jh131635794",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #残像拳イエローRG",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=131635794",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh131635784": {
       "uid": "jh131635784",
       "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #残像拳ブラックGG",
@@ -91795,6 +91785,16 @@
       "name": "サンヨーナイロン GT-R PINK SELECTION 100m #4lb",
       "price": "1,120 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=128953930",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh128953910": {
+      "uid": "jh128953910",
+      "name": "サンヨーナイロン GT-R PINK SELECTION 100m #3lb",
+      "price": "1,120 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=128953910",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100661,5 +100661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T03:35:56.137793+03:00"
+  "last_check": "2026-12-17T03:45:51.635688+03:00"
 }
