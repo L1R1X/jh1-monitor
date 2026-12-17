@@ -10,16 +10,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195279093": {
-      "uid": "jh195279093",
-      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-02【キャンタ】",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195279093",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -6335,6 +6325,16 @@
       "name": "アンデッドファクトリー レム 23SSSR #月吠",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193146565",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193137236": {
+      "uid": "jh193137236",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #クロラナット",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193137236",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -78590,6 +78590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154667795": {
+      "uid": "jh154667795",
+      "name": "ロデオクラフト ノア NOA-S 1.0g #79 K.F IV",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154667795",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154667789": {
       "uid": "jh154667789",
       "name": "ロデオクラフト ノア NOA-S 1.0g #76 K.F II",
@@ -99613,10 +99623,10 @@
     "jh99972141": {
       "uid": "jh99972141",
       "name": "FOREST MIU ミュー 2.2g #NO.2 青銀",
-      "price": "550 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=99972141",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -100185,36 +100195,6 @@
       "name": "TIMON ティアロ1.6g #74 シルバーヤマメ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=98853010",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh98853005": {
-      "uid": "jh98853005",
-      "name": "TIMON ティアロ1.6g #クレイジーパープル",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=98853005",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh98438048": {
-      "uid": "jh98438048",
-      "name": "九重ルアーズ ココニョロインジェクション #ボーンブランクス（2ヶ入り）",
-      "price": "1,350 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=98438048",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh98437695": {
-      "uid": "jh98437695",
-      "name": "九重ルアーズ ココニョロインジェクション #クリアブランクス（2ヶ入り）",
-      "price": "1,350 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=98437695",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101901,5 +101881,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T12:24:19.664960+03:00"
+  "last_check": "2026-12-17T12:35:55.202565+03:00"
 }
