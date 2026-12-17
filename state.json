@@ -7890,6 +7890,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192241050": {
+      "uid": "jh192241050",
+      "name": "ValkeIN DainsleiF アン≠コントロール 6.2L-sp",
+      "price": "64,600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192241050",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192240906": {
       "uid": "jh192240906",
       "name": "アンデッドファクトリー レム 23HFSR #チルボド",
@@ -25793,7 +25803,7 @@
     "jh188052959": {
       "uid": "jh188052959",
       "name": "TIMON PaniCra' DRラトル#カドピングロー",
-      "price": "1,235 ¥(税込)",
+      "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188052959",
       "shop": "JH",
       "extra": "",
@@ -100651,5 +100661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T04:54:30.802471+03:00"
+  "last_check": "2026-12-17T05:06:24.774150+03:00"
 }
