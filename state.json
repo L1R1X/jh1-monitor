@@ -4900,16 +4900,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193470627": {
-      "uid": "jh193470627",
-      "name": "ALFRED クリアアルフ 0.8g #三ヶ日みかん【1091】",
-      "price": "805 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193470627",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193470613": {
       "uid": "jh193470613",
       "name": "ALFRED クリアアルフ 0.8g #Ｇパン【1091】",
@@ -31855,16 +31845,6 @@
       "name": "ムカイ バックストローク 55S #チカチカ",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=185984564",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh185984562": {
-      "uid": "jh185984562",
-      "name": "ムカイ バックストローク 55S #クラッシュレインボー",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=185984562",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -82200,6 +82180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh148484488": {
+      "uid": "jh148484488",
+      "name": "REVIVE Funnel ファンネル シマノ用40ｍｍ #シルバー",
+      "price": "16,830 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=148484488",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh148450727": {
       "uid": "jh148450727",
       "name": "TIMON ティアロ1.9g #ダイゴミクス",
@@ -101801,5 +101791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T13:05:14.960470+03:00"
+  "last_check": "2026-12-17T13:15:16.503645+03:00"
 }
