@@ -75240,16 +75240,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155824325": {
-      "uid": "jh155824325",
-      "name": "TIMON e-snapII #SSS",
-      "price": "455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155824325",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155821704": {
       "uid": "jh155821704",
       "name": "なぶら家 Exceed エクシード 3.4g #NO.23 Z2",
@@ -101281,5 +101271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T06:05:02.547638+03:00"
+  "last_check": "2026-12-17T06:14:37.532977+03:00"
 }
