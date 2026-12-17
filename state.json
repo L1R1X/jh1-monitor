@@ -50780,16 +50780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh178428952": {
-      "uid": "jh178428952",
-      "name": "ロブルアー バベコン 1.1g #32 いくらちゃん",
-      "price": "715 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178428952",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh178428950": {
       "uid": "jh178428950",
       "name": "ロブルアー バベコン 1.1g #31 言言",
@@ -78610,16 +78600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154466999": {
-      "uid": "jh154466999",
-      "name": "ロブルアー バベルエース 1.1g #21 しもペナ",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154466999",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154466996": {
       "uid": "jh154466996",
       "name": "ロブルアー バベルエース 1.1g #G5 GP5",
@@ -78660,31 +78640,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154466988": {
-      "uid": "jh154466988",
-      "name": "ロブルアー バベルエース 1.1g #5 凸ポングロー",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154466988",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154466983": {
       "uid": "jh154466983",
       "name": "ロブルアー バベルエース 1.1g #2 レッドグロー",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154466983",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh154466979": {
-      "uid": "jh154466979",
-      "name": "ロブルアー バベルエース 1.1g #1 枝豆グロー",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154466979",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -87600,6 +87560,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh140221576": {
+      "uid": "jh140221576",
+      "name": "サウリブ Shaath シャース 1.6g #SP15 ブルオリ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140221576",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh140221571": {
+      "uid": "jh140221571",
+      "name": "サウリブ Shaath シャース 1.6g #SP14 プチオレ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140221571",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh140221569": {
       "uid": "jh140221569",
       "name": "サウリブ Shaath シャース 1.6g #SP13 クリブル",
@@ -88795,6 +88775,26 @@
       "name": "ノリーズ TEACH 鱒玄人 ティーチ 0.8g #080 ハニーマスタード",
       "price": "425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138622270",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138622262": {
+      "uid": "jh138622262",
+      "name": "ノリーズ TEACH 鱒玄人 ティーチ 0.8g #079 かぼちゃのタネ",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138622262",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138622252": {
+      "uid": "jh138622252",
+      "name": "ノリーズ TEACH 鱒玄人 ティーチ 0.8g #078 コンクリート",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138622252",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101221,5 +101221,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T06:35:42.587462+03:00"
+  "last_check": "2026-12-17T06:45:54.128296+03:00"
 }
