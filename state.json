@@ -21000,16 +21000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189339107": {
-      "uid": "jh189339107",
-      "name": "ValkeIN ヘイズ DD#パパオレコークライン",
-      "price": "1,470 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189339107",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189339093": {
       "uid": "jh189339093",
       "name": "ValkeIN ヘイズ DD#ジャストショットピンク",
@@ -101601,5 +101591,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T16:06:00.871331+03:00"
+  "last_check": "2026-12-17T16:15:15.337626+03:00"
 }
