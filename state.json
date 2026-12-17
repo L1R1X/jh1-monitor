@@ -5990,16 +5990,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161204": {
-      "uid": "jh193161204",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161204",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
@@ -76200,6 +76190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155669109": {
+      "uid": "jh155669109",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #6 蛍光ピンク",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155669109",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155603218": {
       "uid": "jh155603218",
       "name": "TIMON ペピーノ MR #蛍光グリーン",
@@ -101621,5 +101621,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T15:25:43.818240+03:00"
+  "last_check": "2026-12-17T15:34:42.341563+03:00"
 }
