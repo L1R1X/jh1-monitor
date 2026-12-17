@@ -10440,16 +10440,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191678975": {
-      "uid": "jh191678975",
-      "name": "ムカイ POGO38 HS WG #キラキラウォーターメロン【1091】",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191678975",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191678947": {
       "uid": "jh191678947",
       "name": "ムカイ 鯱 28S #キラキラウォーターメロン【1091】",
@@ -82800,6 +82790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh147523037": {
+      "uid": "jh147523037",
+      "name": "TIMON ちびダートラン #神チョコピンク",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=147523037",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh147523034": {
       "uid": "jh147523034",
       "name": "TIMON ちびタップダンサー #ダイゴスケチャグロー",
@@ -101431,5 +101431,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T18:35:23.263696+03:00"
+  "last_check": "2026-12-17T18:44:36.726645+03:00"
 }
