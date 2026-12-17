@@ -950,16 +950,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509483": {
-      "uid": "jh194509483",
-      "name": "ValkeIN シャインライド 55 #スルーパステル",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509483",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509478": {
       "uid": "jh194509478",
       "name": "ValkeIN シャインライド 55 #マットメタルドロップ",
@@ -10905,16 +10895,6 @@
       "name": "アイジェットリンク ワキザシ 0.8g #KC10 黒",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191575387",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh191573789": {
-      "uid": "jh191573789",
-      "name": "TIMON マイクロパニクラ MR-SS #ダイゴビーン",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191573789",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101401,5 +101381,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T23:56:00.473120+03:00"
+  "last_check": "2026-12-18T00:06:35.160094+03:00"
 }
