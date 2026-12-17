@@ -1,15 +1,5 @@
 {
   "items": {
-    "jh195279109": {
-      "uid": "jh195279109",
-      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-04【キャンタ】",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195279109",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -20995,6 +20985,16 @@
       "name": "ValkeIN ヘイズ DD#ジュエルショコラ",
       "price": "1,470 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189339112",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189339107": {
+      "uid": "jh189339107",
+      "name": "ValkeIN ヘイズ DD#パパオレコークライン",
+      "price": "1,470 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189339107",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101591,5 +101591,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T16:15:15.337626+03:00"
+  "last_check": "2026-12-17T16:25:51.390202+03:00"
 }
