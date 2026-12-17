@@ -860,16 +860,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509520": {
-      "uid": "jh194509520",
-      "name": "SHIMANO カーディフ ダイバライズ #三ヶ日みかんBT【1091】",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509520",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509488": {
       "uid": "jh194509488",
       "name": "ValkeIN シャインライド 55 #泥粘土",
@@ -28805,16 +28795,6 @@
       "name": "ValkeIN クーガ FFS #キャラメルラッシュグロー【可児雅史】",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187047821",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187047818": {
-      "uid": "jh187047818",
-      "name": "ValkeIN クーガ FFS #ホーリーグローリー【荒川通】",
-      "price": "1,570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187047818",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -78600,6 +78580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154466990": {
+      "uid": "jh154466990",
+      "name": "ロブルアー バベルエース 1.1g #9 キンバク",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154466990",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154466983": {
       "uid": "jh154466983",
       "name": "ロブルアー バベルエース 1.1g #2 レッドグロー",
@@ -101181,5 +101171,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T08:25:48.649921+03:00"
+  "last_check": "2026-12-17T08:36:09.481491+03:00"
 }
