@@ -82200,16 +82200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh148484488": {
-      "uid": "jh148484488",
-      "name": "REVIVE Funnel ファンネル シマノ用40ｍｍ #シルバー",
-      "price": "16,830 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=148484488",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh148450727": {
       "uid": "jh148450727",
       "name": "TIMON ティアロ1.9g #ダイゴミクス",
@@ -101811,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T12:55:20.940428+03:00"
+  "last_check": "2026-12-17T13:05:14.960470+03:00"
 }
