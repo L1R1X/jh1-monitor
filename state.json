@@ -1,5 +1,15 @@
 {
   "items": {
+    "jh195279109": {
+      "uid": "jh195279109",
+      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-04【キャンタ】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195279109",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -72120,16 +72130,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh158240969": {
-      "uid": "jh158240969",
-      "name": "New Drawer Hunt GRANDE 1.3g #T-12 マイロ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=158240969",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh158240967": {
       "uid": "jh158240967",
       "name": "New Drawer Hunt GRANDE 1.3g #T-11 サイティングUV",
@@ -72175,16 +72175,6 @@
       "name": "New Drawer Hunt GRANDE 1.3g #T-7 いえまん",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=158240943",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh158240941": {
-      "uid": "jh158240941",
-      "name": "New Drawer Hunt GRANDE 1.3g #T-6 キイ様",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=158240941",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -95560,16 +95550,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh122253001": {
-      "uid": "jh122253001",
-      "name": "ロデオクラフト ノア NOA Jr 1.4g #15 Mグリーン",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=122253001",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh122252989": {
       "uid": "jh122252989",
       "name": "ロデオクラフト ノア NOA Jr 1.4g #2 シルバー",
@@ -101621,5 +101601,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T15:45:51.718033+03:00"
+  "last_check": "2026-12-17T15:55:35.832635+03:00"
 }
