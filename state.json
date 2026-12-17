@@ -10,6 +10,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195274563": {
+      "uid": "jh195274563",
+      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274563",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195274560": {
       "uid": "jh195274560",
       "name": "ラッキークラフト WAH ワウ 33F #バインド【HERO'S】",
@@ -50,11 +60,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195261994": {
+      "uid": "jh195261994",
+      "name": "パームス リトルダイナー グランデガノフ 31S #ひのえ2",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261994",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195261993": {
       "uid": "jh195261993",
       "name": "パームス リトルダイナー グランデガノフ 31S #黄身だけのオレンジ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195261993",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261990": {
+      "uid": "jh195261990",
+      "name": "パームス リトルダイナー グランデガノフ 31S #かべるね",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261990",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261986": {
+      "uid": "jh195261986",
+      "name": "パームス リトルダイナー グランデガノフ 31S #隠しほたる",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261986",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -70,11 +110,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195261981": {
+      "uid": "jh195261981",
+      "name": "パームス リトルダイナー グランデガノフ 31S #くっきぃ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261981",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195261980": {
       "uid": "jh195261980",
       "name": "パームス リトルダイナー グランデガノフ 31S #クワトロスプラッシュ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195261980",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261977": {
+      "uid": "jh195261977",
+      "name": "パームス リトルダイナー グランデガノフ 31S #マットピンク",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261977",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195261971": {
+      "uid": "jh195261971",
+      "name": "パームス リトルダイナー グランデガノフ 31S #雪化粧",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195261971",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -770,6 +840,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194527398": {
+      "uid": "jh194527398",
+      "name": "パームス リトルダイナー ガノフ #Gパン【1091】",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194527398",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194527388": {
       "uid": "jh194527388",
       "name": "パームス リトルダイナー ガノフ #カフェシャレッドグロー【1091】",
@@ -840,6 +920,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194509639": {
+      "uid": "jh194509639",
+      "name": "SHIMANO カーディフ ダイバライズ #メタルマダムBT【1091】",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194509639",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194509613": {
       "uid": "jh194509613",
       "name": "SHIMANO カーディフ ダイバライズ #キラキラウォーターメロンBT【1091】",
@@ -855,6 +945,16 @@
       "name": "SHIMANO カーディフ ダイバライズ #GパンBT【1091】",
       "price": "1,280 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194509581",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194509520": {
+      "uid": "jh194509520",
+      "name": "SHIMANO カーディフ ダイバライズ #三ヶ日みかんBT【1091】",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194509520",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -2705,6 +2805,16 @@
       "name": "DAIWA ワブクラJr.25F DR#レッドグローライン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890855",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193890850": {
+      "uid": "jh193890850",
+      "name": "DAIWA ワブクラJr.25F DR#桜ミストレッドグロー",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193890850",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -8815,6 +8925,16 @@
       "name": "DAIWA ワブクラJr.25SS SR#ひよこピヨちゃん",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191995164",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191993058": {
+      "uid": "jh191993058",
+      "name": "ムカイ バックストローク 55S #レッドグロー・ブルパー【サウリブ】",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191993058",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101301,5 +101421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T08:45:35.694765+03:00"
+  "last_check": "2026-12-17T08:55:03.606716+03:00"
 }
