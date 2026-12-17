@@ -1,15 +1,5 @@
 {
   "items": {
-    "jh195279109": {
-      "uid": "jh195279109",
-      "name": "DAYSPROUT イーグルプレーヤー 50slim/GJ #CT-04【キャンタ】",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195279109",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -610,16 +600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194937988": {
-      "uid": "jh194937988",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #アンバーグロー【HERO'S】",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194937988",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194931212": {
       "uid": "jh194931212",
       "name": "ラッキークラフト×GATE ミディアムクラピーGS2 #Neoイリュージョン【HERO'S】",
@@ -955,16 +935,6 @@
       "name": "SHIMANO カーディフ ダイバライズ 45F#三ヶ日みかんBT【1091】",
       "price": "1,280 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194509705",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194509639": {
-      "uid": "jh194509639",
-      "name": "SHIMANO カーディフ ダイバライズ #メタルマダムBT【1091】",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509639",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -2625,16 +2595,6 @@
       "name": "カルテラス×ロブルアー ルラン 0.8g #しもペナ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959722",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193959714": {
-      "uid": "jh193959714",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #枝豆グロー",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193959714",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101701,5 +101661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T14:54:57.759150+03:00"
+  "last_check": "2026-12-17T15:06:39.686945+03:00"
 }
