@@ -1,5 +1,25 @@
 {
   "items": {
+    "jh195277403": {
+      "uid": "jh195277403",
+      "name": "ラッキークラフト ワウ 37F #レッドラム",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277403",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195277397": {
+      "uid": "jh195277397",
+      "name": "ラッキークラフト ワウ 37F #サクラミソRG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277397",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195277389": {
       "uid": "jh195277389",
       "name": "ラッキークラフト ワウ 37F #サクラミソGG",
@@ -16300,16 +16320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190525412": {
-      "uid": "jh190525412",
-      "name": "アイジェットリンク ワキザシ 0.5g #KC02 ピンク",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190525412",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190507586": {
       "uid": "jh190507586",
       "name": "1089工房 さかさにょろ SLIM 60XS #キラキラウォーターメロン【1091】",
@@ -28790,6 +28800,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh187332431": {
+      "uid": "jh187332431",
+      "name": "JACKALL Custom Handle ダイワ用ラウンドノブ 35mm #ブラック",
+      "price": "16,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187332431",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh187329985": {
       "uid": "jh187329985",
       "name": "VANFOOK ストレージ Mag+4",
@@ -33425,6 +33445,16 @@
       "name": "JACKALL Custom Handle ダイワ用フラットノブ 40mm #ブラック",
       "price": "16,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184892288",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184892275": {
+      "uid": "jh184892275",
+      "name": "JACKALL Custom Handle シマノ用フラットノブ 40mm #ブラック",
+      "price": "16,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184892275",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -43770,16 +43800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh181116652": {
-      "uid": "jh181116652",
-      "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #90 ゴブラン",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181116652",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh181116573": {
       "uid": "jh181116573",
       "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #89 2014福田カラー",
@@ -52215,16 +52235,6 @@
       "name": "バリバス S.Tエリア SVG ナイロン #2.5lb 0.4号",
       "price": "1,680 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178012534",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178012524": {
-      "uid": "jh178012524",
-      "name": "バリバス S.Tエリア SVG ナイロン #2lb 0.35号",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178012524",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -61170,6 +61180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh170618358": {
+      "uid": "jh170618358",
+      "name": "SHIMANO カーディフ ふわとろ 35F #04 抹茶ラテ",
+      "price": "1,060 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=170618358",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh170602428": {
       "uid": "jh170602428",
       "name": "ノリーズ GHEE 鱒玄人ギー 1.3g #083 黄土",
@@ -62365,6 +62385,16 @@
       "name": "ロデオクラフト ノア NOA-L 0.7g #2 シルバー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169757345",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh169756799": {
+      "uid": "jh169756799",
+      "name": "ロデオクラフト ノア NOA-L 0.7g #1 ゴールド",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169756799",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101821,5 +101851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T09:34:55.045567+03:00"
+  "last_check": "2026-12-17T09:45:09.801731+03:00"
 }
