@@ -20000,16 +20000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189661736": {
-      "uid": "jh189661736",
-      "name": "TIMON キビパニ MR-SS #エンドパンプキン",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189661736",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189661734": {
       "uid": "jh189661734",
       "name": "TIMON キビパニ MR-SS #蛍光ピンク",
@@ -101751,5 +101741,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T14:15:45.104663+03:00"
+  "last_check": "2026-12-17T14:25:51.855741+03:00"
 }
