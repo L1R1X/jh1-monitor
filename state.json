@@ -280,16 +280,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195173849": {
-      "uid": "jh195173849",
-      "name": "HERO'S dopamine 1.6g #6 愛されブラウン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173849",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195173827": {
       "uid": "jh195173827",
       "name": "HERO'S dopamine 1.6g #4 ロジカルシルバー",
@@ -8995,6 +8985,16 @@
       "name": "ムカイ トレモ スリム28MR F #ユピー【TSカラー】",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192027396",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191995734": {
+      "uid": "jh191995734",
+      "name": "ロデオクラフト ノア NOA-B 2.2g #US-12 ブラックチャート【有頂天】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191995734",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -38105,16 +38105,6 @@
       "name": "ロデオクラフト ノア NOA-L 0.4g #95 2020松本カラー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183599489",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh183599481": {
-      "uid": "jh183599481",
-      "name": "ロデオクラフト ノア NOA-L 0.4g #50 マンゴー/マットブラック",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183599481",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -86340,16 +86330,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh145668211": {
-      "uid": "jh145668211",
-      "name": "ロデオクラフト ノア NOA-S 1.0g #13 ブラック",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=145668211",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh145668206": {
       "uid": "jh145668206",
       "name": "ロデオクラフト ノア NOA-S 1.0g #11 塗っちゃって",
@@ -98320,16 +98300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh108787930": {
-      "uid": "jh108787930",
-      "name": "DAIWA 速攻8の字結び S",
-      "price": "2,350 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108787930",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh108783992": {
       "uid": "jh108783992",
       "name": "ロデオクラフト ハニカムTフック（フッ素） 15本入り #8",
@@ -101400,6 +101370,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95314244": {
+      "uid": "jh95314244",
+      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #020ビターチョコ",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95314244",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95314232": {
       "uid": "jh95314232",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #019ブラウンクリケット",
@@ -101921,5 +101901,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T10:45:24.281393+03:00"
+  "last_check": "2026-12-17T10:55:02.152167+03:00"
 }
