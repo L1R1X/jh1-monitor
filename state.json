@@ -60,16 +60,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195274563": {
-      "uid": "jh195274563",
-      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
-      "price": "1,400 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195274563",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195274560": {
       "uid": "jh195274560",
       "name": "ラッキークラフト WAH ワウ 33F #バインド【HERO'S】",
@@ -101861,5 +101851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T11:35:45.470270+03:00"
+  "last_check": "2026-12-17T11:44:27.369553+03:00"
 }
