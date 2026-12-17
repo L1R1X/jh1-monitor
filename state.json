@@ -96690,16 +96690,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh112472903": {
-      "uid": "jh112472903",
-      "name": "ValkeIN ハイバースト1.6g #19 レッド/ゴールド",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=112472903",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh112472822": {
       "uid": "jh112472822",
       "name": "ValkeIN ハイバースト1.6g #18 イエロー/ゴールド",
@@ -96715,16 +96705,6 @@
       "name": "ValkeIN ハイバースト1.6g #17 ブラックラメ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=112472795",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh112472772": {
-      "uid": "jh112472772",
-      "name": "ValkeIN ハイバースト1.6g #15 シルバー/ブルー",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=112472772",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101551,5 +101531,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T16:56:22.126028+03:00"
+  "last_check": "2026-12-17T17:04:47.495386+03:00"
 }
