@@ -20,26 +20,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195277397": {
-      "uid": "jh195277397",
-      "name": "ラッキークラフト ワウ 37F #サクラミソRG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195277397",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195277389": {
-      "uid": "jh195277389",
-      "name": "ラッキークラフト ワウ 37F #サクラミソGG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195277389",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277372": {
       "uid": "jh195277372",
       "name": "ラッキークラフト WAH ワウ 33F #レッドラム",
@@ -31665,6 +31645,16 @@
       "name": "FOREST 2025 第25弾MIU ミュー 2.2g #NO.2 モノクローム",
       "price": "495 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186123662",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh186123648": {
+      "uid": "jh186123648",
+      "name": "FOREST 2025 第25弾MIU ミュー 2.2g #NO.1 スタートダッシュ",
+      "price": "495 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186123648",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -72300,16 +72290,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh158240978": {
-      "uid": "jh158240978",
-      "name": "New Drawer Hunt GRANDE 1.3g #T-14 ゴールド",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=158240978",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh158240974": {
       "uid": "jh158240974",
       "name": "New Drawer Hunt GRANDE 1.3g #T-13 小龍景光",
@@ -101831,5 +101811,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T12:45:05.584032+03:00"
+  "last_check": "2026-12-17T12:55:20.940428+03:00"
 }
