@@ -1690,16 +1690,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194355999": {
-      "uid": "jh194355999",
-      "name": "エバーグリーン クラッシュダイバー 40F #50 イリュージョンゴールド",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194355999",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194355991": {
       "uid": "jh194355991",
       "name": "エバーグリーン クラッシュダイバー 40F #49 スモーキーオリーブ",
@@ -86410,16 +86400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh144941178": {
-      "uid": "jh144941178",
-      "name": "ラッキークラフト アンフェア35F #カニムラ",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=144941178",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh144941176": {
       "uid": "jh144941176",
       "name": "ラッキークラフト アンフェア35F #カフェオーレシャーベット",
@@ -99520,16 +99500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh99659788": {
-      "uid": "jh99659788",
-      "name": "ValkeIN ハイバースト1.6g #16 オリーブラメ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=99659788",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh99073683": {
       "uid": "jh99073683",
       "name": "DAYSPROUT ディスプラウト ピコチャタクラDR-SS #PC-11 玄米茶",
@@ -101741,5 +101711,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T14:25:51.855741+03:00"
+  "last_check": "2026-12-17T14:35:18.585623+03:00"
 }
