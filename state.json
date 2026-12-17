@@ -62610,6 +62610,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh168820431": {
+      "uid": "jh168820431",
+      "name": "DECOY SN-1 ラウンドスナップ #00",
+      "price": "180 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168820431",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh168820417": {
       "uid": "jh168820417",
       "name": "DECOY SN-1 ラウンドスナップ #0",
@@ -86590,6 +86600,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh140477675": {
+      "uid": "jh140477675",
+      "name": "ValkeIN アイチューナー #ブルー",
+      "price": "1,045 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140477675",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh140259734": {
       "uid": "jh140259734",
       "name": "ValkeIN ハイバースト1.4g #55 蛍光オレンジ",
@@ -87165,6 +87185,16 @@
       "name": "DAIWA プチリングオープナー サイズ M",
       "price": "1,070 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=140095247",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh140095235": {
+      "uid": "jh140095235",
+      "name": "DAIWA プチリングオープナー サイズ S",
+      "price": "1,070 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140095235",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100661,5 +100691,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T05:06:24.774150+03:00"
+  "last_check": "2026-12-17T05:15:56.440536+03:00"
 }
