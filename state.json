@@ -16390,16 +16390,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190425129": {
-      "uid": "jh190425129",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #グリメタヤマメ【有頂天】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190425129",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190425100": {
       "uid": "jh190425100",
       "name": "アングラーズシステム ドーナ DOHNA 2.0g #赤金ヤマメ【有頂天】",
@@ -19795,6 +19785,16 @@
       "name": "ロデオクラフト RC ワウ 37FII♪ #2014ノブカラー",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189681520",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189681511": {
+      "uid": "jh189681511",
+      "name": "ロデオクラフト RC ワウ 37FII♪ #キラキラ",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189681511",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101701,5 +101701,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T14:44:46.082019+03:00"
+  "last_check": "2026-12-17T14:54:57.759150+03:00"
 }
