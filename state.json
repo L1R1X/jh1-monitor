@@ -1550,6 +1550,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194356026": {
+      "uid": "jh194356026",
+      "name": "エバーグリーン クラッシュダイバー 40F #53 コハク",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194356026",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194355999": {
+      "uid": "jh194355999",
+      "name": "エバーグリーン クラッシュダイバー 40F #50 イリュージョンゴールド",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194355999",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194355991": {
       "uid": "jh194355991",
       "name": "エバーグリーン クラッシュダイバー 40F #49 スモーキーオリーブ",
@@ -1565,6 +1585,16 @@
       "name": "エバーグリーン クラッシュダイバー 40F #47 シルバーサイド",
       "price": "1,280 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194355980",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194355913": {
+      "uid": "jh194355913",
+      "name": "エバーグリーン クラッシュダイバー 40F #01 クリア",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194355913",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -77400,26 +77430,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154858407": {
-      "uid": "jh154858407",
-      "name": "ロデオクラフト RCスプリットリング #0",
-      "price": "270 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154858407",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh154858397": {
-      "uid": "jh154858397",
-      "name": "ロデオクラフト RCスプリットリング #1",
-      "price": "270 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154858397",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154858364": {
       "uid": "jh154858364",
       "name": "ロデオクラフト RCスプリットリング #2",
@@ -101171,5 +101181,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-17T07:45:06.528548+03:00"
+  "last_check": "2026-12-17T07:54:54.429655+03:00"
 }
