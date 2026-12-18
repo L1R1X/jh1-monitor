@@ -1840,16 +1840,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194355980": {
-      "uid": "jh194355980",
-      "name": "エバーグリーン クラッシュダイバー 40F #47 シルバーサイド",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194355980",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194355913": {
       "uid": "jh194355913",
       "name": "エバーグリーン クラッシュダイバー 40F #01 クリア",
@@ -41695,16 +41685,6 @@
       "name": "ムカイ トレモ スリム28MR SS 細軸仕様#10 #ウイニングブラウン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=182340071",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh182340063": {
-      "uid": "jh182340063",
-      "name": "ムカイ トレモ スリム28MR SS 細軸仕様#10 #オリオリ",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=182340063",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102411,5 +102391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T14:45:45.559818+03:00"
+  "last_check": "2026-12-18T14:55:39.321355+03:00"
 }
