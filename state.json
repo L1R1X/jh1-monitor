@@ -7660,16 +7660,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192650513": {
-      "uid": "jh192650513",
-      "name": "Deep Paradox TYSON 1.3g #1 炎ファースト",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650513",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192635401": {
       "uid": "jh192635401",
       "name": "なぶら家 ULSRA ウルスラ 62L",
@@ -17395,6 +17385,16 @@
       "name": "ハンクル Shad 55SS AREA #YURAYURA BLUE",
       "price": "1,470 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190156948",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190156944": {
+      "uid": "jh190156944",
+      "name": "ハンクル Shad 55SS AREA #YURAYURA RED",
+      "price": "1,470 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190156944",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101981,5 +101981,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T18:06:15.246306+03:00"
+  "last_check": "2026-12-18T18:16:12.790222+03:00"
 }
