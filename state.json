@@ -39400,6 +39400,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh183102771": {
+      "uid": "jh183102771",
+      "name": "X-BRAID S-PET 200m #0.3号（1.8lb）",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183102771",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh183102762": {
       "uid": "jh183102762",
       "name": "X-BRAID S-PET 200m #0.25号（1.5lb）",
@@ -101651,5 +101661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T06:25:58.853289+03:00"
+  "last_check": "2026-12-18T06:37:42.925501+03:00"
 }
