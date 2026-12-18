@@ -1,15 +1,5 @@
 {
   "items": {
-    "jh195300786": {
-      "uid": "jh195300786",
-      "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #KAGEHOUSHI",
-      "price": "1,455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195300786",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195300777": {
       "uid": "jh195300777",
       "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #GRIT PELLET Ⅱ",
@@ -102551,5 +102541,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T12:14:39.379776+03:00"
+  "last_check": "2026-12-18T12:25:32.495949+03:00"
 }
