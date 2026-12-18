@@ -6580,16 +6580,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192975690": {
-      "uid": "jh192975690",
-      "name": "ロデオクラフト キューム QM 2.8g #サクラゴールドKL【HERO'S】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192975690",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192975688": {
       "uid": "jh192975688",
       "name": "ロデオクラフト キューム QM 2.8g #ゴールドネオンKL【HERO'S】",
@@ -28795,6 +28785,16 @@
       "name": "ValkeIN ハイドラム 100S #C229 アユ",
       "price": "2,800 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187569186",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187569182": {
+      "uid": "jh187569182",
+      "name": "ValkeIN ハイドラム 100S #C228 ワカサギ",
+      "price": "2,800 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187569182",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102391,5 +102391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T11:04:51.461163+03:00"
+  "last_check": "2026-12-18T11:15:33.309681+03:00"
 }
