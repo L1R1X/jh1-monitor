@@ -79623,8 +79623,18 @@
     "jh153856995": {
       "uid": "jh153856995",
       "name": "サウリブ marcus マルカス 0.7g #SR013K イエマク",
-      "price": "505 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=153856995",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh153856916": {
+      "uid": "jh153856916",
+      "name": "サウリブ marcus マルカス 0.7g #SD005 マッドオリーブ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=153856916",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101721,5 +101731,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T07:44:43.213791+03:00"
+  "last_check": "2026-12-18T07:55:29.271705+03:00"
 }
