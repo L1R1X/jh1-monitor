@@ -69000,26 +69000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh164470435": {
-      "uid": "jh164470435",
-      "name": "ロデオクラフト ノア NOA-B 2.2g #25 ミルクココア（マット）",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470435",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh164470433": {
-      "uid": "jh164470433",
-      "name": "ロデオクラフト ノア NOA-B 2.2g #22 鉄板!!ST",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470433",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh164470430": {
       "uid": "jh164470430",
       "name": "ロデオクラフト ノア NOA-B 2.2g #20 白龍",
@@ -70815,16 +70795,6 @@
       "name": "ロデオクラフト ノア NOA m 0.35g #1 ゴールド",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=162282869",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh162271258": {
-      "uid": "jh162271258",
-      "name": "REVIVE Funnel ファンネル ダイワ用45ｍｍ #レッド",
-      "price": "16,830 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=162271258",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90173,20 +90143,20 @@
     "jh138116100": {
       "uid": "jh138116100",
       "name": "TIMON BUNG ブング 0.6g #173 ソリッドグロー",
-      "price": "570 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=138116100",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
     "jh138116092": {
       "uid": "jh138116092",
       "name": "TIMON BUNG ブング 0.6g #172 ソリッドレッドグロー",
-      "price": "570 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=138116092",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -90223,20 +90193,20 @@
     "jh138116035": {
       "uid": "jh138116035",
       "name": "TIMON BUNG ブング 0.6g #168 タッキーブラウン",
-      "price": "570 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=138116035",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
     "jh138116024": {
       "uid": "jh138116024",
       "name": "TIMON BUNG ブング 0.6g #167 グローペレット",
-      "price": "570 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=138116024",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -90323,10 +90293,10 @@
     "jh138115869": {
       "uid": "jh138115869",
       "name": "TIMON BUNG ブング 0.4g #168 タッキーブラウン",
-      "price": "570 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=138115869",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -91230,26 +91200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh136399946": {
-      "uid": "jh136399946",
-      "name": "ValkeIN ハイバースト1.3g #LT7 イエロー/ブラック",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136399946",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136399925": {
-      "uid": "jh136399925",
-      "name": "ValkeIN ハイバースト1.3g #LT4 グリーンフィニッシュ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136399925",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh136399914": {
       "uid": "jh136399914",
       "name": "ValkeIN ハイバースト1.3g #LT3 レッドフィニッシュ",
@@ -91850,26 +91800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh135436478": {
-      "uid": "jh135436478",
-      "name": "なぶら家 Exceed エクシード 2.4g #NO.16 YGピンク",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=135436478",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh135192379": {
-      "uid": "jh135192379",
-      "name": "DAYSPROUT チャタクラDR #C-20 ベリーブルーチョコ",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=135192379",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh135192243": {
       "uid": "jh135192243",
       "name": "DAYSPROUT チャタクラDR #C-4 静岡緑茶",
@@ -92465,16 +92395,6 @@
       "name": "New Drawer Hunt ハント 0.9g #T-17 ゴブリン",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=131723516",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh131723491": {
-      "uid": "jh131723491",
-      "name": "New Drawer Hunt ハント 0.9g #T-16 NO.1 同世代",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=131723491",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -94875,36 +94795,6 @@
       "name": "タックルハウス マイクロシケイダー F #ブッチョBB【オフィスユーカリ】",
       "price": "1,480 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=126523601",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh126522771": {
-      "uid": "jh126522771",
-      "name": "TIMON ちびパニクラSR #神ダークアース",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=126522771",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh126522742": {
-      "uid": "jh126522742",
-      "name": "TIMON ちびパニクラSR #ゴンティーラッシュグローⅡ",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=126522742",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh126506738": {
-      "uid": "jh126506738",
-      "name": "ロデオクラフト ノア NOA 1.5g #US-13 ピンクゴールド【有頂天】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=126506738",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102131,5 +102021,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T16:36:42.019060+03:00"
+  "last_check": "2026-12-18T16:45:41.100312+03:00"
 }
