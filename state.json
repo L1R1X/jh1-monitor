@@ -6130,11 +6130,61 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193161270": {
+      "uid": "jh193161270",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #20 ヤジーシルホワ UV【TIMON】",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161270",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161224": {
+      "uid": "jh193161224",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161224",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161204": {
+      "uid": "jh193161204",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161204",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161191": {
+      "uid": "jh193161191",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161191",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
       "price": "805 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193161144",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161143": {
+      "uid": "jh193161143",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #16 PAPA オレ",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161143",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -28745,16 +28795,6 @@
       "name": "ValkeIN ハイドラム 100S #C229 アユ",
       "price": "2,800 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187569186",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187569182": {
-      "uid": "jh187569182",
-      "name": "ValkeIN ハイドラム 100S #C228 ワカサギ",
-      "price": "2,800 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187569182",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66520,26 +66560,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh166352743": {
-      "uid": "jh166352743",
-      "name": "ロデオクラフト ノア NOA BOSS 3.5g #グリーンチャート【1091】",
-      "price": "580 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=166352743",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh166352684": {
-      "uid": "jh166352684",
-      "name": "ロデオクラフト ノア NOA-B 2.6g #グリーンチャート【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=166352684",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh166352563": {
       "uid": "jh166352563",
       "name": "ロデオクラフト ノア NOA 1.8g #グリーンチャート【1091】",
@@ -102371,5 +102391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T10:55:41.101594+03:00"
+  "last_check": "2026-12-18T11:04:51.461163+03:00"
 }
