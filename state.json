@@ -17400,16 +17400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190156944": {
-      "uid": "jh190156944",
-      "name": "ハンクル Shad 55SS AREA #YURAYURA RED",
-      "price": "1,470 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190156944",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190156942": {
       "uid": "jh190156942",
       "name": "ハンクル Shad 55SS AREA #YURAYURA CHART",
@@ -101991,5 +101981,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T17:55:42.457305+03:00"
+  "last_check": "2026-12-18T18:06:15.246306+03:00"
 }
