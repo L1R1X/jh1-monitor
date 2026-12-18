@@ -5730,6 +5730,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193262007": {
+      "uid": "jh193262007",
+      "name": "スミス くるん Type1 1.1g #06 クリアーチャート",
+      "price": "760 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193262007",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193262004": {
       "uid": "jh193262004",
       "name": "スミス くるん Type1 1.1g #05 FLチャート",
@@ -57700,6 +57710,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173954095": {
+      "uid": "jh173954095",
+      "name": "TIMON リクーゼ 1.0g #37 からし",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954095",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173868141": {
       "uid": "jh173868141",
       "name": "IOS-Factory ACRISTAⅡ Aタイプ #ピンク",
@@ -101771,5 +101791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T08:25:52.376326+03:00"
+  "last_check": "2026-12-18T08:35:20.885567+03:00"
 }
