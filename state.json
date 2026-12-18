@@ -19610,16 +19610,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189792400": {
-      "uid": "jh189792400",
-      "name": "ロブルアー バービーガール SS #19 キラキラ豆腐yoh!",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189792400",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189792397": {
       "uid": "jh189792397",
       "name": "ロブルアー バービーガール SS #18 ぽむプリ",
@@ -63010,16 +63000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh169733409": {
-      "uid": "jh169733409",
-      "name": "ValkeIN ハイバースト1.0g #8 ピンク",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169733409",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh169733403": {
       "uid": "jh169733403",
       "name": "ValkeIN ハイバースト1.0g #7 オレンジ",
@@ -63615,16 +63595,6 @@
       "name": "ValkeIN ハイバースト0.8g #AJM7【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169446434",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh169446405": {
-      "uid": "jh169446405",
-      "name": "ValkeIN ハイバースト0.8g #AJM6【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169446405",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66625,16 +66595,6 @@
       "name": "ロデオクラフト QM キューム 2.8g #グリーンチャート【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=166354749",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh166352963": {
-      "uid": "jh166352963",
-      "name": "ValkeIN アストラル 2.4g #グリーンチャート【1091】",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=166352963",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102501,5 +102461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T13:14:07.711422+03:00"
+  "last_check": "2026-12-18T13:26:04.524066+03:00"
 }
