@@ -11010,6 +11010,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh191575350": {
+      "uid": "jh191575350",
+      "name": "アイジェットリンク ワキザシ 0.5g #KC10 黒",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191575350",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh191573701": {
       "uid": "jh191573701",
       "name": "TIMON マイクロパニクラ MR-SS #タッキーBPゴーストブラウン",
@@ -16145,6 +16155,16 @@
       "name": "アイジェットリンク ワキザシ 0.5g #KC06 レンガ",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190525443",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190525412": {
+      "uid": "jh190525412",
+      "name": "アイジェットリンク ワキザシ 0.5g #KC02 ピンク",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190525412",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101701,5 +101721,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T07:15:46.774195+03:00"
+  "last_check": "2026-12-18T07:24:47.982486+03:00"
 }
