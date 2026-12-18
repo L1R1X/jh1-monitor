@@ -20,16 +20,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195300569": {
-      "uid": "jh195300569",
-      "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #RG BONE",
-      "price": "1,455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195300569",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195300560": {
       "uid": "jh195300560",
       "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #TOPPING FOOD GLOW",
@@ -5025,16 +5015,6 @@
       "name": "ロブルアー バービーガール F #LT6 マジョクリ",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193470082",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193470079": {
-      "uid": "jh193470079",
-      "name": "ロブルアー バービーガール F #LT5 ピーチでいず",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193470079",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -82200,6 +82180,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh148662548": {
+      "uid": "jh148662548",
+      "name": "サウリブ marcus マルカス 1.5g #SP008 メグカラ",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=148662548",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh148662541": {
+      "uid": "jh148662541",
+      "name": "サウリブ marcus マルカス 1.5g #SP007 カラオレ",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=148662541",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh148662417": {
       "uid": "jh148662417",
       "name": "サウリブ marcus マルカス 1.1g #SP14 プチオレ",
@@ -101911,5 +101911,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T01:45:03.850503+03:00"
+  "last_check": "2026-12-19T01:51:21.583166+03:00"
 }
