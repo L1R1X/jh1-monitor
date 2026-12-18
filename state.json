@@ -4320,16 +4320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193544381": {
-      "uid": "jh193544381",
-      "name": "EVERGREEN アルチザン AATS-61ML/RF",
-      "price": "77,900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193544381",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193542775": {
       "uid": "jh193542775",
       "name": "ValkeIN ハイバースト2.0g #82 オイシイキウイ",
@@ -102011,5 +102001,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T16:55:38.004438+03:00"
+  "last_check": "2026-12-18T17:05:34.347003+03:00"
 }
