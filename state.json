@@ -67660,6 +67660,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh165513809": {
+      "uid": "jh165513809",
+      "name": "TIMON クロボール 2.0g #Ueインパクトペレット",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165513809",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh165513502": {
       "uid": "jh165513502",
       "name": "TIMON クロボール 2.0g #ショボクレ抹茶ラテ",
@@ -94700,6 +94710,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh126807526": {
+      "uid": "jh126807526",
+      "name": "TIMON クロボール 2.0g #ショボクレきばみちゃ",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=126807526",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh126807510": {
       "uid": "jh126807510",
       "name": "TIMON クロボール 2.0g #ショボクレみどろ",
@@ -94715,6 +94735,16 @@
       "name": "TIMON クロボール 2.0g #ショボクレカフェ",
       "price": "625 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=126807493",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh126807479": {
+      "uid": "jh126807479",
+      "name": "TIMON クロボール 2.0g #ショボクレおこし",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=126807479",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102021,5 +102051,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T09:15:45.788495+03:00"
+  "last_check": "2026-12-18T09:26:07.154376+03:00"
 }
