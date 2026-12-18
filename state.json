@@ -49880,16 +49880,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179040790": {
-      "uid": "jh179040790",
-      "name": "Deep Paradox グラビティ 1.65g 全色アソート1セット20枚入り",
-      "price": "12,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040790",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179040285": {
       "uid": "jh179040285",
       "name": "Deep Paradox グラビティ 1.65g #20 マッチーラグーン",
@@ -61795,6 +61785,16 @@
       "name": "スミス パニッシュ エリア 55F #17 シャンパンベイト",
       "price": "1,470 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=170387568",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh170326794": {
+      "uid": "jh170326794",
+      "name": "オフィスユーカリ custom グラスホッパー SP #ケイタヴェルデUV",
+      "price": "1,450 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=170326794",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101901,5 +101901,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T02:06:09.929595+03:00"
+  "last_check": "2026-12-19T02:14:48.146794+03:00"
 }
