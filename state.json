@@ -8870,16 +8870,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192113789": {
-      "uid": "jh192113789",
-      "name": "ValkeIN シャインライド NANO #ARK5",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192113789",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192113788": {
       "uid": "jh192113788",
       "name": "ValkeIN シャインライド NANO #ARK4",
@@ -51010,16 +51000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh178631189": {
-      "uid": "jh178631189",
-      "name": "サウリブ Shaath P シャース ピー 1.4g #9 シルバーブルー",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178631189",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh178631188": {
       "uid": "jh178631188",
       "name": "サウリブ Shaath P シャース ピー 1.4g #8 シルバー",
@@ -52795,6 +52775,16 @@
       "name": "九重ルアーズ ココニョロインジェクション #NC8 冷凍みかんグロー",
       "price": "1,300 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=177931384",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh177931376": {
+      "uid": "jh177931376",
+      "name": "九重ルアーズ ココニョロインジェクション #NC7 メロンソーダグロー",
+      "price": "1,300 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=177931376",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102421,5 +102411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T13:35:51.564134+03:00"
+  "last_check": "2026-12-18T13:44:40.770014+03:00"
 }
