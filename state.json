@@ -860,6 +860,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194527775": {
+      "uid": "jh194527775",
+      "name": "ValkeIN ブラックブラスト 1.8g #メロンソーダ【1091】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194527775",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194527743": {
       "uid": "jh194527743",
       "name": "ValkeIN ブラックブラスト 2.2g #ブロンズエンド【1091】",
@@ -101751,5 +101761,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T08:05:10.909873+03:00"
+  "last_check": "2026-12-18T08:15:04.102569+03:00"
 }
