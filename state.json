@@ -47980,6 +47980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180079603": {
+      "uid": "jh180079603",
+      "name": "TIMON ロミー 3.9g #218 ダイゴマシマシウズラ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180079603",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180079595": {
       "uid": "jh180079595",
       "name": "TIMON ロミー 3.9g #217 メイメツカラシ",
@@ -90563,7 +90573,7 @@
     "jh137512979": {
       "uid": "jh137512979",
       "name": "TIMON ティアロ1.6g #4 蛍光ピンク",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=137512979",
       "shop": "JH",
       "extra": "",
@@ -98893,7 +98903,7 @@
     "jh107407857": {
       "uid": "jh107407857",
       "name": "TIMON ティアロ1.6g #33 オリーブ",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=107407857",
       "shop": "JH",
       "extra": "",
@@ -101761,5 +101771,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T08:15:04.102569+03:00"
+  "last_check": "2026-12-18T08:25:52.376326+03:00"
 }
