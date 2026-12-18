@@ -57680,11 +57680,61 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173954538": {
+      "uid": "jh173954538",
+      "name": "TIMON リクーゼ 1.0g #ダイゴミクス",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954538",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954522": {
+      "uid": "jh173954522",
+      "name": "TIMON リクーゼ 1.0g #211 キラオリーブ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954522",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954506": {
+      "uid": "jh173954506",
+      "name": "TIMON リクーゼ 1.0g #210 ブルーハワイ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954506",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954491": {
+      "uid": "jh173954491",
+      "name": "TIMON リクーゼ 1.0g #209 サンセット",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954491",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173954476": {
       "uid": "jh173954476",
       "name": "TIMON リクーゼ 1.0g #208 元気ハツラツ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173954476",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954457": {
+      "uid": "jh173954457",
+      "name": "TIMON リクーゼ 1.0g #207 枯れ金",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954457",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -57700,11 +57750,61 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173954327": {
+      "uid": "jh173954327",
+      "name": "TIMON リクーゼ 1.0g #176 ヤジーセカンドゴールド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954327",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954284": {
+      "uid": "jh173954284",
+      "name": "TIMON リクーゼ 1.0g #162 ダイゴシークレットグロー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954284",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173954259": {
       "uid": "jh173954259",
       "name": "TIMON リクーゼ 1.0g #160 ダイゴシークレットグリーン",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173954259",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954206": {
+      "uid": "jh173954206",
+      "name": "TIMON リクーゼ 1.0g #128 山葵",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954206",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954174": {
+      "uid": "jh173954174",
+      "name": "TIMON リクーゼ 1.0g #119 タッキーGペレット",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954174",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954115": {
+      "uid": "jh173954115",
+      "name": "TIMON リクーゼ 1.0g #ダイゴマイトII",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954115",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101791,5 +101891,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T08:35:20.885567+03:00"
+  "last_check": "2026-12-18T08:45:45.117755+03:00"
 }
