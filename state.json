@@ -16310,11 +16310,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190432040": {
+      "uid": "jh190432040",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #6 Tボールチョコ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190432040",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190432035": {
       "uid": "jh190432035",
       "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #2 枝豆監督",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190432035",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190432028": {
+      "uid": "jh190432028",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #1 桃色監督",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190432028",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -19605,6 +19625,16 @@
       "name": "ValkeIN ヴァルキャノン 2.8g #カタメあっさりラメチャッチャ【有頂天】",
       "price": "790 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189690983",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189681615": {
+      "uid": "jh189681615",
+      "name": "ロデオクラフト RC ワウ 37FII♪ #FOCUSおまめ",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189681615",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101671,5 +101701,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T06:55:19.331671+03:00"
+  "last_check": "2026-12-18T07:06:13.676666+03:00"
 }
