@@ -15840,6 +15840,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190531203": {
+      "uid": "jh190531203",
+      "name": "LEVITATION スプールスリーブ #スモーク",
+      "price": "990 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190531203",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190525933": {
       "uid": "jh190525933",
       "name": "アイジェットリンク ワキザシ 0.8g #放流2号",
@@ -41835,6 +41845,16 @@
       "name": "ロデオクラフト にゃんプップ ラトルin #1 クリアー",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181703504",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181682770": {
+      "uid": "jh181682770",
+      "name": "IOS-Factory ダイワ Direct 23系 #ブラック",
+      "price": "7,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181682770",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101361,5 +101381,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T04:25:03.490481+03:00"
+  "last_check": "2026-12-18T04:35:11.524636+03:00"
 }
