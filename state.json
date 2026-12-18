@@ -6270,16 +6270,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161143": {
-      "uid": "jh193161143",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #16 PAPA オレ",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161143",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161135": {
       "uid": "jh193161135",
       "name": "ALFRED クリアアルフ 0.8g #T-06 イトミミズ",
@@ -50995,6 +50985,16 @@
       "name": "サウリブ Shaath P シャース ピー 1.4g #10 UVライム",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178631191",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178631189": {
+      "uid": "jh178631189",
+      "name": "サウリブ Shaath P シャース ピー 1.4g #9 シルバーブルー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178631189",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102411,5 +102411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T13:44:40.770014+03:00"
+  "last_check": "2026-12-18T13:55:34.122931+03:00"
 }
