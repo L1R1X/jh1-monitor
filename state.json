@@ -20420,16 +20420,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189586457": {
-      "uid": "jh189586457",
-      "name": "FPBルアーズ ビーハート 2.3g #6 ハイドチャート",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189586457",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189586397": {
       "uid": "jh189586397",
       "name": "FPBルアーズ ビーハート 2.3g #5 青銀",
@@ -58195,6 +58185,16 @@
       "name": "ValkeIN クーガ DimensionL SS #三ケ日みかん【1091】",
       "price": "1,705 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173601021",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173600960": {
+      "uid": "jh173600960",
+      "name": "ValkeIN クーガディメンションL F #三ケ日みかん【1091】",
+      "price": "1,705 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173600960",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102131,5 +102131,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T16:06:24.892039+03:00"
+  "last_check": "2026-12-18T16:14:36.789265+03:00"
 }
