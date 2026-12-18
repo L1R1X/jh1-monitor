@@ -61800,16 +61800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh170326794": {
-      "uid": "jh170326794",
-      "name": "オフィスユーカリ custom グラスホッパー SP #ケイタヴェルデUV",
-      "price": "1,450 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=170326794",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh170326788": {
       "uid": "jh170326788",
       "name": "オフィスユーカリ custom グラスホッパー SP #けいたっ茶",
@@ -101911,5 +101901,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T01:56:50.144886+03:00"
+  "last_check": "2026-12-19T02:06:09.929595+03:00"
 }
