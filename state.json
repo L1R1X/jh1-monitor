@@ -1,5 +1,15 @@
 {
   "items": {
+    "jh195278366": {
+      "uid": "jh195278366",
+      "name": "FULLCLIP マルチマウントフリップ FSD-040 #XMCB【1091】",
+      "price": "7,900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195278366",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -25,6 +35,16 @@
       "name": "ラッキークラフト WAH ワウ 33F #バインド【HERO'S】",
       "price": "1,400 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195274560",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195269697": {
+      "uid": "jh195269697",
+      "name": "ロブルアー ケーニッヒ ゾナー KZ63-MH【1091ブラウン】",
+      "price": "74,100 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195269697",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101381,5 +101401,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T04:44:44.911214+03:00"
+  "last_check": "2026-12-18T04:54:54.726714+03:00"
 }
