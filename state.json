@@ -70,6 +70,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195277397": {
+      "uid": "jh195277397",
+      "name": "ラッキークラフト ワウ 37F #サクラミソRG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277397",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195277389": {
+      "uid": "jh195277389",
+      "name": "ラッキークラフト ワウ 37F #サクラミソGG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277389",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195277372": {
       "uid": "jh195277372",
       "name": "ラッキークラフト WAH ワウ 33F #レッドラム",
@@ -80,11 +100,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195277366": {
+      "uid": "jh195277366",
+      "name": "ラッキークラフト WAH ワウ 33F #サクラミソGG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277366",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195274560": {
       "uid": "jh195274560",
       "name": "ラッキークラフト WAH ワウ 33F #バインド【HERO'S】",
       "price": "1,400 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195274560",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274559": {
+      "uid": "jh195274559",
+      "name": "ラッキークラフト WAH ワウ 33F #シュバルツ【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274559",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -1045,6 +1085,16 @@
       "name": "ValkeIN シャインライド 55 #泥粘土",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194509488",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194509483": {
+      "uid": "jh194509483",
+      "name": "ValkeIN シャインライド 55 #スルーパステル",
+      "price": "1,615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194509483",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -6310,6 +6360,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193137230": {
+      "uid": "jh193137230",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #サイゲデリック",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193137230",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193137227": {
+      "uid": "jh193137227",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #オレオーク",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193137227",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193137221": {
       "uid": "jh193137221",
       "name": "DAYSPROUT ピコイーグルプレイヤーF #KMクリアー",
@@ -7975,6 +8045,16 @@
       "name": "KARTELLAS ウルキ22 Type HV #10 桜",
       "price": "1,300 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192500177",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192471630": {
+      "uid": "jh192471630",
+      "name": "DAIWA ワブクラJr.25F SR#レッドグローライン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192471630",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -11115,6 +11195,16 @@
       "name": "TIMON マイクロパニクラ MR-SS #ヤジーボンズ",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191573234",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191573162": {
+      "uid": "jh191573162",
+      "name": "TIMON マイクロパニクラ MR-SS #エンドグローペレオリーブ",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191573162",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -20050,6 +20140,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189661736": {
+      "uid": "jh189661736",
+      "name": "TIMON キビパニ MR-SS #エンドパンプキン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661736",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189661734": {
       "uid": "jh189661734",
       "name": "TIMON キビパニ MR-SS #蛍光ピンク",
@@ -27080,6 +27180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188045083": {
+      "uid": "jh188045083",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #アワードブラウン",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188045083",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188045076": {
       "uid": "jh188045076",
       "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #イカ焼きそば",
@@ -27105,6 +27215,16 @@
       "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #オリカフェトラッド",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188044829",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188044804": {
+      "uid": "jh188044804",
+      "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #静岡緑茶",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188044804",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -28275,6 +28395,16 @@
       "name": "NOSENTIC -GABU- 24S #2 カノ着火ファイア",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187633679",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187633677": {
+      "uid": "jh187633677",
+      "name": "NOSENTIC -GABU- 24S #1 お祈りレッド",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187633677",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -31835,6 +31965,16 @@
       "name": "ムカイ バックストローク 55S #チカチカ",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=185984564",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh185984562": {
+      "uid": "jh185984562",
+      "name": "ムカイ バックストローク 55S #クラッシュレインボー",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=185984562",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -47260,26 +47400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180494288": {
-      "uid": "jh180494288",
-      "name": "Deep Paradox Gravity 1.35g #7 SHINBA",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180494288",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180494285": {
-      "uid": "jh180494285",
-      "name": "Deep Paradox Gravity 1.35g #6 魔女黒金",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180494285",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180494279": {
       "uid": "jh180494279",
       "name": "Deep Paradox Gravity 1.35g #5 ゲンちゃんセカンド",
@@ -50875,16 +50995,6 @@
       "name": "サウリブ Shaath P シャース ピー 1.4g #3 放流レンジャー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178631175",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178631174": {
-      "uid": "jh178631174",
-      "name": "サウリブ Shaath P シャース ピー 1.4g #2 オレ金",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178631174",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90090,6 +90200,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh138409368": {
+      "uid": "jh138409368",
+      "name": "TIMON ちびタップダンサー #ショボクレグロー",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138409368",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh138139799": {
       "uid": "jh138139799",
       "name": "TIMON ちびダートラン #ソリッドレッドグロー",
@@ -102261,5 +102381,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T10:05:20.829368+03:00"
+  "last_check": "2026-12-18T10:15:13.143765+03:00"
 }
