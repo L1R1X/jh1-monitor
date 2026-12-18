@@ -200,16 +200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195262102": {
-      "uid": "jh195262102",
-      "name": "パームス リトルダイナー グランデガノフ 31S #ラストホタル",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195262102",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195261994": {
       "uid": "jh195261994",
       "name": "パームス リトルダイナー グランデガノフ 31S #ひのえ2",
@@ -1120,16 +1110,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509467": {
-      "uid": "jh194509467",
-      "name": "ValkeIN シャインライド 55 #DOKUキノコ",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509467",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509464": {
       "uid": "jh194509464",
       "name": "ValkeIN シャインライド 55 #フライングアーミー",
@@ -1755,16 +1735,6 @@
       "name": "1089工房 さかさにょろ SLIM 70XS #1 クリアー",
       "price": "1,760 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194412733",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194356026": {
-      "uid": "jh194356026",
-      "name": "エバーグリーン クラッシュダイバー 40F #53 コハク",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194356026",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -47400,6 +47370,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180494288": {
+      "uid": "jh180494288",
+      "name": "Deep Paradox Gravity 1.35g #7 SHINBA",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180494288",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180494285": {
+      "uid": "jh180494285",
+      "name": "Deep Paradox Gravity 1.35g #6 魔女黒金",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180494285",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180494279": {
       "uid": "jh180494279",
       "name": "Deep Paradox Gravity 1.35g #5 ゲンちゃんセカンド",
@@ -50995,6 +50985,16 @@
       "name": "サウリブ Shaath P シャース ピー 1.4g #3 放流レンジャー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178631175",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178631174": {
+      "uid": "jh178631174",
+      "name": "サウリブ Shaath P シャース ピー 1.4g #2 オレ金",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178631174",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102381,5 +102381,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T10:15:13.143765+03:00"
+  "last_check": "2026-12-18T10:24:22.924110+03:00"
 }
