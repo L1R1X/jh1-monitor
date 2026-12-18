@@ -25540,16 +25540,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188254488": {
-      "uid": "jh188254488",
-      "name": "ロデオクラフト RCドリフトスピン47 2.5g #25 ミルクココア",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254488",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188254483": {
       "uid": "jh188254483",
       "name": "ロデオクラフト RCドリフトスピン47 2.5g #23 サンドベージュ(マット)",
@@ -59705,16 +59695,6 @@
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #56 キャメルココア",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014690",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014575": {
-      "uid": "jh172014575",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #19 鉄板!!北関東",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014575",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100090,6 +100070,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh100053756": {
+      "uid": "jh100053756",
+      "name": "ロデオクラフト プチモカSR SS #2014 ノブカラー",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=100053756",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh100052406": {
       "uid": "jh100052406",
       "name": "ロデオクラフト モカDR F 2HOOK #クリアー（マット）",
@@ -102531,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T12:36:00.253674+03:00"
+  "last_check": "2026-12-18T12:44:13.888982+03:00"
 }
