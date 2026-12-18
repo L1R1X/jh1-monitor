@@ -8650,6 +8650,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192113796": {
+      "uid": "jh192113796",
+      "name": "ValkeIN ライオーム NANO #ARK3",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192113796",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192113795": {
       "uid": "jh192113795",
       "name": "ValkeIN ライオーム NANO #ARK2",
@@ -97790,6 +97800,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh111503383": {
+      "uid": "jh111503383",
+      "name": "TIMON クロボール 2.0g #クリアー",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=111503383",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh111503369": {
       "uid": "jh111503369",
       "name": "TIMON クロボール 2.0g #イエローオリーブ",
@@ -102001,5 +102021,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-18T09:06:51.277557+03:00"
+  "last_check": "2026-12-18T09:15:45.788495+03:00"
 }
