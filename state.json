@@ -54600,16 +54600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh176665097": {
-      "uid": "jh176665097",
-      "name": "ValkeIN ハイバースト0.8g #75 ポーカーブラウン",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=176665097",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh176665090": {
       "uid": "jh176665090",
       "name": "ValkeIN ハイバースト0.8g #74 ゴールデンブラウン",
@@ -102261,5 +102251,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T01:54:24.072532+03:00"
+  "last_check": "2026-12-20T02:05:16.771092+03:00"
 }
