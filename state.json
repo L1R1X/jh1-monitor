@@ -6160,26 +6160,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161204": {
-      "uid": "jh193161204",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161204",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193161191": {
-      "uid": "jh193161191",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161191",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
@@ -72590,16 +72570,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh158240935": {
-      "uid": "jh158240935",
-      "name": "New Drawer Hunt GRANDE 1.3g #T-4 油田",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=158240935",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh158240921": {
       "uid": "jh158240921",
       "name": "New Drawer Hunt GRANDE 1.3g #T-3 ピンク○",
@@ -101831,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T05:45:07.541658+03:00"
+  "last_check": "2026-12-19T05:55:40.208980+03:00"
 }
