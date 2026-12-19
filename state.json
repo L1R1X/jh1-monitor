@@ -860,6 +860,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195031856": {
+      "uid": "jh195031856",
+      "name": "1089工房 ラトリンボトムにょろ 30S #4 GLOW&GLOW",
+      "price": "1,550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195031856",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195031851": {
       "uid": "jh195031851",
       "name": "1089工房 ラトリンボトムにょろ 30S #3 ういろう三色",
@@ -1370,11 +1380,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194509458": {
+      "uid": "jh194509458",
+      "name": "ValkeIN シャインライド 55 #ジャストショットピンク",
+      "price": "1,615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194509458",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194509450": {
       "uid": "jh194509450",
       "name": "ValkeIN シャインライド 55 #コアピンク",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194509450",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194509437": {
+      "uid": "jh194509437",
+      "name": "ValkeIN シャインライド 55 #マットメタルオリーブ",
+      "price": "1,615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194509437",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -7745,16 +7775,6 @@
       "name": "Deep Paradox タイソン 1.6g #12 マッディグリーン",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192651170",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192650908": {
-      "uid": "jh192650908",
-      "name": "Deep Paradox タイソン 1.6g #3 コバユウの金",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650908",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -17370,6 +17390,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190240798": {
+      "uid": "jh190240798",
+      "name": "DAYSPROUT ピコピコイーグルプレーヤー MS #03 PPほうれん草",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190240798",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190240795": {
+      "uid": "jh190240795",
+      "name": "DAYSPROUT ピコピコイーグルプレーヤー MS #02 茶器ピンク",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190240795",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190240727": {
       "uid": "jh190240727",
       "name": "DAYSPROUT DSベビーバイブ G2 #PPオリ株",
@@ -24555,16 +24595,6 @@
       "name": "ウォーターランド アルミん 3.4g #BLG",
       "price": "700 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188613613",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188613532": {
-      "uid": "jh188613532",
-      "name": "ウォーターランド アルミん 2.5g #CHS",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188613532",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -54885,16 +54915,6 @@
       "name": "サウリブ Shaath シャース 1.9g #チークロ【有頂天】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=176091983",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh176091889": {
-      "uid": "jh176091889",
-      "name": "サウリブ Shaath シャース 2.3g #スパークルライム【有頂天】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=176091889",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102521,5 +102541,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T12:04:55.554705+03:00"
+  "last_check": "2026-12-19T12:16:43.824391+03:00"
 }
