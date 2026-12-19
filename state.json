@@ -1400,16 +1400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194457364": {
-      "uid": "jh194457364",
-      "name": "DAYSPROUT イーグルプレーヤー55DT F #6 ゴールデンヤマメ",
-      "price": "1,470 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194457364",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194435821": {
       "uid": "jh194435821",
       "name": "ValkeIN スネイザー F #キラキラウォーターメロン【1091】",
@@ -29395,6 +29385,16 @@
       "name": "New Drawer BANNA バンナ 1.7g #T-30 ウロボロス",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186940358",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh186940343": {
+      "uid": "jh186940343",
+      "name": "New Drawer BANNA バンナ 1.7g #T-29 鬼鮫",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186940343",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101791,5 +101791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T04:45:57.107359+03:00"
+  "last_check": "2026-12-19T04:49:48.626503+03:00"
 }
