@@ -78600,16 +78600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154860395": {
-      "uid": "jh154860395",
-      "name": "ロデオクラフト BF 1.4g #79 K.F IV",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154860395",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154859835": {
       "uid": "jh154859835",
       "name": "ロデオクラフト BF 1.4g #75 N.O2(奥山カラー)",
@@ -102491,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T10:45:38.059623+03:00"
+  "last_check": "2026-12-19T10:54:43.541199+03:00"
 }
