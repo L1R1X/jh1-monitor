@@ -5640,16 +5640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193381803": {
-      "uid": "jh193381803",
-      "name": "New Drawer BANNA バンナ 1.4g #T-46 シルベスタ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193381803",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193381793": {
       "uid": "jh193381793",
       "name": "New Drawer BANNA バンナ 1.4g #T-45 早熟マンゴー",
@@ -81600,6 +81590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh149315526": {
+      "uid": "jh149315526",
+      "name": "ValkeIN ヘイズ F #キラキラウォーターメロン【1091】",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=149315526",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh149315498": {
       "uid": "jh149315498",
       "name": "ValkeIN ヘイズ F #Ｇパン【1091】",
@@ -102491,5 +102491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T10:06:13.892281+03:00"
+  "last_check": "2026-12-19T10:11:17.473892+03:00"
 }
