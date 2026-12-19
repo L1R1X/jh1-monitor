@@ -11870,16 +11870,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191468318": {
-      "uid": "jh191468318",
-      "name": "ValkeIN フィールビルキャップ #デニムアッシュ",
-      "price": "6,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191468318",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191468286": {
       "uid": "jh191468286",
       "name": "ValkeIN フィールビルキャップ #ブラック",
@@ -54595,6 +54585,16 @@
       "name": "ValkeIN ハイバースト0.8g #80 おいしい桃",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=176665102",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh176665097": {
+      "uid": "jh176665097",
+      "name": "ValkeIN ハイバースト0.8g #75 ポーカーブラウン",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176665097",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102251,5 +102251,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T02:05:16.771092+03:00"
+  "last_check": "2026-12-20T02:15:01.103637+03:00"
 }
