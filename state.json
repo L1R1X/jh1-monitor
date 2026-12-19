@@ -7710,16 +7710,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192651170": {
-      "uid": "jh192651170",
-      "name": "Deep Paradox タイソン 1.6g #12 マッディグリーン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192651170",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192650841": {
       "uid": "jh192650841",
       "name": "Deep Paradox TYSON 1.3g #15 マッチーラグーン",
@@ -40195,6 +40185,26 @@
       "name": "ラッキークラフト アンフェア 63 SLIM MAX SS #煎茶",
       "price": "1,381 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183041105",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183029184": {
+      "uid": "jh183029184",
+      "name": "オフィスユーカリ B-SPARK 2.5g #三ケ日みかん【1091】",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183029184",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183029168": {
+      "uid": "jh183029168",
+      "name": "オフィスユーカリ B-SPARK 2.5g #カフェマジョ【1091】",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183029168",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102301,5 +102311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T18:35:14.727278+03:00"
+  "last_check": "2026-12-19T18:44:10.101277+03:00"
 }
