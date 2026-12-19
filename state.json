@@ -500,16 +500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195173919": {
-      "uid": "jh195173919",
-      "name": "HERO'S dopamine 1.6g #11 Coreオリーブ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173919",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195173827": {
       "uid": "jh195173827",
       "name": "HERO'S dopamine 1.6g #4 ロジカルシルバー",
@@ -72000,6 +71990,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh159462258": {
+      "uid": "jh159462258",
+      "name": "ロデオクラフト ノア NOA BOSS 4.4g #49 キュウリ/ホワイト",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=159462258",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh159440365": {
       "uid": "jh159440365",
       "name": "VANFOOK エキスパートフック SW-21F #9 【50本入り】",
@@ -102421,5 +102421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T14:05:35.336049+03:00"
+  "last_check": "2026-12-19T14:16:13.683988+03:00"
 }
