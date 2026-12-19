@@ -23783,10 +23783,10 @@
     "jh188879643": {
       "uid": "jh188879643",
       "name": "なぶら家 accuracy アキュラシー1.2g #ムクロ【有頂天】",
-      "price": "475 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=188879643",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -23843,10 +23843,10 @@
     "jh188879530": {
       "uid": "jh188879530",
       "name": "なぶら家 accuracy アキュラシー0.6g #フリーティンググロー【有頂天】",
-      "price": "475 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=188879530",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -24595,16 +24595,6 @@
       "name": "ウォーターランド アルミん 5.0g #赤金ヤマメ【有頂天】",
       "price": "850 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188613351",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188613282": {
-      "uid": "jh188613282",
-      "name": "ウォーターランド アルミん 4.3g #グリメタヤマメ【有頂天】",
-      "price": "750 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188613282",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -25805,16 +25795,6 @@
       "name": "サウリブ Shaath P シャース ピー 1.1g #14 マッドからし",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188253332",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188253329": {
-      "uid": "jh188253329",
-      "name": "サウリブ Shaath P シャース ピー 1.1g #13 マッドオリーブ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188253329",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102421,5 +102401,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T15:05:58.434468+03:00"
+  "last_check": "2026-12-19T15:15:42.018044+03:00"
 }
