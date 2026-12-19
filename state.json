@@ -1,5 +1,15 @@
 {
   "items": {
+    "jh195312645": {
+      "uid": "jh195312645",
+      "name": "なぶら家 accuracy アキュラシー0.6g #2026ホワイトアイK",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195312645",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195310736": {
       "uid": "jh195310736",
       "name": "ValkeIN DainsleiF Code Graigan 6'1UL-TS",
@@ -2820,31 +2830,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193890960": {
-      "uid": "jh193890960",
-      "name": "DAIWA ワブクラJr.25SS DR#桜ミストレッドグロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890960",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193890951": {
       "uid": "jh193890951",
       "name": "DAIWA ワブクラJr.25SS DR#胡麻塩レッドグロー",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890951",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193890941": {
-      "uid": "jh193890941",
-      "name": "DAIWA ワブクラJr.25SS DR#胡麻塩グロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890941",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -6165,6 +6155,26 @@
       "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
       "price": "605 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193161224",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161204": {
+      "uid": "jh193161204",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161204",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193161191": {
+      "uid": "jh193161191",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161191",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -10975,6 +10985,16 @@
       "name": "ValkeIN ブラックブラスト 2.2g #ブランカ【TSカラー】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191635821",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191626982": {
+      "uid": "jh191626982",
+      "name": "FPBルアーズ ビーハート 3.5g #H2 スプリングスノー【ハコスチカラー】",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191626982",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -16280,6 +16300,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190525460": {
+      "uid": "jh190525460",
+      "name": "アイジェットリンク ワキザシ 0.5g #KC08 オリーブ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190525460",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190525450": {
       "uid": "jh190525450",
       "name": "アイジェットリンク ワキザシ 0.5g #KC07 カラシ",
@@ -20355,6 +20385,16 @@
       "name": "FPBルアーズ ビーハート 2.3g #7 クレオパトラ",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189586473",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189586457": {
+      "uid": "jh189586457",
+      "name": "FPBルアーズ ビーハート 2.3g #6 ハイドチャート",
+      "price": "540 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189586457",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -28223,10 +28263,10 @@
     "jh187636933": {
       "uid": "jh187636933",
       "name": "NOSENTIC -GABU- 24S 全色10色セット",
-      "price": "16,500 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=187636933",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -35205,6 +35245,16 @@
       "name": "ValkeIN ハイバースト0.8g #4 ホワイト",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184643140",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184643129": {
+      "uid": "jh184643129",
+      "name": "ValkeIN ハイバースト0.8g #3 ブラック",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184643129",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -44565,6 +44615,16 @@
       "name": "FPBルアーズ ナイアス 3.0g #A3 ナイチンゲール",
       "price": "655 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180942471",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180942449": {
+      "uid": "jh180942449",
+      "name": "FPBルアーズ ナイアス 3.0g #A1 ジェリーフィッシュ",
+      "price": "655 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180942449",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -57350,6 +57410,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh174270948": {
+      "uid": "jh174270948",
+      "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #15 レッドグロー",
+      "price": "655 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174270948",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh174270937": {
       "uid": "jh174270937",
       "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #14 グリーングロー",
@@ -58465,6 +58535,16 @@
       "name": "New Drawer Migthy マイティ 2.2g #T-2 白雷グロー",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173389000",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173329908": {
+      "uid": "jh173329908",
+      "name": "FPBルアーズ ビーハート 3.5g #15 ジンクリアブルー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173329908",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -63920,6 +64000,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh168620059": {
+      "uid": "jh168620059",
+      "name": "ValkeIN ハイバースト0.8g #6 カラシ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168620059",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh168497707": {
       "uid": "jh168497707",
       "name": "ロデオクラフト 999.9 Meister イエローウルフ 62ML",
@@ -66575,6 +66665,26 @@
       "name": "ValkeIN フィガー SS #レアルラッシュ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=166117707",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166117703": {
+      "uid": "jh166117703",
+      "name": "ValkeIN フィガー SS #ジャストショットピンク",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166117703",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166117700": {
+      "uid": "jh166117700",
+      "name": "ValkeIN フィガー SS #クリスシュガー",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166117700",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -87490,6 +87600,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh142344673": {
+      "uid": "jh142344673",
+      "name": "オフィスユーカリ B-SPARK 2.0g #15 T名人チョコ",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=142344673",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh142344658": {
       "uid": "jh142344658",
       "name": "オフィスユーカリ B-SPARK 2.0g #17 H変身チョコ",
@@ -90435,6 +90555,16 @@
       "name": "オフィスユーカリ B-SPARK 2.0g #2 グロー",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138044923",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138044902": {
+      "uid": "jh138044902",
+      "name": "オフィスユーカリ B-SPARK 2.0g #1 Rグロー",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138044902",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -98740,6 +98870,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh108305432": {
+      "uid": "jh108305432",
+      "name": "ロデオクラフト ノア NOA 1.5g #19 鉄板!!北関東",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=108305432",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh108305424": {
       "uid": "jh108305424",
       "name": "ロデオクラフト ノア NOA 1.5g #17 グロー（夜光）",
@@ -102081,5 +102221,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T07:55:58.477462+03:00"
+  "last_check": "2026-12-19T08:06:37.052954+03:00"
 }
