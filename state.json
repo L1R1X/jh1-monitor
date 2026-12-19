@@ -7750,31 +7750,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192651140": {
-      "uid": "jh192651140",
-      "name": "Deep Paradox タイソン 1.6g #11 ラッキーマン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192651140",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192651116": {
       "uid": "jh192651116",
       "name": "Deep Paradox タイソン 1.6g #10 蛍光ピンク",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192651116",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192650983": {
-      "uid": "jh192650983",
-      "name": "Deep Paradox タイソン 1.6g #4 ゲンちゃんセカンド",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650983",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102551,5 +102531,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T11:45:34.984126+03:00"
+  "last_check": "2026-12-19T11:55:40.596272+03:00"
 }
