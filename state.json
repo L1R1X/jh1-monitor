@@ -90600,16 +90600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh137514881": {
-      "uid": "jh137514881",
-      "name": "ロデオクラフト ノア NOA-S 1.4g #1 ゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=137514881",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh137513240": {
       "uid": "jh137513240",
       "name": "TIMON ティアロ1.6g #163 グレーアッシュ",
@@ -101831,5 +101821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T04:24:30.845219+03:00"
+  "last_check": "2026-12-19T04:35:59.844158+03:00"
 }
