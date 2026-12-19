@@ -60,26 +60,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313020": {
-      "uid": "jh195313020",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313020",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313012": {
-      "uid": "jh195313012",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313012",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -102461,5 +102441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T13:15:22.730873+03:00"
+  "last_check": "2026-12-19T13:25:40.055315+03:00"
 }
