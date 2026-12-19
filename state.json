@@ -21760,16 +21760,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189290493": {
-      "uid": "jh189290493",
-      "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.4",
-      "price": "1,440 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189290493",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189290487": {
       "uid": "jh189290487",
       "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.35",
@@ -24595,6 +24585,16 @@
       "name": "ウォーターランド アルミん 3.4g #BLG",
       "price": "700 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188613613",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188613532": {
+      "uid": "jh188613532",
+      "name": "ウォーターランド アルミん 2.5g #CHS",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188613532",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -50295,16 +50295,6 @@
       "name": "ムカイ Smash EX F #FULLピンク",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179046699",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179040790": {
-      "uid": "jh179040790",
-      "name": "Deep Paradox グラビティ 1.65g 全色アソート1セット20枚入り",
-      "price": "12,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040790",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102541,5 +102531,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T12:16:43.824391+03:00"
+  "last_check": "2026-12-19T12:25:41.232946+03:00"
 }
