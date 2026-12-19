@@ -7750,16 +7750,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192651116": {
-      "uid": "jh192651116",
-      "name": "Deep Paradox タイソン 1.6g #10 蛍光ピンク",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192651116",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192650908": {
       "uid": "jh192650908",
       "name": "Deep Paradox タイソン 1.6g #3 コバユウの金",
@@ -15663,7 +15653,7 @@
     "jh190775927": {
       "uid": "jh190775927",
       "name": "ロブルアー バービーガール F #20 透け透けジンタ",
-      "price": "1,425 ¥(税込)",
+      "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190775927",
       "shop": "JH",
       "extra": "",
@@ -102531,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T11:55:40.596272+03:00"
+  "last_check": "2026-12-19T12:04:55.554705+03:00"
 }
