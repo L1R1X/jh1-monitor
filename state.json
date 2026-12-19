@@ -36430,16 +36430,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184480577": {
-      "uid": "jh184480577",
-      "name": "ロブルアー ケーニッヒ スネーカー KS58-H",
-      "price": "71,250 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184480577",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184478126": {
       "uid": "jh184478126",
       "name": "ValkeIN DainsleiF 6’3ML-H Black Vespine",
@@ -50295,6 +50285,16 @@
       "name": "ムカイ Smash EX F #FULLピンク",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179046699",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh179040790": {
+      "uid": "jh179040790",
+      "name": "Deep Paradox グラビティ 1.65g 全色アソート1セット20枚入り",
+      "price": "12,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179040790",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102531,5 +102531,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T12:25:41.232946+03:00"
+  "last_check": "2026-12-19T12:36:00.226148+03:00"
 }
