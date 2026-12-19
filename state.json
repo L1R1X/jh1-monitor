@@ -1,30 +1,10 @@
 {
   "items": {
-    "jh195313196": {
-      "uid": "jh195313196",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026強化カラシ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313196",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195313192": {
       "uid": "jh195313192",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギブルー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195313192",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313172": {
-      "uid": "jh195313172",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313172",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69600,6 +69580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh163728198": {
+      "uid": "jh163728198",
+      "name": "neo-STYLE MAME TAWASHI 0.5g #MOY ブランク/イエロー",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=163728198",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh163723560": {
       "uid": "jh163723560",
       "name": "スミス スティル エリアチューン #22 ゴーストオリーブ",
@@ -70195,6 +70185,16 @@
       "name": "VANFOOK エキスパートフック SP-31F #10 【50本入り】",
       "price": "1,440 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=162397306",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh162397299": {
+      "uid": "jh162397299",
+      "name": "VANFOOK エキスパートフック SP-31F #5 【16本入り】",
+      "price": "540 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162397299",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102261,5 +102261,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T01:14:23.336763+03:00"
+  "last_check": "2026-12-20T01:25:49.232866+03:00"
 }
