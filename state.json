@@ -64200,16 +64200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh168422536": {
-      "uid": "jh168422536",
-      "name": "MEIHO VS-315DD",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168422536",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh168422519": {
       "uid": "jh168422519",
       "name": "MEIHO VS-318SD",
@@ -102311,5 +102301,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T22:55:57.363866+03:00"
+  "last_check": "2026-12-19T23:06:06.700792+03:00"
 }
