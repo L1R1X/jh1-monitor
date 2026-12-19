@@ -56820,16 +56820,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh174619651": {
-      "uid": "jh174619651",
-      "name": "X-BRAID UP-G リーダー V12 HARD #0.4号 2.4lb",
-      "price": "1,085 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=174619651",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh174533308": {
       "uid": "jh174533308",
       "name": "P-works P-tuner",
@@ -83400,6 +83390,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh147352067": {
+      "uid": "jh147352067",
+      "name": "ロブルアー モーストバービーハーフ F #GOカラチャ",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=147352067",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh147352064": {
       "uid": "jh147352064",
       "name": "ロブルアー モーストバービーハーフ F #GOブラウン",
@@ -101801,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T06:45:46.292353+03:00"
+  "last_check": "2026-12-19T06:54:26.637275+03:00"
 }
