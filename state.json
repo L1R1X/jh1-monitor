@@ -81600,16 +81600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh149315526": {
-      "uid": "jh149315526",
-      "name": "ValkeIN ヘイズ F #キラキラウォーターメロン【1091】",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149315526",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh149315498": {
       "uid": "jh149315498",
       "name": "ValkeIN ヘイズ F #Ｇパン【1091】",
@@ -102501,5 +102491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-19T09:55:12.552296+03:00"
+  "last_check": "2026-12-19T10:06:13.892281+03:00"
 }
