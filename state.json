@@ -50,31 +50,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313024": {
-      "uid": "jh195313024",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195313020": {
       "uid": "jh195313020",
       "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195313020",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313012": {
-      "uid": "jh195313012",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313012",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -25680,11 +25660,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188254434": {
+      "uid": "jh188254434",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #48 本日のラッキーカラー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188254434",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188254428": {
+      "uid": "jh188254428",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #41 ガチャピン",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188254428",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188254424": {
       "uid": "jh188254424",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #25 ミルクココア",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188254424",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188254408": {
+      "uid": "jh188254408",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #5 鉄板!!南関東",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188254408",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -38820,6 +38830,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh183507490": {
+      "uid": "jh183507490",
+      "name": "スミス 団子魚 DR-Low #08.サンドペレットRG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183507490",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh183507489": {
       "uid": "jh183507489",
       "name": "スミス 団子魚 DR-Low #07.トリックブラウンRG",
@@ -51600,6 +51620,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh178499148": {
+      "uid": "jh178499148",
+      "name": "TIMON ティアロ1.6g #221 イトカツグリメタPRG",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178499148",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178499144": {
+      "uid": "jh178499144",
+      "name": "TIMON ティアロ1.6g #220 カドキンファースト",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178499144",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh178499137": {
       "uid": "jh178499137",
       "name": "TIMON ティアロ1.6g #219 ゲンコツヤジーマイト",
@@ -59715,6 +59755,16 @@
       "name": "ロデオクラフト RCドリフトスピン47 2.5g #12 X.Oオリーブ",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014818",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh172014698": {
+      "uid": "jh172014698",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #62 安塚リクエスト",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=172014698",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -74745,6 +74795,16 @@
       "name": "TIMON ちび パニクラDR #神グリーングロー",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157083805",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157083798": {
+      "uid": "jh157083798",
+      "name": "TIMON ちび パニクラDR #こぶ茶",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157083798",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102521,5 +102581,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T06:06:57.364054+03:00"
+  "last_check": "2026-12-20T06:15:48.122347+03:00"
 }
