@@ -18190,36 +18190,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189953945": {
-      "uid": "jh189953945",
-      "name": "ALFRED DEEP ALF 2.1g #ゴージャスペレット【1091】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189953945",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189953941": {
-      "uid": "jh189953941",
-      "name": "ALFRED DEEP ALF 2.1g #マダムオリーブ【1091】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189953941",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189953938": {
-      "uid": "jh189953938",
-      "name": "ALFRED DEEP ALF 2.1g #シルバーエンド【1091】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189953938",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189953898": {
       "uid": "jh189953898",
       "name": "ALFRED DEEP ALF 1.1g #マダムオリーブ【1091】",
@@ -46800,6 +46770,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180640608": {
+      "uid": "jh180640608",
+      "name": "ロデオクラフト RC DEEP CRA-PEA LC MAX F #さちおの茶",
+      "price": "1,470 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180640608",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180640605": {
+      "uid": "jh180640605",
+      "name": "ロデオクラフト RC DEEP CRA-PEA LC MAX F #黒まんじゅう",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180640605",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180640601": {
       "uid": "jh180640601",
       "name": "ロデオクラフト RC DEEP CRA-PEA LC MAX F #16ノブ",
@@ -47995,6 +47985,16 @@
       "name": "ヤリエ STフック ナノテフ #6",
       "price": "450 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180142691",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180120463": {
+      "uid": "jh180120463",
+      "name": "ハンクル Shad 65SR AREA #GLOW GRAPE",
+      "price": "1,601 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180120463",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101971,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T17:27:17.510325+03:00"
+  "last_check": "2026-12-20T17:36:10.327320+03:00"
 }
