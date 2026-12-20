@@ -1610,16 +1610,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194458865": {
-      "uid": "jh194458865",
-      "name": "ベルベットアーツ Daisy デイジー 0.7g #6 UVシルバーオリーブ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194458865",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194457368": {
       "uid": "jh194457368",
       "name": "DAYSPROUT イーグルプレーヤー55DT F #9 オレンジ練乳ジェラート",
@@ -102481,5 +102471,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T10:25:13.852152+03:00"
+  "last_check": "2026-12-20T10:35:24.405494+03:00"
 }
