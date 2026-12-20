@@ -40,6 +40,46 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195313127": {
+      "uid": "jh195313127",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026強化カラシ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313127",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313024": {
+      "uid": "jh195313024",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313024",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313020": {
+      "uid": "jh195313020",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313020",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313012": {
+      "uid": "jh195313012",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313012",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -30135,6 +30175,16 @@
       "name": "リョウケ TRASH POUCH あーむん#コヨーテ",
       "price": "1,295 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186888185",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh186872041": {
+      "uid": "jh186872041",
+      "name": "オフィスユーカリ 匠スナップ ワイド #00000（8本入り）",
+      "price": "360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186872041",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102521,5 +102571,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T07:14:30.184135+03:00"
+  "last_check": "2026-12-20T07:27:29.542254+03:00"
 }
