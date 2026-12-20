@@ -25520,16 +25520,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188254434": {
-      "uid": "jh188254434",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #48 本日のラッキーカラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254434",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188254426": {
       "uid": "jh188254426",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #33 スーパーダークオリーブ",
@@ -25563,10 +25553,10 @@
     "jh188254412": {
       "uid": "jh188254412",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #18 草色",
-      "price": "525 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=188254412",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -25805,16 +25795,6 @@
       "name": "サウリブ Shaath P シャース ピー 0.8g #26 いなご",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188252324",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188252205": {
-      "uid": "jh188252205",
-      "name": "サウリブ Shaath P シャース ピー 0.8g #25 やまかがし",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188252205",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -59600,41 +59580,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh172014698": {
-      "uid": "jh172014698",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #62 安塚リクエスト",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014698",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014690": {
-      "uid": "jh172014690",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #56 キャメルココア",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014690",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh172014682": {
       "uid": "jh172014682",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #39 マットチョコレート",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014682",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014640": {
-      "uid": "jh172014640",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #37 表 SDO（M）/裏 Mチョコ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014640",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -59655,46 +59605,6 @@
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #14 蛍光イエロー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014540",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014530": {
-      "uid": "jh172014530",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #13 ブラック",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014530",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014523": {
-      "uid": "jh172014523",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #12 X.Oオリーブ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014523",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014515": {
-      "uid": "jh172014515",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #7 桃色KO",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014515",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014490": {
-      "uid": "jh172014490",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #2 シルバー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014490",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -64795,6 +64705,16 @@
       "name": "ValkeIN ギガバースト 2.0g #AJM12【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168340316",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168340289": {
+      "uid": "jh168340289",
+      "name": "ValkeIN ギガバースト 2.0g #AJM11【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168340289",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -96000,6 +95920,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh122435505": {
+      "uid": "jh122435505",
+      "name": "ValkeIN ハイバースト1.6g #AJM4【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=122435505",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh122435491": {
       "uid": "jh122435491",
       "name": "ValkeIN ハイバースト1.6g #AJM3【安島SECRET】",
@@ -102361,5 +102291,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T03:36:10.460934+03:00"
+  "last_check": "2026-12-20T03:46:12.697119+03:00"
 }
