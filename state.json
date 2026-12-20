@@ -78890,16 +78890,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154666935": {
-      "uid": "jh154666935",
-      "name": "ロデオクラフト ノア NOA-S 1.4g #80 N.O 3",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154666935",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154666898": {
       "uid": "jh154666898",
       "name": "ロデオクラフト ノア NOA-S 1.4g #79 K.F IV",
@@ -102111,5 +102101,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T15:04:47.139664+03:00"
+  "last_check": "2026-12-20T15:15:51.132499+03:00"
 }
