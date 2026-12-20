@@ -27180,6 +27180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188051737": {
+      "uid": "jh188051737",
+      "name": "TIMON PaniCra' MR #ラムレーズン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051737",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188051732": {
       "uid": "jh188051732",
       "name": "TIMON PaniCra' MR #ヤジーボンズ",
@@ -34635,6 +34645,16 @@
       "name": "TIMON リクーゼ 1.7g #228 タマムシ",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184754309",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184754258": {
+      "uid": "jh184754258",
+      "name": "TIMON リクーゼ 1.7g #225 ヤジーオリバ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184754258",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -68095,6 +68115,16 @@
       "name": "TIMON ティアロ1.6g #194 Ueフラッペ",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165511960",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh165511913": {
+      "uid": "jh165511913",
+      "name": "TIMON ティアロ1.6g #180 ヤジーシルホワUV",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165511913",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102521,5 +102551,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T08:34:48.745357+03:00"
+  "last_check": "2026-12-20T08:45:31.413410+03:00"
 }
