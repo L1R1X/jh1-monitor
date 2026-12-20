@@ -16320,36 +16320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190525707": {
-      "uid": "jh190525707",
-      "name": "アイジェットリンク ワキザシ 0.8g #KC08 オリーブ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190525707",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190525619": {
-      "uid": "jh190525619",
-      "name": "アイジェットリンク ワキザシ 0.8g #KC07 カラシ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190525619",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190525606": {
-      "uid": "jh190525606",
-      "name": "アイジェットリンク ワキザシ 0.8g #KC06 レンガ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190525606",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190525597": {
       "uid": "jh190525597",
       "name": "アイジェットリンク ワキザシ 0.8g #KC02 ピンク",
@@ -56995,6 +56965,36 @@
       "name": "ValkeIN クーガ #キャラメルラッシュグロー【可児雅史】",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=174633825",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh174633815": {
+      "uid": "jh174633815",
+      "name": "ValkeIN クーガ #ホーリーグローリー【荒川通】",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174633815",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh174633803": {
+      "uid": "jh174633803",
+      "name": "ValkeIN クーガ #ストロベリーシャイナー【間中崇斗】",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174633803",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh174633770": {
+      "uid": "jh174633770",
+      "name": "ValkeIN クーガ #ダブルシトラスグロー【栃林崇央】",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174633770",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102221,5 +102221,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T03:15:45.973329+03:00"
+  "last_check": "2026-12-20T03:24:37.578494+03:00"
 }
