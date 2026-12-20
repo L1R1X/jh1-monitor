@@ -59613,10 +59613,10 @@
     "jh172014433": {
       "uid": "jh172014433",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #1 ゴールド",
-      "price": "525 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=172014433",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -60595,16 +60595,6 @@
       "name": "New Drawer Hunt ハント 0.9g #マダムオリーブ【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=171401132",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh171401029": {
-      "uid": "jh171401029",
-      "name": "New Drawer Hunt ハント 0.7g #ゴールドエンド【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=171401029",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -62405,16 +62395,6 @@
       "name": "TIMON ちびダートラン #ショボクレほうじ茶ラテ",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169951764",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh169951757": {
-      "uid": "jh169951757",
-      "name": "TIMON ダートラン #エンドイエグロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169951757",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102371,5 +102351,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T13:14:32.456655+03:00"
+  "last_check": "2026-12-20T13:24:28.031264+03:00"
 }
