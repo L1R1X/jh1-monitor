@@ -470,6 +470,66 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195157922": {
+      "uid": "jh195157922",
+      "name": "新春福袋【501〜600】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157922",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195157920": {
+      "uid": "jh195157920",
+      "name": "新春福袋【401〜500】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157920",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195157918": {
+      "uid": "jh195157918",
+      "name": "新春福袋【301〜400】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157918",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195157917": {
+      "uid": "jh195157917",
+      "name": "新春福袋【201〜300】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157917",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195157903": {
+      "uid": "jh195157903",
+      "name": "新春福袋【101〜200】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157903",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195157900": {
+      "uid": "jh195157900",
+      "name": "新春福袋【1〜100】",
+      "price": "3,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195157900",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195125778": {
       "uid": "jh195125778",
       "name": "カルテラス×ロブルアー ルラン 0.8g #10 ブラックグロー",
@@ -22140,16 +22200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189276278": {
-      "uid": "jh189276278",
-      "name": "なぶら家 VENUS ウェヌス 1.1g #NO.11 エデン",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189276278",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189276267": {
       "uid": "jh189276267",
       "name": "なぶら家 VENUS ウェヌス 1.1g #NO.10 フラッシュピンク",
@@ -23350,46 +23400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188899400": {
-      "uid": "jh188899400",
-      "name": "ヤリエ STフック ナノテフ バリューパック",
-      "price": "900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899400",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188899389": {
-      "uid": "jh188899389",
-      "name": "ヤリエ STｍフック サイレントファング #8 ミドルパック",
-      "price": "900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899389",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188899380": {
-      "uid": "jh188899380",
-      "name": "ヤリエ STｍフック サイレントファング #8",
-      "price": "450 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899380",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188899030": {
-      "uid": "jh188899030",
-      "name": "ValkeIN ブラックブラスト 2.2g #84 シューティングスター",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899030",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188899029": {
       "uid": "jh188899029",
       "name": "ValkeIN ブラックブラスト 2.2g #83 ゴールデンオレンジ",
@@ -23985,16 +23995,6 @@
       "name": "ValkeIN ハイバースト0.8g #11 エメラルドグリーン",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188707400",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188662913": {
-      "uid": "jh188662913",
-      "name": "ウォーターランド アルミん 5.0g #CHS",
-      "price": "850 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188662913",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -63000,16 +63000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh169701311": {
-      "uid": "jh169701311",
-      "name": "ウォーターランド アルミん 3.4g #C02 ブラウン/オレンジカモ",
-      "price": "700 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169701311",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh169701301": {
       "uid": "jh169701301",
       "name": "ウォーターランド アルミん 3.4g #B14 アルミ",
@@ -64805,16 +64795,6 @@
       "name": "TIMON ちびダートラン #イトカツシーグラスUV",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168095293",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh168095245": {
-      "uid": "jh168095245",
-      "name": "TIMON ダートラン #ショボクレほうじ茶ラテ",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168095245",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -98460,16 +98440,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh109044028": {
-      "uid": "jh109044028",
-      "name": "DAYSPROUT ディスプラウト ピコチャタクラDR-SS #PC-18 アーモンド茶",
-      "price": "1,375 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=109044028",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh108801571": {
       "uid": "jh108801571",
       "name": "DAYSPROUT チャタクラDR #C-17 プーアール茶",
@@ -102191,5 +102161,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T04:14:32.341168+03:00"
+  "last_check": "2026-12-20T04:25:56.067210+03:00"
 }
