@@ -2900,16 +2900,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193897559": {
-      "uid": "jh193897559",
-      "name": "ロデオクラフト USSA ウッサ S #S.M Ⅵ C",
-      "price": "1,700 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193897559",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193897398": {
       "uid": "jh193897398",
       "name": "VANFOOK ボトムエキスパートフック BC-33F #12 【16本入り】",
@@ -102301,5 +102291,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T13:54:53.850309+03:00"
+  "last_check": "2026-12-20T14:06:13.739172+03:00"
 }
