@@ -74030,16 +74030,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh157452806": {
-      "uid": "jh157452806",
-      "name": "ロデオクラフト ノア NOA BOSS 4.4g #32 レイニーグリーン",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=157452806",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh157452792": {
       "uid": "jh157452792",
       "name": "ロデオクラフト ノア NOA BOSS 4.4g #29 チャ銀",
@@ -101500,16 +101490,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh95887293": {
-      "uid": "jh95887293",
-      "name": "カルティバ Fine Wire スプリットリング #0",
-      "price": "226 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=95887293",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh95887271": {
       "uid": "jh95887271",
       "name": "カルティバ Fine Wire スプリットリング #1",
@@ -102391,5 +102371,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T13:06:24.616849+03:00"
+  "last_check": "2026-12-20T13:14:32.456655+03:00"
 }
