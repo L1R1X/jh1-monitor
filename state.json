@@ -97810,6 +97810,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh112158192": {
+      "uid": "jh112158192",
+      "name": "IOS-Factory シマノ用ラインローラー IMPACT #イオンゴールド",
+      "price": "6,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=112158192",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh112158169": {
       "uid": "jh112158169",
       "name": "IOS-Factory シマノ用ラインローラー IMPACT #レッド",
@@ -102491,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T05:05:09.515088+03:00"
+  "last_check": "2026-12-20T05:17:14.925022+03:00"
 }
