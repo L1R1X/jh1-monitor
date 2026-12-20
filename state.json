@@ -20410,16 +20410,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189661729": {
-      "uid": "jh189661729",
-      "name": "TIMON キビパニ MR-SS #タッキーブラウン",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189661729",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189661714": {
       "uid": "jh189661714",
       "name": "TIMON キビパニ MR-SS #クリアー",
@@ -28635,16 +28625,6 @@
       "name": "NOSENTIC -GABU- 24S #3 蛍光ピンク(グロー)",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187633687",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187633679": {
-      "uid": "jh187633679",
-      "name": "NOSENTIC -GABU- 24S #2 カノ着火ファイア",
-      "price": "1,650 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187633679",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -81000,6 +80980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh151358673": {
+      "uid": "jh151358673",
+      "name": "New Drawer BANNA バンナ 1.7g #T-6 クマー油",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=151358673",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh151358667": {
       "uid": "jh151358667",
       "name": "New Drawer BANNA バンナ 1.7g #T-5 腐れ緑",
@@ -102541,5 +102531,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T09:05:38.965788+03:00"
+  "last_check": "2026-12-20T09:16:16.526744+03:00"
 }
