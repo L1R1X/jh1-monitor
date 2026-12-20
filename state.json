@@ -1,30 +1,10 @@
 {
   "items": {
-    "jh195313196": {
-      "uid": "jh195313196",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026強化カラシ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313196",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195313172": {
       "uid": "jh195313172",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギK改",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195313172",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313154": {
-      "uid": "jh195313154",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026ホワイトアイK",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313154",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -34490,16 +34470,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184753515": {
-      "uid": "jh184753515",
-      "name": "TIMON リクーゼ 1.7g #141 オレチャートキン",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184753515",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184753290": {
       "uid": "jh184753290",
       "name": "TIMON リクーゼ 1.7g #76 グリーンボー",
@@ -63600,6 +63570,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh169269996": {
+      "uid": "jh169269996",
+      "name": "ロデオクラフト ノア NOA-B 2.2g #2022 横山カラー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169269996",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh169269905": {
+      "uid": "jh169269905",
+      "name": "ロデオクラフト ノア NOA-B 2.2g #2022 森田カラー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169269905",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh169269860": {
       "uid": "jh169269860",
       "name": "ロデオクラフト ノア NOA 1.8g #2022 井野カラー",
@@ -64195,6 +64185,16 @@
       "name": "ValkeIN サーヴァントスピア 1.1g #AJM6【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168350544",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168350489": {
+      "uid": "jh168350489",
+      "name": "ValkeIN サーヴァントスピア 1.1g #AJM4【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168350489",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102131,5 +102131,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T14:35:57.891895+03:00"
+  "last_check": "2026-12-20T14:44:22.379011+03:00"
 }
