@@ -2630,16 +2630,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194014331": {
-      "uid": "jh194014331",
-      "name": "UNDEAD FACTORY Laplace-D 鬼鎌鼬 61MLL",
-      "price": "58,900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194014331",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194013874": {
       "uid": "jh194013874",
       "name": "ValkeIN シャインライド #マットブラウンスプラッシュグロー",
@@ -102571,5 +102561,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T07:44:26.506315+03:00"
+  "last_check": "2026-12-20T07:54:57.997218+03:00"
 }
