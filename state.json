@@ -55200,16 +55200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh175650132": {
-      "uid": "jh175650132",
-      "name": "ロデオクラフト BF 0.5g #93 2018松本カラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=175650132",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh175650117": {
       "uid": "jh175650117",
       "name": "ロデオクラフト BF 0.5g #89 2014福田カラー",
@@ -84200,16 +84190,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146997945": {
-      "uid": "jh146997945",
-      "name": "ロデオクラフト BF 0.5g #78 2014松本カラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146997945",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146997919": {
       "uid": "jh146997919",
       "name": "ロデオクラフト BF 0.5g #77 S.MV",
@@ -102131,5 +102111,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T14:54:16.931284+03:00"
+  "last_check": "2026-12-20T15:04:47.139664+03:00"
 }
