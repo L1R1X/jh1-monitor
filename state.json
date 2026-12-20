@@ -5920,16 +5920,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193261969": {
-      "uid": "jh193261969",
-      "name": "スミス くるん Type1 1.1g #02 クリアーピンクBP",
-      "price": "760 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193261969",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193261948": {
       "uid": "jh193261948",
       "name": "スミス くるん Type1 1.1g #01 FLピンク",
@@ -101961,5 +101951,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T23:05:25.456225+03:00"
+  "last_check": "2026-12-20T23:25:49.546766+03:00"
 }
