@@ -25640,6 +25640,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188254417": {
+      "uid": "jh188254417",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #23 サンドベージュ(マット)",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188254417",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188254412": {
+      "uid": "jh188254412",
+      "name": "ロデオクラフト RCドリフトスピン37 1.3g #18 草色",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188254412",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188253943": {
       "uid": "jh188253943",
       "name": "サウリブ Shaath P シャース ピー 1.1g #28 シブオリー",
@@ -96040,6 +96060,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh122827372": {
+      "uid": "jh122827372",
+      "name": "TIMON ちび パニクラDR-SS #神レッドグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=122827372",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh122826144": {
       "uid": "jh122826144",
       "name": "TIMON ちびパニクラSR #こぶ茶",
@@ -102491,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T06:55:25.918267+03:00"
+  "last_check": "2026-12-20T07:06:12.382076+03:00"
 }
