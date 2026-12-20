@@ -85510,16 +85510,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146126963": {
-      "uid": "jh146126963",
-      "name": "ロデオクラフト USSA ウッサ XS #黒まんじゅう",
-      "price": "1,750 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146126963",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146126954": {
       "uid": "jh146126954",
       "name": "ロデオクラフト USSA ウッサ XS #2015 ノブカラー",
@@ -102451,5 +102441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-20T11:24:53.863210+03:00"
+  "last_check": "2026-12-20T11:30:27.648048+03:00"
 }
