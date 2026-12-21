@@ -57800,16 +57800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh173954436": {
-      "uid": "jh173954436",
-      "name": "TIMON リクーゼ 1.0g #206 ダイゴダークオリーブ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=173954436",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh173954327": {
       "uid": "jh173954327",
       "name": "TIMON リクーゼ 1.0g #176 ヤジーセカンドゴールド",
@@ -57845,26 +57835,6 @@
       "name": "TIMON リクーゼ 1.0g #128 山葵",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173954206",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh173954174": {
-      "uid": "jh173954174",
-      "name": "TIMON リクーゼ 1.0g #119 タッキーGペレット",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=173954174",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh173954115": {
-      "uid": "jh173954115",
-      "name": "TIMON リクーゼ 1.0g #ダイゴマイトII",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=173954115",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -63000,6 +62970,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh169447874": {
+      "uid": "jh169447874",
+      "name": "ValkeIN シャイラ 1.2g #AJM11【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169447874",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh169447839": {
       "uid": "jh169447839",
       "name": "ValkeIN シャイラ 1.2g #AJM10【安島SECRET】",
@@ -64195,6 +64175,26 @@
       "name": "ValkeIN アストラル 1.6g #AJM12【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168343697",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168343537": {
+      "uid": "jh168343537",
+      "name": "ValkeIN アストラル 1.6g #AJM11【安島SECRET】",
+      "price": "501 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168343537",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168343515": {
+      "uid": "jh168343515",
+      "name": "ValkeIN アストラル 1.6g #AJM10【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168343515",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101921,5 +101921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-21T02:55:34.885448+03:00"
+  "last_check": "2026-12-21T03:15:43.628031+03:00"
 }
