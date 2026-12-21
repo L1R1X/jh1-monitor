@@ -87393,10 +87393,10 @@
     "jh141541468": {
       "uid": "jh141541468",
       "name": "ロデオクラフト クラッチフック 太軸 15本入り #6",
-      "price": "585 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=141541468",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -89400,16 +89400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138609229": {
-      "uid": "jh138609229",
-      "name": "サウリブ Shaath シャース 1.3g #SP09 カラエロ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138609229",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138609190": {
       "uid": "jh138609190",
       "name": "サウリブ Shaath シャース 1.3g #SP08 メグカラ",
@@ -90005,16 +89995,6 @@
       "name": "オフィスユーカリ B-SPARK 2.0g #8 チャート/黒",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138045142",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh138045123": {
-      "uid": "jh138045123",
-      "name": "オフィスユーカリ B-SPARK 2.0g #7 Gマジョーラ",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138045123",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101631,5 +101611,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-21T16:05:33.317886+03:00"
+  "last_check": "2026-12-21T16:15:28.631553+03:00"
 }
