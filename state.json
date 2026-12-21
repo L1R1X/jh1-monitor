@@ -7440,16 +7440,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192653980": {
-      "uid": "jh192653980",
-      "name": "TIMON アイチューナー#グロー",
-      "price": "1,450 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192653980",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192653942": {
       "uid": "jh192653942",
       "name": "ValkeIN クーガ ハイドラ S #マリモスプラッシュ",
@@ -61800,6 +61790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh170155984": {
+      "uid": "jh170155984",
+      "name": "オフィスユーカリ ザ・巻き トリガー 1.6g #G11 オリーブ",
+      "price": "435 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=170155984",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh170097481": {
       "uid": "jh170097481",
       "name": "TIMON タップダンサー #ショボクレほうじ茶ラテ",
@@ -101581,5 +101581,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-21T16:25:29.274023+03:00"
+  "last_check": "2026-12-21T16:36:28.645326+03:00"
 }
