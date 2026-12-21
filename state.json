@@ -19780,16 +19780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189681570": {
-      "uid": "jh189681570",
-      "name": "ロデオクラフト RC ワウ 37FII♪ #クリアー",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189681570",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189681567": {
       "uid": "jh189681567",
       "name": "ロデオクラフト RC ワウ 37FII♪ #RCポテトヘッド",
@@ -72600,6 +72590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh157986663": {
+      "uid": "jh157986663",
+      "name": "ウォーターランド アルミん 5.0g #C08 ブルー/ホワイトカモ",
+      "price": "850 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157986663",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh157986647": {
       "uid": "jh157986647",
       "name": "ウォーターランド アルミん 5.0g #C06 カラシ/GRカモ",
@@ -84530,16 +84530,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146415996": {
-      "uid": "jh146415996",
-      "name": "FPBルアーズ ビリーブ 1.7g #5 青銀",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146415996",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146415958": {
       "uid": "jh146415958",
       "name": "FPBルアーズ ビリーブ 1.7g #4 チャートテールブルー",
@@ -84890,16 +84880,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146005375": {
-      "uid": "jh146005375",
-      "name": "FPBルアーズ ベリーズ 1.3g #15 ジンクリアブルー",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146005375",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146005365": {
       "uid": "jh146005365",
       "name": "FPBルアーズ ベリーズ 1.3g #14 蛍火",
@@ -84930,16 +84910,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146005347": {
-      "uid": "jh146005347",
-      "name": "FPBルアーズ ベリーズ 1.3g #11 ウィロモス",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146005347",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146005340": {
       "uid": "jh146005340",
       "name": "FPBルアーズ ベリーズ 1.3g #10 グリーンパンプキン",
@@ -84960,16 +84930,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146005309": {
-      "uid": "jh146005309",
-      "name": "FPBルアーズ ベリーズ 1.3g #8 W.Oパール",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146005309",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146005291": {
       "uid": "jh146005291",
       "name": "FPBルアーズ ベリーズ 1.3g #7 和芥子パール",
@@ -84985,26 +84945,6 @@
       "name": "FPBルアーズ ベリーズ 1.3g #6 夜櫻パール",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146005283",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146005280": {
-      "uid": "jh146005280",
-      "name": "FPBルアーズ ベリーズ 1.3g #5 ハイドチャート",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146005280",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146005275": {
-      "uid": "jh146005275",
-      "name": "FPBルアーズ ベリーズ 1.3g #4 青銀",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146005275",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101501,5 +101441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-21T19:45:36.610874+03:00"
+  "last_check": "2026-12-21T19:55:46.897779+03:00"
 }
