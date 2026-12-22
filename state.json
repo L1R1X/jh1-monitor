@@ -6540,6 +6540,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193134867": {
+      "uid": "jh193134867",
+      "name": "ロブルアー ケーニッヒ ゾナー KZ63-MH",
+      "price": "74,100 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193134867",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193125473": {
       "uid": "jh193125473",
       "name": "ValkeIN ハイドラム F #ワラシナシューティングフルチャート",
@@ -101411,5 +101421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T02:57:10.687749+03:00"
+  "last_check": "2026-12-22T03:05:06.666665+03:00"
 }
