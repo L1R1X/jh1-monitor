@@ -1,10 +1,40 @@
 {
   "items": {
+    "jh195313196": {
+      "uid": "jh195313196",
+      "name": "なぶら家 accuracy アキュラシー1.2g #2026強化カラシ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313196",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313192": {
+      "uid": "jh195313192",
+      "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギブルー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313192",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195313172": {
       "uid": "jh195313172",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギK改",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195313172",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313154": {
+      "uid": "jh195313154",
+      "name": "なぶら家 accuracy アキュラシー1.2g #2026ホワイトアイK",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313154",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -35,6 +65,16 @@
       "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195313020",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313012": {
+      "uid": "jh195313012",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313012",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -1345,16 +1385,6 @@
       "name": "ValkeIN シャインライド 55 #マットメタルオリーブ",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194509437",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194509426": {
-      "uid": "jh194509426",
-      "name": "ValkeIN シャインライド 55 #グラスグローオレンジ",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509426",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -8785,6 +8815,16 @@
       "name": "ロブルアー バベルV3 1.1g #LT17 ずぼら〇薬",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192175518",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192175504": {
+      "uid": "jh192175504",
+      "name": "ロブルアー バベルV3 1.1g #LT16 ずぼらの片思い",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192175504",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -18500,11 +18540,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189881596": {
+      "uid": "jh189881596",
+      "name": "ロブルアー バベルV3 1.1g #23 ピンキー",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189881596",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189881594": {
       "uid": "jh189881594",
       "name": "ロブルアー バベルV3 1.1g #22 麒麟",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189881594",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189881588": {
+      "uid": "jh189881588",
+      "name": "ロブルアー バベルV3 1.1g #21 しもペナ",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189881588",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -31710,6 +31770,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186122882": {
+      "uid": "jh186122882",
+      "name": "ロブルアー バベコンジャイアント 2.5g #GOKABO【HERO'S】",
+      "price": "800 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186122882",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186122875": {
       "uid": "jh186122875",
       "name": "ロブルアー バベコンジャイアント 2.5g #粒キャリピン【HERO'S】",
@@ -34335,6 +34405,26 @@
       "name": "TIMON リクーゼ 1.7g #199 放流オレキン",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184753739",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184753626": {
+      "uid": "jh184753626",
+      "name": "TIMON リクーゼ 1.7g #176 ヤジーセカンドゴールド",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184753626",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184753515": {
+      "uid": "jh184753515",
+      "name": "TIMON リクーゼ 1.7g #141 オレチャートキン",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184753515",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66520,6 +66610,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh165923760": {
+      "uid": "jh165923760",
+      "name": "ロブルアー バベルエース 0.7g #23 ピンキー",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165923760",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh165923759": {
       "uid": "jh165923759",
       "name": "ロブルアー バベルエース 0.7g #22 麒麟",
@@ -76270,6 +76370,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155682737": {
+      "uid": "jh155682737",
+      "name": "ロブルアー BABELWZ zero 0.55g #25 かなで",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155682737",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155682733": {
       "uid": "jh155682733",
       "name": "ロブルアー BABELWZ zero 0.55g #24 ステルスオレンジ",
@@ -76355,6 +76465,26 @@
       "name": "ロブルアー BABELWZ zero 0.55g #5 凸ポングロー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155672739",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155672725": {
+      "uid": "jh155672725",
+      "name": "ロブルアー BABELWZ zero 0.55g #2 レッドグロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155672725",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155672708": {
+      "uid": "jh155672708",
+      "name": "ロブルアー BABELWZ zero 0.55g #1 枝豆グロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155672708",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -79230,11 +79360,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154467003": {
+      "uid": "jh154467003",
+      "name": "ロブルアー バベルエース 1.1g #23 ピンキー",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154467003",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154467000": {
       "uid": "jh154467000",
       "name": "ロブルアー バベルエース 1.1g #22 麒麟",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154467000",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154466999": {
+      "uid": "jh154466999",
+      "name": "ロブルアー バベルエース 1.1g #21 しもペナ",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154466999",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -84800,6 +84950,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146415996": {
+      "uid": "jh146415996",
+      "name": "FPBルアーズ ビリーブ 1.7g #5 青銀",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146415996",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146415958": {
       "uid": "jh146415958",
       "name": "FPBルアーズ ビリーブ 1.7g #4 チャートテールブルー",
@@ -85150,6 +85310,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146005375": {
+      "uid": "jh146005375",
+      "name": "FPBルアーズ ベリーズ 1.3g #15 ジンクリアブルー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146005375",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146005365": {
       "uid": "jh146005365",
       "name": "FPBルアーズ ベリーズ 1.3g #14 蛍火",
@@ -85180,6 +85350,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146005347": {
+      "uid": "jh146005347",
+      "name": "FPBルアーズ ベリーズ 1.3g #11 ウィロモス",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146005347",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146005340": {
       "uid": "jh146005340",
       "name": "FPBルアーズ ベリーズ 1.3g #10 グリーンパンプキン",
@@ -85200,6 +85380,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146005309": {
+      "uid": "jh146005309",
+      "name": "FPBルアーズ ベリーズ 1.3g #8 W.Oパール",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146005309",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146005291": {
       "uid": "jh146005291",
       "name": "FPBルアーズ ベリーズ 1.3g #7 和芥子パール",
@@ -85215,6 +85405,26 @@
       "name": "FPBルアーズ ベリーズ 1.3g #6 夜櫻パール",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146005283",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh146005280": {
+      "uid": "jh146005280",
+      "name": "FPBルアーズ ベリーズ 1.3g #5 ハイドチャート",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146005280",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh146005275": {
+      "uid": "jh146005275",
+      "name": "FPBルアーズ ベリーズ 1.3g #4 青銀",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146005275",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101831,5 +102041,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T06:26:23.378465+03:00"
+  "last_check": "2026-12-22T06:35:50.340881+03:00"
 }
