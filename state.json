@@ -20050,16 +20050,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189661744": {
-      "uid": "jh189661744",
-      "name": "TIMON キビパニ MR-SS #エンドグローペレブラウン",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189661744",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189661734": {
       "uid": "jh189661734",
       "name": "TIMON キビパニ MR-SS #蛍光ピンク",
@@ -43020,6 +43010,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh181301627": {
+      "uid": "jh181301627",
+      "name": "サウリブ Shaath Fe フィー 0.6g #UVライム",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181301627",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh181301621": {
       "uid": "jh181301621",
       "name": "サウリブ Shaath Fe フィー 0.6g #シルバーブルー",
@@ -61550,16 +61550,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh170185001": {
-      "uid": "jh170185001",
-      "name": "オフィスユーカリ 匠スナップ ワイド #00（8本入り）",
-      "price": "360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=170185001",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh170184977": {
       "uid": "jh170184977",
       "name": "オフィスユーカリ 匠スナップ ワイド #00SP（8本入り）",
@@ -75560,6 +75550,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155824341": {
+      "uid": "jh155824341",
+      "name": "TIMON e-snapII #SS",
+      "price": "455 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155824341",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155824325": {
+      "uid": "jh155824325",
+      "name": "TIMON e-snapII #SSS",
+      "price": "455 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155824325",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155821704": {
       "uid": "jh155821704",
       "name": "なぶら家 Exceed エクシード 3.4g #NO.23 Z2",
@@ -79305,6 +79315,16 @@
       "name": "TIMON ちびクワトロスプーン 0.6g #49 イエローオリーブ",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154158340",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154120187": {
+      "uid": "jh154120187",
+      "name": "ロデオクラフト 佐野針 サービスパック #10",
+      "price": "1,805 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154120187",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -98060,6 +98080,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh108441429": {
+      "uid": "jh108441429",
+      "name": "クレハ シーガーグランドマックスFX 0.6号 60M",
+      "price": "2,240 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=108441429",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh108441413": {
+      "uid": "jh108441413",
+      "name": "クレハ シーガーグランドマックスFX 0.5号 60M",
+      "price": "2,240 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=108441413",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh108441392": {
+      "uid": "jh108441392",
+      "name": "クレハ シーガーグランドマックスFX 0.4号 60M",
+      "price": "2,240 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=108441392",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh108441375": {
       "uid": "jh108441375",
       "name": "クレハ シーガーグランドマックスFX 0.3号 60M",
@@ -101541,5 +101591,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T02:34:48.202511+03:00"
+  "last_check": "2026-12-23T02:44:14.195078+03:00"
 }
