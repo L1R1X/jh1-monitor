@@ -32510,16 +32510,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh185792605": {
-      "uid": "jh185792605",
-      "name": "VANFOOK エキスパートフックCW-33F#8 【16本入り】",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=185792605",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh185792596": {
       "uid": "jh185792596",
       "name": "VANFOOK エキスパートフックCW-33F#7 【16本入り】",
@@ -52195,6 +52185,16 @@
       "name": "ロブルアー チェルシー F #ハリ砂夫",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178150014",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178150008": {
+      "uid": "jh178150008",
+      "name": "ロブルアー チェルシー F #クリペナプラス",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178150008",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -77190,6 +77190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155537127": {
+      "uid": "jh155537127",
+      "name": "New Drawer Hunt ハント 0.9g #T-33 マッディー強太郎",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155537127",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155537109": {
       "uid": "jh155537109",
       "name": "New Drawer Hunt ハント 0.9g #T-32 ラジカル(UV)",
@@ -102043,7 +102053,7 @@
     "jh95278562": {
       "uid": "jh95278562",
       "name": "ロデオクラフト モカDR SS 2HOOK #アオサ",
-      "price": "1,425 ¥(税込)",
+      "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=95278562",
       "shop": "JH",
       "extra": "",
@@ -102311,5 +102321,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T07:55:34.661205+03:00"
+  "last_check": "2026-12-22T08:04:55.262169+03:00"
 }
