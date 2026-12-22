@@ -15810,16 +15810,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190719612": {
-      "uid": "jh190719612",
-      "name": "ハンクル ザッガー ZAGGER 50B1 Rattle #バンザイレッドグロー【HERO'S】",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190719612",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190700882": {
       "uid": "jh190700882",
       "name": "P-works P-drag EXPERT ドラググリス",
@@ -84600,6 +84590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146873541": {
+      "uid": "jh146873541",
+      "name": "サウリブ marcus マルカス 1.5g #SD002 シルバー",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146873541",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146873539": {
       "uid": "jh146873539",
       "name": "サウリブ marcus マルカス 1.5g #SD001 ゴールド",
@@ -102120,16 +102120,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh95197758": {
-      "uid": "jh95197758",
-      "name": "IOS-Factory ドラググリス しろくま",
-      "price": "4,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=95197758",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh95137448": {
       "uid": "jh95137448",
       "name": "オフィスユーカリ B-SPARK 2.9g #16 Gチョコ金",
@@ -102281,5 +102271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T14:40:55.111862+03:00"
+  "last_check": "2026-12-22T14:45:40.686994+03:00"
 }
