@@ -19700,6 +19700,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189792400": {
+      "uid": "jh189792400",
+      "name": "ロブルアー バービーガール SS #19 キラキラ豆腐yoh!",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189792400",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189792397": {
       "uid": "jh189792397",
       "name": "ロブルアー バービーガール SS #18 ぽむプリ",
@@ -52190,16 +52200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh178150008": {
-      "uid": "jh178150008",
-      "name": "ロブルアー チェルシー F #クリペナプラス",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178150008",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh178149978": {
       "uid": "jh178149978",
       "name": "ロブルアー モーストバービーハーフ F #C.G.G",
@@ -70310,16 +70310,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh162396332": {
-      "uid": "jh162396332",
-      "name": "VANFOOK エキスパートフック SP-21F #7 【16本入り】",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=162396332",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh162396323": {
       "uid": "jh162396323",
       "name": "VANFOOK エキスパートフック SP-21F #8 【16本入り】",
@@ -86820,16 +86810,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh145651077": {
-      "uid": "jh145651077",
-      "name": "SHIMANO カーディフ ふわとろ 35F #チャートピンク",
-      "price": "1,060 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=145651077",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh145650621": {
       "uid": "jh145650621",
       "name": "SHIMANO カーディフ ちびとろ 25F #12 ビスケット",
@@ -102331,5 +102311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T07:45:52.957562+03:00"
+  "last_check": "2026-12-22T07:55:34.661205+03:00"
 }
