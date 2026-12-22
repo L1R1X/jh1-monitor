@@ -19350,16 +19350,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189795451": {
-      "uid": "jh189795451",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #15 誘惑UV",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189795451",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189795446": {
       "uid": "jh189795446",
       "name": "FOCUS フォーカス Sway 1.7ｇ #14 クズブルー",
@@ -91200,6 +91190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh136446180": {
+      "uid": "jh136446180",
+      "name": "FPBルアーズ ビリーブ 2.1g #14 ダブルダークチャート",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136446180",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh136446179": {
       "uid": "jh136446179",
       "name": "FPBルアーズ ビリーブ 2.1g #13 ブラックシャイン",
@@ -102331,5 +102331,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T07:36:01.178005+03:00"
+  "last_check": "2026-12-22T07:45:52.957562+03:00"
 }
