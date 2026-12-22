@@ -100580,6 +100580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95887293": {
+      "uid": "jh95887293",
+      "name": "カルティバ Fine Wire スプリットリング #0",
+      "price": "226 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95887293",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95887271": {
       "uid": "jh95887271",
       "name": "カルティバ Fine Wire スプリットリング #1",
@@ -101451,5 +101461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T05:35:51.809074+03:00"
+  "last_check": "2026-12-22T05:45:42.466143+03:00"
 }
