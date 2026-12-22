@@ -8430,6 +8430,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192325370": {
+      "uid": "jh192325370",
+      "name": "ValkeIN ブラックブラスト 2.2g #オイリーオリーブ【有頂天】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192325370",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192325361": {
       "uid": "jh192325361",
       "name": "ValkeIN ブラックブラスト 2.2g #フリーティンググロー【有頂天】",
@@ -11720,6 +11730,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh191471147": {
+      "uid": "jh191471147",
+      "name": "ValkeIN ブラックブラスト 2.2g #GLT4 ゴットブレス",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191471147",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh191471143": {
       "uid": "jh191471143",
       "name": "ValkeIN ブラックブラスト 2.2g #GLT3 ウインディー",
@@ -11795,6 +11815,16 @@
       "name": "ValkeIN ブラックブラスト 1.3g #GLT4 ゴットブレス",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191470780",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191470694": {
+      "uid": "jh191470694",
+      "name": "ValkeIN ブラックブラスト 1.3g #GLT3 ウインディー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191470694",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -12305,6 +12335,16 @@
       "name": "ValkeIN ブラックブラスト 1.3g #AJM3 【安島SECRET】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191380340",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191380326": {
+      "uid": "jh191380326",
+      "name": "ValkeIN ブラックブラスト 1.3g #AJM2 【安島SECRET】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191380326",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -23420,6 +23460,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188899030": {
+      "uid": "jh188899030",
+      "name": "ValkeIN ブラックブラスト 2.2g #84 シューティングスター",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188899030",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188899029": {
       "uid": "jh188899029",
       "name": "ValkeIN ブラックブラスト 2.2g #83 ゴールデンオレンジ",
@@ -23575,6 +23625,16 @@
       "name": "ValkeIN ブラックブラスト 2.2g #9 ブラウン",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188898986",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188898980": {
+      "uid": "jh188898980",
+      "name": "ValkeIN ブラックブラスト 2.2g #6 カラシ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188898980",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -48730,26 +48790,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179949402": {
-      "uid": "jh179949402",
-      "name": "TIMON TC レイゲン DR #ゴールドカドチップ",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179949402",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179949396": {
-      "uid": "jh179949396",
-      "name": "TIMON TC レイゲン DR #ヤジカビ",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179949396",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179949385": {
       "uid": "jh179949385",
       "name": "TIMON TC レイゲン DR #ヤジーインパクトオレンジ2号",
@@ -48785,16 +48825,6 @@
       "name": "TIMON TC レイゲン DR #ヤジーアーマー",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179949332",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179949284": {
-      "uid": "jh179949284",
-      "name": "TIMON TC レイゲン DR #B.N.S",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179949284",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102271,5 +102301,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T11:06:12.196381+03:00"
+  "last_check": "2026-12-22T11:15:41.946097+03:00"
 }
