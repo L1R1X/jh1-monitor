@@ -34513,7 +34513,7 @@
     "jh184754309": {
       "uid": "jh184754309",
       "name": "TIMON リクーゼ 1.7g #228 タマムシ",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184754309",
       "shop": "JH",
       "extra": "",
@@ -39245,16 +39245,6 @@
       "name": "deps サーキットバイブ トラウトモデル 2.0g #Gパン【1091】",
       "price": "855 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183353922",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh183353911": {
-      "uid": "jh183353911",
-      "name": "deps サーキットバイブ トラウトモデル 2.0g #キラキラウォーターメロン【1091】",
-      "price": "855 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183353911",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69943,7 +69933,7 @@
     "jh163303525": {
       "uid": "jh163303525",
       "name": "TIMON ティアロ1.3g #98 エンドブラスター",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=163303525",
       "shop": "JH",
       "extra": "",
@@ -72595,6 +72585,16 @@
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #050 シラユキ",
       "price": "425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=158501976",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh158501964": {
+      "uid": "jh158501964",
+      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #043 スウィートポテト",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158501964",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102311,5 +102311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T08:26:55.491485+03:00"
+  "last_check": "2026-12-22T08:34:54.100513+03:00"
 }
