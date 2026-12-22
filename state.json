@@ -1300,16 +1300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509472": {
-      "uid": "jh194509472",
-      "name": "ValkeIN シャインライド 55 #マットゴーストシェル",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509472",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509467": {
       "uid": "jh194509467",
       "name": "ValkeIN シャインライド 55 #DOKUキノコ",
@@ -101661,5 +101651,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T06:05:48.532053+03:00"
+  "last_check": "2026-12-22T06:15:09.538984+03:00"
 }
