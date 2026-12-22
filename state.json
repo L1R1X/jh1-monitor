@@ -5480,6 +5480,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193381912": {
+      "uid": "jh193381912",
+      "name": "New Drawer BANNA バンナ 1.7g #T-46 シルベスタ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193381912",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193381897": {
       "uid": "jh193381897",
       "name": "New Drawer BANNA バンナ 1.7g #T-45 早熟マンゴー",
@@ -7710,6 +7720,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192650567": {
+      "uid": "jh192650567",
+      "name": "Deep Paradox TYSON 1.3g #8 S62星群",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192650567",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192650550": {
       "uid": "jh192650550",
       "name": "Deep Paradox TYSON 1.3g #7 イケオリUV",
@@ -7755,6 +7775,16 @@
       "name": "Deep Paradox TYSON 1.3g #3 コバユウの金",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192650522",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192650516": {
+      "uid": "jh192650516",
+      "name": "Deep Paradox TYSON 1.3g #2 2022松本カラー",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192650516",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -29530,6 +29560,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186940174": {
+      "uid": "jh186940174",
+      "name": "New Drawer BANNA バンナ 1.7g #T-20 ゴールデンティー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186940174",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186940019": {
       "uid": "jh186940019",
       "name": "New Drawer BANNA バンナ 1.7g #T-19 ゴブラドール",
@@ -47120,6 +47160,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180494321": {
+      "uid": "jh180494321",
+      "name": "Deep Paradox Gravity 1.35g #12 黄介ちゃん",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180494321",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180494319": {
       "uid": "jh180494319",
       "name": "Deep Paradox Gravity 1.35g #11 キラービー",
@@ -49865,6 +49915,16 @@
       "name": "Deep Paradox グラビティ 1.65g #13 蛍光ピンク",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179040180",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh179040157": {
+      "uid": "jh179040157",
+      "name": "Deep Paradox グラビティ 1.65g #12 黄介ちゃん",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179040157",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -54870,11 +54930,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh175650461": {
+      "uid": "jh175650461",
+      "name": "ロデオクラフト BF 0.9g #93 2018松本カラー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=175650461",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh175650457": {
       "uid": "jh175650457",
       "name": "ロデオクラフト BF 0.9g #89 2014福田カラー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=175650457",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh175650371": {
+      "uid": "jh175650371",
+      "name": "ロデオクラフト BF 0.7g #96 2020井野カラー2",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=175650371",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -60135,6 +60215,16 @@
       "name": "New Drawer BANNA バンナ 1.4g #シルバーエンド【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=171401501",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh171401477": {
+      "uid": "jh171401477",
+      "name": "New Drawer BANNA バンナ 1.4g #マダムオリーブ【1091】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171401477",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100040,6 +100130,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh98207147": {
+      "uid": "jh98207147",
+      "name": "ロデオクラフト BF 0.7g #17 グロー（夜光）",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=98207147",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh98207058": {
       "uid": "jh98207058",
       "name": "ロデオクラフト BF 0.7g #2 シルバー",
@@ -101561,5 +101661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T05:54:36.998994+03:00"
+  "last_check": "2026-12-22T06:05:48.532053+03:00"
 }
