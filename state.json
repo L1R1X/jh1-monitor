@@ -350,26 +350,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195274577": {
-      "uid": "jh195274577",
-      "name": "ラッキークラフト ワウ 37F #バインド【HERO'S】",
-      "price": "1,400 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195274577",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195274563": {
-      "uid": "jh195274563",
-      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
-      "price": "1,400 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195274563",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195269697": {
       "uid": "jh195269697",
       "name": "ロブルアー ケーニッヒ ゾナー KZ63-MH【1091ブラウン】",
@@ -72000,6 +71980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh158868555": {
+      "uid": "jh158868555",
+      "name": "FPBルアーズ ビーハート 2.8g #12 メテオシャワー",
+      "price": "540 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158868555",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh158868554": {
       "uid": "jh158868554",
       "name": "FPBルアーズ ビーハート 2.8g #11 アイスマン",
@@ -73195,6 +73185,16 @@
       "name": "ウォーターランド アルミん 4.3g #B13 レンガ",
       "price": "650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157908157",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157908102": {
+      "uid": "jh157908102",
+      "name": "ウォーターランド アルミん 4.3g #B12 ブラック",
+      "price": "650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157908102",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102131,5 +102131,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T15:35:41.979820+03:00"
+  "last_check": "2026-12-22T15:45:55.200787+03:00"
 }
