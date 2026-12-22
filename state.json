@@ -16610,11 +16610,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190432043": {
+      "uid": "jh190432043",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #8 えんまルーチェ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190432043",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190432040": {
       "uid": "jh190432040",
       "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #6 Tボールチョコ",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190432040",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190432035": {
+      "uid": "jh190432035",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #2 枝豆監督",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190432035",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -46160,16 +46180,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180823963": {
-      "uid": "jh180823963",
-      "name": "ValkeIN ブラックブラスト 1.8g #27 シャインライムゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180823963",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180823905": {
       "uid": "jh180823905",
       "name": "ValkeIN ブラックブラスト 1.8g #26 ファイナルレッドゴールド",
@@ -48125,6 +48135,16 @@
       "name": "オフィスユーカリ B-SPARK 2.0g #24 森×2悶々打破",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180090688",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180090677": {
+      "uid": "jh180090677",
+      "name": "オフィスユーカリ B-SPARK 2.9g #26 森チョコ",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180090677",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66010,6 +66030,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh167106685": {
+      "uid": "jh167106685",
+      "name": "FOREST Chaser チェイサー0.6g #9.オレンジウグイス／ダークブラウン",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167106685",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh167106678": {
       "uid": "jh167106678",
       "name": "FOREST Chaser チェイサー0.6g #8.モスグリーン",
@@ -68975,16 +69005,6 @@
       "name": "ロデオクラフト ノア NOA-B 2.2g #20 白龍",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164470430",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh164470427": {
-      "uid": "jh164470427",
-      "name": "ロデオクラフト ノア NOA-B 2.2g #19 鉄板!!北関東",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470427",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -73445,6 +73465,16 @@
       "name": "ウォーターランド アルミん 3.4g #B03 パールホワイト",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157892141",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157885585": {
+      "uid": "jh157885585",
+      "name": "ウォーターランド アルミん 2.5g #BKG",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157885585",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102111,5 +102141,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T06:44:27.144610+03:00"
+  "last_check": "2026-12-22T06:55:50.341698+03:00"
 }
