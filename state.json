@@ -290,16 +290,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195278366": {
-      "uid": "jh195278366",
-      "name": "FULLCLIP マルチマウントフリップ FSD-040 #XMCB【1091】",
-      "price": "7,900 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195278366",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277403": {
       "uid": "jh195277403",
       "name": "ラッキークラフト ワウ 37F #レッドラム",
@@ -3615,16 +3605,6 @@
       "name": "クレハ シーガー PEX4 ステルスアーミー 150ｍ 0.3号",
       "price": "2,080 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193855411",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193855296": {
-      "uid": "jh193855296",
-      "name": "クレハ シーガー PEX4 ステルスアーミー 150ｍ 0.25号",
-      "price": "2,155 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193855296",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102021,5 +102001,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T16:16:27.319998+03:00"
+  "last_check": "2026-12-22T16:25:41.455752+03:00"
 }
