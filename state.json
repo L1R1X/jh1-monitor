@@ -210,6 +210,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195300396": {
+      "uid": "jh195300396",
+      "name": "ハンクル CRANK 33TR Light #ARABIKI MUSTARD G",
+      "price": "1,475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195300396",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195300375": {
       "uid": "jh195300375",
       "name": "ハンクル CRANK 33TR Light #TOPPING FOOD GLOW",
@@ -335,6 +345,26 @@
       "name": "ラッキークラフト WAH ワウ 33F #サクラミソGG",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195277366",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274577": {
+      "uid": "jh195274577",
+      "name": "ラッキークラフト ワウ 37F #バインド【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274577",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274563": {
+      "uid": "jh195274563",
+      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274563",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -13580,6 +13610,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190951521": {
+      "uid": "jh190951521",
+      "name": "ロデオクラフト ノア NOAJr 1.2g #14 蛍光イエロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190951521",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190951497": {
       "uid": "jh190951497",
       "name": "ロデオクラフト ノア NOAJr 1.2g #13 ブラック",
@@ -17195,6 +17235,16 @@
       "name": "DAYSPROUT ディスプラウト DSベビーバイブ #アワードブラウン",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190240966",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190240952": {
+      "uid": "jh190240952",
+      "name": "DAYSPROUT ディスプラウト DSベビーバイブ #イカ焼きそば",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190240952",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69100,6 +69150,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh164470427": {
+      "uid": "jh164470427",
+      "name": "ロデオクラフト ノア NOA-B 2.2g #19 鉄板!!北関東",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164470427",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh164470424": {
       "uid": "jh164470424",
       "name": "ロデオクラフト ノア NOA-B 2.2g #15 Mグリーン",
@@ -102281,5 +102341,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T07:05:06.862506+03:00"
+  "last_check": "2026-12-22T07:13:16.875087+03:00"
 }
