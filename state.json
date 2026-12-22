@@ -73960,16 +73960,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh157452806": {
-      "uid": "jh157452806",
-      "name": "ロデオクラフト ノア NOA BOSS 4.4g #32 レイニーグリーン",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=157452806",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh157452792": {
       "uid": "jh157452792",
       "name": "ロデオクラフト ノア NOA BOSS 4.4g #29 チャ銀",
@@ -74055,16 +74045,6 @@
       "name": "ロデオクラフト ノア NOA BOSS 4.4g #14 蛍光イエロー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157450669",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh157450189": {
-      "uid": "jh157450189",
-      "name": "ロデオクラフト ノア NOA BOSS 4.4g #2 シルバー",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=157450189",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102311,5 +102291,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T13:44:22.953618+03:00"
+  "last_check": "2026-12-22T13:54:30.288542+03:00"
 }
