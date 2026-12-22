@@ -930,6 +930,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194937988": {
+      "uid": "jh194937988",
+      "name": "アングラーズシステム ドーナ DOHNA 2.0g #アンバーグロー【HERO'S】",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194937988",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194931212": {
       "uid": "jh194931212",
       "name": "ラッキークラフト×GATE ミディアムクラピーGS2 #Neoイリュージョン【HERO'S】",
@@ -1585,6 +1595,16 @@
       "name": "ベルベットアーツ Daisy デイジー 0.7g #7 ブルーシルバー",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194459315",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194458865": {
+      "uid": "jh194458865",
+      "name": "ベルベットアーツ Daisy デイジー 0.7g #6 UVシルバーオリーブ",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194458865",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -16275,6 +16295,36 @@
       "name": "アイジェットリンク ワキザシ 0.8g #R・H・G",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190525900",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190525776": {
+      "uid": "jh190525776",
+      "name": "アイジェットリンク ワキザシ 0.8g #24-01",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190525776",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190525771": {
+      "uid": "jh190525771",
+      "name": "アイジェットリンク ワキザシ 0.8g #オレ金",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190525771",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190525756": {
+      "uid": "jh190525756",
+      "name": "アイジェットリンク ワキザシ 0.8g #KC09 薄ピンク",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190525756",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -48045,6 +48095,16 @@
       "name": "TIMON 16CP for スローアプローチ 16本入り #8",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180116768",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180090698": {
+      "uid": "jh180090698",
+      "name": "オフィスユーカリ B-SPARK 2.0g #26 森チョコ",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180090698",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90350,6 +90410,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh138045030": {
+      "uid": "jh138045030",
+      "name": "オフィスユーカリ B-SPARK 2.0g #4 SV",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138045030",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh138045008": {
       "uid": "jh138045008",
       "name": "オフィスユーカリ B-SPARK 2.0g #3N 金",
@@ -102041,5 +102111,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T06:35:50.340881+03:00"
+  "last_check": "2026-12-22T06:44:27.144610+03:00"
 }
