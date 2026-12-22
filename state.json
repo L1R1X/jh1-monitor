@@ -2940,6 +2940,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193890960": {
+      "uid": "jh193890960",
+      "name": "DAIWA ワブクラJr.25SS DR#桜ミストレッドグロー",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193890960",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193890951": {
       "uid": "jh193890951",
       "name": "DAIWA ワブクラJr.25SS DR#胡麻塩レッドグロー",
@@ -15700,6 +15710,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190689617": {
+      "uid": "jh190689617",
+      "name": "DAIWA ワブクラJr.25F SR#オレッドRG",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190689617",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190689597": {
       "uid": "jh190689597",
       "name": "DAIWA ワブクラJr.25F SR#ゴルパオリーブRG",
@@ -18225,6 +18245,16 @@
       "name": "DAIWA ワブクラJr.25SS SR#塩胡麻グロー",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189942545",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189942508": {
+      "uid": "jh189942508",
+      "name": "DAIWA ワブクラJr.25F SR#ひよこピヨちゃん",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189942508",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101421,5 +101451,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T04:55:41.406480+03:00"
+  "last_check": "2026-12-22T05:05:04.602387+03:00"
 }
