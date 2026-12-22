@@ -48310,16 +48310,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180011822": {
-      "uid": "jh180011822",
-      "name": "ValkeIN HAZE NANO SS #三ケ日みかん【1091】",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180011822",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180011819": {
       "uid": "jh180011819",
       "name": "ValkeIN HAZE NANO SS #カフェシャレッドグロー【1091】",
@@ -101421,5 +101411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-22T03:24:10.895942+03:00"
+  "last_check": "2026-12-22T03:35:32.826849+03:00"
 }
