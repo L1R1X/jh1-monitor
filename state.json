@@ -28160,6 +28160,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh187633679": {
+      "uid": "jh187633679",
+      "name": "NOSENTIC -GABU- 24S #2 カノ着火ファイア",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187633679",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh187633677": {
       "uid": "jh187633677",
       "name": "NOSENTIC -GABU- 24S #1 お祈りレッド",
@@ -101491,5 +101501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T04:36:04.524604+03:00"
+  "last_check": "2026-12-23T04:44:39.711239+03:00"
 }
