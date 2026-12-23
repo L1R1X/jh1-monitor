@@ -34300,31 +34300,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184754386": {
-      "uid": "jh184754386",
-      "name": "TIMON リクーゼ 1.7g #ダイゴミクス",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184754386",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184754347": {
       "uid": "jh184754347",
       "name": "TIMON リクーゼ 1.7g #ダイゴマイトII",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184754347",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184754309": {
-      "uid": "jh184754309",
-      "name": "TIMON リクーゼ 1.7g #228 タマムシ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184754309",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -34340,31 +34320,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184754216": {
-      "uid": "jh184754216",
-      "name": "TIMON リクーゼ 1.7g #224 カドオリブル",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184754216",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184754175": {
       "uid": "jh184754175",
       "name": "TIMON リクーゼ 1.7g #219 ゲンコツヤジーマイト",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184754175",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184754115": {
-      "uid": "jh184754115",
-      "name": "TIMON リクーゼ 1.7g #218 ダイゴマシマシウズラ",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184754115",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -34415,16 +34375,6 @@
       "name": "TIMON リクーゼ 1.7g #76 グリーンボー",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184753290",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184753191": {
-      "uid": "jh184753191",
-      "name": "TIMON リクーゼ 1.7g #37 からし",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184753191",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -51245,26 +51195,6 @@
       "name": "TIMON ティアロ1.6g #220 カドキンファースト",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178499144",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178499137": {
-      "uid": "jh178499137",
-      "name": "TIMON ティアロ1.6g #219 ゲンコツヤジーマイト",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178499137",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178499133": {
-      "uid": "jh178499133",
-      "name": "TIMON ティアロ1.6g #218 ダイゴマシマシウズラ",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178499133",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69000,6 +68930,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh164305563": {
+      "uid": "jh164305563",
+      "name": "New Drawer Hunt GRANDE 1.0g #T-10 剛毅",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164305563",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh164305553": {
       "uid": "jh164305553",
       "name": "New Drawer Hunt GRANDE 1.0g #T-9 剛健",
@@ -70200,6 +70140,46 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh162286256": {
+      "uid": "jh162286256",
+      "name": "ロデオクラフト ノア NOA-L 0.4g #73 K.F",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162286256",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh162286247": {
+      "uid": "jh162286247",
+      "name": "ロデオクラフト ノア NOA-L 0.4g #72 K.F Ⅵ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162286247",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh162286228": {
+      "uid": "jh162286228",
+      "name": "ロデオクラフト ノア NOA-L 0.4g #61 ナラヤマインパクト",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162286228",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh162286190": {
+      "uid": "jh162286190",
+      "name": "ロデオクラフト ノア NOA-L 0.4g #51 レッドグロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162286190",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh162286183": {
       "uid": "jh162286183",
       "name": "ロデオクラフト ノア NOA-L 0.4g #49 キュウリ/ホワイト",
@@ -71395,6 +71375,26 @@
       "name": "REVIVE Funnel ファンネル ダイワ用40ｍｍ #レッド",
       "price": "16,830 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=160476464",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh160476356": {
+      "uid": "jh160476356",
+      "name": "オフィスユーカリ 匠スプリットリング 30個 #1",
+      "price": "360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=160476356",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh160476326": {
+      "uid": "jh160476326",
+      "name": "オフィスユーカリ 匠スプリットリング 30個 #0",
+      "price": "360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=160476326",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101961,5 +101961,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T06:54:42.557269+03:00"
+  "last_check": "2026-12-23T07:07:14.636029+03:00"
 }
