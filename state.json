@@ -49890,16 +49890,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179040790": {
-      "uid": "jh179040790",
-      "name": "Deep Paradox グラビティ 1.65g 全色アソート1セット20枚入り",
-      "price": "12,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040790",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179040285": {
       "uid": "jh179040285",
       "name": "Deep Paradox グラビティ 1.65g #20 マッチーラグーン",
@@ -93000,6 +92990,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh129525504": {
+      "uid": "jh129525504",
+      "name": "サウリブ Shaath シャース 2.3g #SP002",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=129525504",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh129525199": {
       "uid": "jh129525199",
       "name": "サウリブ Shaath シャース 2.3g #SP001",
@@ -102041,5 +102041,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T06:07:20.523861+03:00"
+  "last_check": "2026-12-23T06:16:01.001064+03:00"
 }
