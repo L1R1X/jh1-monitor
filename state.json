@@ -15610,6 +15610,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190719612": {
+      "uid": "jh190719612",
+      "name": "ハンクル ザッガー ZAGGER 50B1 Rattle #バンザイレッドグロー【HERO'S】",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190719612",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190700882": {
       "uid": "jh190700882",
       "name": "P-works P-drag EXPERT ドラググリス",
@@ -102041,5 +102051,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T12:25:15.915416+03:00"
+  "last_check": "2026-12-23T12:35:18.238429+03:00"
 }
