@@ -62933,10 +62933,10 @@
     "jh169530549": {
       "uid": "jh169530549",
       "name": "P-works P-RINGII 1.0mm（2枚入り）",
-      "price": null,
+      "price": "880 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169530549",
       "shop": "JH",
-      "extra": "распродано",
+      "extra": "",
       "prefiltered": true,
       "tag": ""
     },
@@ -93000,16 +93000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh129525504": {
-      "uid": "jh129525504",
-      "name": "サウリブ Shaath シャース 2.3g #SP002",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=129525504",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh129525199": {
       "uid": "jh129525199",
       "name": "サウリブ Shaath シャース 2.3g #SP001",
@@ -102051,5 +102041,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T05:54:15.286686+03:00"
+  "last_check": "2026-12-23T06:07:20.523861+03:00"
 }
