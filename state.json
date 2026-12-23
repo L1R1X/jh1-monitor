@@ -59263,10 +59263,10 @@
     "jh172014690": {
       "uid": "jh172014690",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #56 キャメルココア",
-      "price": "525 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=172014690",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -61195,16 +61195,6 @@
       "name": "VANFOOK エキスパートフック SW-11F #10 【16本入り】",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=170620959",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh170620952": {
-      "uid": "jh170620952",
-      "name": "VANFOOK エキスパートフック SW-11F #8 【16本入り】",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=170620952",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66605,16 +66595,6 @@
       "name": "ロデオクラフト ファットモカJr DR SS #2014ノブカラー",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165724263",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165724200": {
-      "uid": "jh165724200",
-      "name": "ロデオクラフト ファットモカJr SR SS #2014ノブカラー",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165724200",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101971,5 +101951,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T13:45:15.927367+03:00"
+  "last_check": "2026-12-23T13:50:36.379566+03:00"
 }
