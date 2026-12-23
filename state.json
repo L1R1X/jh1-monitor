@@ -2810,16 +2810,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193891021": {
-      "uid": "jh193891021",
-      "name": "DAIWA ワブクラJr.25SS DR#デリシャスペレット",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193891021",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193890996": {
       "uid": "jh193890996",
       "name": "DAIWA ワブクラJr.25SS DR#Wレッド",
@@ -2920,16 +2910,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193890871": {
-      "uid": "jh193890871",
-      "name": "DAIWA ワブクラJr.25F DR#Wレッド",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890871",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193890868": {
       "uid": "jh193890868",
       "name": "DAIWA ワブクラJr.25F DR#トッピングフード",
@@ -2985,16 +2965,6 @@
       "name": "DAIWA リバースニョロクレイジー 57F DR #グリパRGスカッパノン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890823",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193890815": {
-      "uid": "jh193890815",
-      "name": "DAIWA ワブクラJr.25F DR#胡麻塩グロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890815",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100800,6 +100770,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95888051": {
+      "uid": "jh95888051",
+      "name": "カルティバ 耐力スナップ #000",
+      "price": "380 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95888051",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh95888012": {
+      "uid": "jh95888012",
+      "name": "カルティバ 耐力スナップ #00",
+      "price": "380 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95888012",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95887962": {
       "uid": "jh95887962",
       "name": "カルティバ 耐力スナップ #0",
@@ -101731,5 +101721,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T18:24:38.012360+03:00"
+  "last_check": "2026-12-23T18:34:39.427461+03:00"
 }
