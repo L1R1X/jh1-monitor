@@ -25300,31 +25300,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188254525": {
-      "uid": "jh188254525",
-      "name": "ロデオクラフト RCドリフトスピン47 3.2g #97 クリアーレッド",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254525",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188254515": {
       "uid": "jh188254515",
       "name": "ロデオクラフト RCドリフトスピン47 3.2g #33 スーパーダークオリーブ",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188254515",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188254513": {
-      "uid": "jh188254513",
-      "name": "ロデオクラフト RCドリフトスピン47 3.2g #25 ミルクココア",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254513",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -25355,26 +25335,6 @@
       "name": "ロデオクラフト RCドリフトスピン47 2.5g #18 草色",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188254478",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188254424": {
-      "uid": "jh188254424",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #25 ミルクココア",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254424",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188254417": {
-      "uid": "jh188254417",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #23 サンドベージュ(マット)",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188254417",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -30600,6 +30560,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186381854": {
+      "uid": "jh186381854",
+      "name": "ヤリエ ホロリウムグリッター 1g",
+      "price": "900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186381854",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186381586": {
       "uid": "jh186381586",
       "name": "ヤリエ FAフック バリューパック #9",
@@ -32395,6 +32365,16 @@
       "name": "ValkeIN サーヴァントスピア 1.4g #カステライト【1091】",
       "price": "530 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=185574751",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh185560934": {
+      "uid": "jh185560934",
+      "name": "ValkeIN サーヴァントスピア 1.1g #放流オレピン 【1091】",
+      "price": "501 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=185560934",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -36765,16 +36745,6 @@
       "name": "ロデオクラフト RCドリフトスピン47 3.2g #13 ブラック",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184142774",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184142763": {
-      "uid": "jh184142763",
-      "name": "ロデオクラフト RCドリフトスピン47 3.2g #12 X.Oオリーブ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184142763",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -75000,6 +74970,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh156190765": {
+      "uid": "jh156190765",
+      "name": "ロデオクラフト モカSR HF 2HOOK #さちおの茶",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156190765",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh156186404": {
+      "uid": "jh156186404",
+      "name": "ロデオクラフト プチモカSR SS #黄/緑",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156186404",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh156186394": {
+      "uid": "jh156186394",
+      "name": "ロデオクラフト プチモカSR SS #キラキラ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156186394",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh156178368": {
       "uid": "jh156178368",
       "name": "IOS-Factory ダイワ Direct 16.1718.19.20系 #ガンメタ",
@@ -101971,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T13:14:26.553563+03:00"
+  "last_check": "2026-12-23T13:26:50.596521+03:00"
 }
