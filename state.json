@@ -5440,16 +5440,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193381886": {
-      "uid": "jh193381886",
-      "name": "New Drawer BANNA バンナ 1.7g #T-44 マッディキラー",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193381886",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193381877": {
       "uid": "jh193381877",
       "name": "New Drawer BANNA バンナ 1.7g #T-43 ピングレ",
@@ -6215,16 +6205,6 @@
       "name": "ラッキークラフト WAH ワウ 33F #アマビエ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193169160",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193161270": {
-      "uid": "jh193161270",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #20 ヤジーシルホワ UV【TIMON】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161270",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -59210,16 +59190,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh172014682": {
-      "uid": "jh172014682",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #39 マットチョコレート",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014682",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh172014616": {
       "uid": "jh172014616",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #30 和からし(マット)",
@@ -101891,5 +101861,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T09:35:05.451688+03:00"
+  "last_check": "2026-12-23T09:44:32.923131+03:00"
 }
