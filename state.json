@@ -1290,16 +1290,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509467": {
-      "uid": "jh194509467",
-      "name": "ValkeIN シャインライド 55 #DOKUキノコ",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509467",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509464": {
       "uid": "jh194509464",
       "name": "ValkeIN シャインライド 55 #フライングアーミー",
@@ -12050,16 +12040,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191380398": {
-      "uid": "jh191380398",
-      "name": "ValkeIN ブラックブラスト 1.3g #AJM10 【安島SECRET】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191380398",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191380391": {
       "uid": "jh191380391",
       "name": "ValkeIN ブラックブラスト 1.3g #AJM9 【安島SECRET】",
@@ -19305,16 +19285,6 @@
       "name": "ValkeIN サークル 1.7g #92 N-R-G",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189793427",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189793420": {
-      "uid": "jh189793420",
-      "name": "ValkeIN サークル 1.7g #90 もののけブラウン",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189793420",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101521,5 +101491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T03:45:43.236321+03:00"
+  "last_check": "2026-12-23T03:55:49.317055+03:00"
 }
