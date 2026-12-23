@@ -48000,16 +48000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180079360": {
-      "uid": "jh180079360",
-      "name": "TIMON ロミー 3.1g #199 放流オレキン",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180079360",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180079343": {
       "uid": "jh180079343",
       "name": "TIMON ロミー 3.1g #180 ヤジーシルホワUV",
@@ -75550,26 +75540,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155824341": {
-      "uid": "jh155824341",
-      "name": "TIMON e-snapII #SS",
-      "price": "455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155824341",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh155824325": {
-      "uid": "jh155824325",
-      "name": "TIMON e-snapII #SSS",
-      "price": "455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155824325",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155821704": {
       "uid": "jh155821704",
       "name": "なぶら家 Exceed エクシード 3.4g #NO.23 Z2",
@@ -79315,16 +79285,6 @@
       "name": "TIMON ちびクワトロスプーン 0.6g #49 イエローオリーブ",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154158340",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh154120187": {
-      "uid": "jh154120187",
-      "name": "ロデオクラフト 佐野針 サービスパック #10",
-      "price": "1,805 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154120187",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -98080,36 +98040,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh108441429": {
-      "uid": "jh108441429",
-      "name": "クレハ シーガーグランドマックスFX 0.6号 60M",
-      "price": "2,240 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108441429",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh108441413": {
-      "uid": "jh108441413",
-      "name": "クレハ シーガーグランドマックスFX 0.5号 60M",
-      "price": "2,240 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108441413",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh108441392": {
-      "uid": "jh108441392",
-      "name": "クレハ シーガーグランドマックスFX 0.4号 60M",
-      "price": "2,240 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108441392",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh108441375": {
       "uid": "jh108441375",
       "name": "クレハ シーガーグランドマックスFX 0.3号 60M",
@@ -101591,5 +101521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T03:04:42.351664+03:00"
+  "last_check": "2026-12-23T03:14:19.840012+03:00"
 }
