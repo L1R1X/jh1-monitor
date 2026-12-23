@@ -20,16 +20,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313172": {
-      "uid": "jh195313172",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313172",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195313154": {
       "uid": "jh195313154",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026ホワイトアイK",
@@ -3330,16 +3320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193889243": {
-      "uid": "jh193889243",
-      "name": "FPBルアーズ ビーゼロ 0.9g #15 ジンクリアブルー",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193889243",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193889200": {
       "uid": "jh193889200",
       "name": "FPBルアーズ ビーゼロ 0.9g #14 蛍火",
@@ -3465,16 +3445,6 @@
       "name": "FPBルアーズ ビーゼロ 0.9g #2 レディネイル",
       "price": "540 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193888795",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193888784": {
-      "uid": "jh193888784",
-      "name": "FPBルアーズ ビーゼロ 0.9g #1 オレ金",
-      "price": "540 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193888784",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101400,6 +101370,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95314367": {
+      "uid": "jh95314367",
+      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #028カキノタネ",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95314367",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95314357": {
       "uid": "jh95314357",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #027勝利ブラウン",
@@ -101951,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T07:15:33.471747+03:00"
+  "last_check": "2026-12-23T07:25:44.605745+03:00"
 }
