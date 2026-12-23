@@ -6830,6 +6830,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192893672": {
+      "uid": "jh192893672",
+      "name": "コーモラン フォーセップ ストレート #5inch シルバー",
+      "price": "690 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192893672",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192874075": {
       "uid": "jh192874075",
       "name": "ロデオクラフト ファットウッサJr XS #クリアーピンク",
@@ -52070,16 +52080,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh178012524": {
-      "uid": "jh178012524",
-      "name": "バリバス S.Tエリア SVG ナイロン #2lb 0.35号",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178012524",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh178012458": {
       "uid": "jh178012458",
       "name": "バリバス S.Tエリア スーパーエステル ネオオレンジ #0.5号 2.3lb",
@@ -61520,6 +61520,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh170185001": {
+      "uid": "jh170185001",
+      "name": "オフィスユーカリ 匠スナップ ワイド #00（8本入り）",
+      "price": "360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=170185001",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh170184977": {
       "uid": "jh170184977",
       "name": "オフィスユーカリ 匠スナップ ワイド #00SP（8本入り）",
@@ -65005,6 +65015,16 @@
       "name": "リングスター DMA1500SS #オレンジ",
       "price": "1,560 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167602145",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh167602139": {
+      "uid": "jh167602139",
+      "name": "リングスター DMA1500SS #オリーブ",
+      "price": "1,560 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167602139",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -75505,6 +75525,26 @@
       "name": "FOREST FIX フィックス 2.0g #NO.1 オレ金",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155930689",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155824341": {
+      "uid": "jh155824341",
+      "name": "TIMON e-snapII #SS",
+      "price": "455 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155824341",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155824325": {
+      "uid": "jh155824325",
+      "name": "TIMON e-snapII #SSS",
+      "price": "455 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155824325",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101461,5 +101501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T04:55:42.309210+03:00"
+  "last_check": "2026-12-23T05:07:02.833601+03:00"
 }
