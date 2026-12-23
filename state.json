@@ -60000,16 +60000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh171421686": {
-      "uid": "jh171421686",
-      "name": "ムカイ POGO38 HS #クワトロピンク",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=171421686",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh171421681": {
       "uid": "jh171421681",
       "name": "ムカイ POGO38 HS #チャートオレンジ",
@@ -62405,16 +62395,6 @@
       "name": "ロデオクラフト ノア NOA-L 0.7g #6 蛍光ピンク",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169757550",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh169757345": {
-      "uid": "jh169757345",
-      "name": "ロデオクラフト ノア NOA-L 0.7g #2 シルバー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169757345",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101931,5 +101911,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T07:54:18.748510+03:00"
+  "last_check": "2026-12-23T08:04:56.847580+03:00"
 }
