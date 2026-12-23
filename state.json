@@ -610,16 +610,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195078356": {
-      "uid": "jh195078356",
-      "name": "O.S.P LAKSHMI55 AREA F #サイトパールホワイト",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=195078356",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195074532": {
       "uid": "jh195074532",
       "name": "ムカイ トレモ スリム28MR SS #琥珀【有頂天】",
@@ -47533,10 +47523,10 @@
     "jh180220166": {
       "uid": "jh180220166",
       "name": "ベルベットアーツ ゴーレム GOLEM 2.9g 全色アソート1セット8枚入り",
-      "price": "7,120 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=180220166",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -76800,6 +76790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155537084": {
+      "uid": "jh155537084",
+      "name": "New Drawer Hunt ハント 0.9g #T-31 キーマン",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155537084",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155537038": {
       "uid": "jh155537038",
       "name": "New Drawer Hunt ハント 0.7g #T-35 リボルバー(UV)",
@@ -83645,16 +83645,6 @@
       "name": "なぶら家 Exceed エクシード 2.0g #NO.1 金の匙",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=147149149",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh147130080": {
-      "uid": "jh147130080",
-      "name": "バリバス スーパートラウトエリア インフィニティ PE X8 #0.3号",
-      "price": "4,880 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=147130080",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101861,5 +101851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T10:45:43.516379+03:00"
+  "last_check": "2026-12-23T10:54:14.647406+03:00"
 }
