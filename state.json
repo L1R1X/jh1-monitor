@@ -40,6 +40,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195313127": {
+      "uid": "jh195313127",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026強化カラシ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313127",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313024": {
+      "uid": "jh195313024",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313024",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313020": {
+      "uid": "jh195313020",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313020",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195313012": {
       "uid": "jh195313012",
       "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
@@ -500,16 +530,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195173243": {
-      "uid": "jh195173243",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #キングオブリバース【HERO'S】",
-      "price": "620 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173243",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195125778": {
       "uid": "jh195125778",
       "name": "カルテラス×ロブルアー ルラン 0.8g #10 ブラックグロー",
@@ -925,16 +945,6 @@
       "name": "DLIVE ネットスペーサースタンド Vアーム #ブラックゴールド【1091】",
       "price": "6,600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194930366",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194930263": {
-      "uid": "jh194930263",
-      "name": "DAYSPROUT ディスプラウト DSベビーバイブ #ドクギリブラウンII【1091】",
-      "price": "1,450 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194930263",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -5435,6 +5445,16 @@
       "name": "New Drawer BANNA バンナ 1.7g #T-45 早熟マンゴー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193381897",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193381886": {
+      "uid": "jh193381886",
+      "name": "New Drawer BANNA バンナ 1.7g #T-44 マッディキラー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193381886",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -12055,6 +12075,16 @@
       "name": "ValkeIN ブラックブラスト 1.3g #AJM11 【安島SECRET】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191380414",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191380398": {
+      "uid": "jh191380398",
+      "name": "ValkeIN ブラックブラスト 1.3g #AJM10 【安島SECRET】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191380398",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -24540,6 +24570,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188504352": {
+      "uid": "jh188504352",
+      "name": "ValkeIN シャイラ 1.5g #82 おいしいキウイ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188504352",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188504340": {
       "uid": "jh188504340",
       "name": "ValkeIN シャイラ 1.5g #81 おいしい梨",
@@ -24715,6 +24755,16 @@
       "name": "ValkeIN シャイラ 1.5g #1 ゴールド",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188504194",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188504174": {
+      "uid": "jh188504174",
+      "name": "ValkeIN シャイラ 1.2g #87 TT3",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188504174",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -29920,6 +29970,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186581798": {
+      "uid": "jh186581798",
+      "name": "ValkeIN ハイバースト2.4g #48 ピーチウッド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186581798",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186581780": {
       "uid": "jh186581780",
       "name": "ValkeIN ハイバースト2.4g #47 ARブルー",
@@ -34190,6 +34250,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh184754115": {
+      "uid": "jh184754115",
+      "name": "TIMON リクーゼ 1.7g #218 ダイゴマシマシウズラ",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184754115",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh184753768": {
       "uid": "jh184753768",
       "name": "TIMON リクーゼ 1.7g #209 サンセット",
@@ -35010,6 +35080,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh184643257": {
+      "uid": "jh184643257",
+      "name": "ValkeIN ハイバースト0.8g #7 オレンジ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184643257",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh184643199": {
       "uid": "jh184643199",
       "name": "ValkeIN ハイバースト0.8g #5 ベージュ",
@@ -35785,6 +35865,16 @@
       "name": "TIMON リクーゼ 0.6g #227 ヤジージェラグロー",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184556190",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184556185": {
+      "uid": "jh184556185",
+      "name": "TIMON リクーゼ 0.6g #226 ラフランス",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184556185",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -43020,6 +43110,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh181301627": {
+      "uid": "jh181301627",
+      "name": "サウリブ Shaath Fe フィー 0.6g #UVライム",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181301627",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh181301621": {
       "uid": "jh181301621",
       "name": "サウリブ Shaath Fe フィー 0.6g #シルバーブルー",
@@ -46645,16 +46745,6 @@
       "name": "ロデオクラフト ジキル JEKYLLJr 1.1g #ハニートラップ【1091】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180547511",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180547487": {
-      "uid": "jh180547487",
-      "name": "ロデオクラフト ジキル JEKYLLJr 1.1g #シルバーエンド【1091】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180547487",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -54130,6 +54220,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh176665090": {
+      "uid": "jh176665090",
+      "name": "ValkeIN ハイバースト0.8g #74 ゴールデンブラウン",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176665090",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh176665079": {
+      "uid": "jh176665079",
+      "name": "ValkeIN ハイバースト0.8g #71 ポーカーオリーブ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176665079",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh176533031": {
       "uid": "jh176533031",
       "name": "ValkeIN クーガディメンションL F #パパオレコークライン",
@@ -57560,6 +57670,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173954436": {
+      "uid": "jh173954436",
+      "name": "TIMON リクーゼ 1.0g #206 ダイゴダークオリーブ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954436",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173954327": {
       "uid": "jh173954327",
       "name": "TIMON リクーゼ 1.0g #176 ヤジーセカンドゴールド",
@@ -57615,6 +57735,16 @@
       "name": "TIMON リクーゼ 1.0g #ダイゴマイトII",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=173954115",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh173954095": {
+      "uid": "jh173954095",
+      "name": "TIMON リクーゼ 1.0g #37 からし",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173954095",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -62830,6 +62960,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh169446870": {
+      "uid": "jh169446870",
+      "name": "ValkeIN ハイバースト1.6g #AJM12【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169446870",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh169446841": {
       "uid": "jh169446841",
       "name": "ValkeIN ハイバースト1.6g #AJM11【安島SECRET】",
@@ -63460,6 +63600,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh168620951": {
+      "uid": "jh168620951",
+      "name": "ValkeIN ハイバースト2.4g #12 チャート",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168620951",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh168620551": {
       "uid": "jh168620551",
       "name": "ValkeIN ハイバースト0.8g #50 ブラックインセクター",
@@ -63495,6 +63645,16 @@
       "name": "ValkeIN ハイバースト0.8g #16 オリーブラメ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168620295",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168620262": {
+      "uid": "jh168620262",
+      "name": "ValkeIN ハイバースト0.8g #15 シルバー/ブルー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168620262",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -65285,16 +65445,6 @@
       "name": "ValkeIN サーヴァントスピア 1.1g #ゴールドエンド【1091】",
       "price": "501 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167251091",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167250981": {
-      "uid": "jh167250981",
-      "name": "ValkeIN ハイバースト0.8g #シルバーエンド【1091】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167250981",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -73465,6 +73615,16 @@
       "name": "ロデオクラフト ノア NOA BOSS 4.4g #14 蛍光イエロー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157450669",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157450189": {
+      "uid": "jh157450189",
+      "name": "ロデオクラフト ノア NOA BOSS 4.4g #2 シルバー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157450189",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -86420,6 +86580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh144880508": {
+      "uid": "jh144880508",
+      "name": "ValkeIN ハイバースト1.6g #AJM6【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=144880508",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh144880500": {
       "uid": "jh144880500",
       "name": "ValkeIN ハイバースト1.3g #AJM9【安島SECRET】",
@@ -95300,11 +95470,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh122435491": {
+      "uid": "jh122435491",
+      "name": "ValkeIN ハイバースト1.6g #AJM3【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=122435491",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh122435477": {
       "uid": "jh122435477",
       "name": "ValkeIN ハイバースト1.6g #AJM2【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=122435477",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh122435431": {
+      "uid": "jh122435431",
+      "name": "ValkeIN ハイバースト1.6g #AJM1【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=122435431",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101611,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T05:14:37.815099+03:00"
+  "last_check": "2026-12-23T05:25:34.086450+03:00"
 }
