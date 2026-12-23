@@ -62760,16 +62760,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh169446870": {
-      "uid": "jh169446870",
-      "name": "ValkeIN ハイバースト1.6g #AJM12【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169446870",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh169446841": {
       "uid": "jh169446841",
       "name": "ValkeIN ハイバースト1.6g #AJM11【安島SECRET】",
@@ -86310,16 +86300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh144880508": {
-      "uid": "jh144880508",
-      "name": "ValkeIN ハイバースト1.6g #AJM6【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=144880508",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh144880500": {
       "uid": "jh144880500",
       "name": "ValkeIN ハイバースト1.3g #AJM9【安島SECRET】",
@@ -95200,31 +95180,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh122435491": {
-      "uid": "jh122435491",
-      "name": "ValkeIN ハイバースト1.6g #AJM3【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=122435491",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh122435477": {
       "uid": "jh122435477",
       "name": "ValkeIN ハイバースト1.6g #AJM2【安島SECRET】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=122435477",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh122435431": {
-      "uid": "jh122435431",
-      "name": "ValkeIN ハイバースト1.6g #AJM1【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=122435431",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101501,5 +101461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T04:44:39.711239+03:00"
+  "last_check": "2026-12-23T04:55:42.309210+03:00"
 }
