@@ -2120,6 +2120,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194240929": {
+      "uid": "jh194240929",
+      "name": "ウォーターランド アルミん 5.0g #NC04 ピンク/レッドカモ",
+      "price": "850 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194240929",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194240828": {
       "uid": "jh194240828",
       "name": "ウォーターランド アルミん 4.3g #NC05 トロピカルカモ",
@@ -5885,6 +5895,16 @@
       "name": "スミス くるん Type1 1.1g #03 FLレッドピンク",
       "price": "760 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193261983",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193261969": {
+      "uid": "jh193261969",
+      "name": "スミス くるん Type1 1.1g #02 クリアーピンクBP",
+      "price": "760 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193261969",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -11215,6 +11235,16 @@
       "name": "TIMON マイクロパニクラ MR-SS #タッキーBPゴーストブラウン",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191573701",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191573435": {
+      "uid": "jh191573435",
+      "name": "TIMON マイクロパニクラ MR-SS #KYオレシャグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191573435",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -20060,11 +20090,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189661749": {
+      "uid": "jh189661749",
+      "name": "TIMON キビパニ MR-SS #ヤジーボンズ",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661749",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189661746": {
       "uid": "jh189661746",
       "name": "TIMON キビパニ MR-SS #エンドグローペレオリーブ",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189661746",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189661744": {
+      "uid": "jh189661744",
+      "name": "TIMON キビパニ MR-SS #エンドグローペレブラウン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661744",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189661736": {
+      "uid": "jh189661736",
+      "name": "TIMON キビパニ MR-SS #エンドパンプキン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661736",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -26770,6 +26830,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188051819": {
+      "uid": "jh188051819",
+      "name": "TIMON PaniCra' MR #霞オリーブ【FOCUS】",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051819",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188051782": {
       "uid": "jh188051782",
       "name": "TIMON PaniCra' MR #VIBESオリーブ【FOCUS】",
@@ -26855,6 +26925,16 @@
       "name": "TIMON PaniCra' MR #タッキーブラウン",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188051678",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188051668": {
+      "uid": "jh188051668",
+      "name": "TIMON PaniCra' MR #ショボクレグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051668",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -40100,6 +40180,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh182936660": {
+      "uid": "jh182936660",
+      "name": "ValkeIN クーガ FMR SS #灰カモフラージュ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=182936660",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh182936646": {
+      "uid": "jh182936646",
+      "name": "ValkeIN クーガ FMR SS #コアライムグロー",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=182936646",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh182936628": {
       "uid": "jh182936628",
       "name": "ValkeIN クーガ FMR #灰カモフラージュ",
@@ -52850,6 +52950,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh177475094": {
+      "uid": "jh177475094",
+      "name": "ValkeIN クーガ FMR SS #極上粒あん",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=177475094",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh177475089": {
       "uid": "jh177475089",
       "name": "ValkeIN クーガ FMR SS #ゆず羊羹",
@@ -57600,6 +57710,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173996199": {
+      "uid": "jh173996199",
+      "name": "ウォーターランド アルミん 5.0g #COGL",
+      "price": "900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173996199",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173983219": {
       "uid": "jh173983219",
       "name": "なぶら家 なぶクラ F フローティング #三ケ日みかん【1091】",
@@ -59195,6 +59315,16 @@
       "name": "ValkeIN ライオーム NANO #マットスプラッシュグロー",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172010824",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh172010800": {
+      "uid": "jh172010800",
+      "name": "ValkeIN ライオーム NANO #パパオレコークライン",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=172010800",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -65450,6 +65580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh167250981": {
+      "uid": "jh167250981",
+      "name": "ValkeIN ハイバースト0.8g #シルバーエンド【1091】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167250981",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh167250978": {
       "uid": "jh167250978",
       "name": "ValkeIN ハイバースト0.8g #ゴールドエンド【1091】",
@@ -68375,6 +68515,16 @@
       "name": "ロデオクラフト RC DEEP CRA-PEA #黒ザリガニ2",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164470802",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh164470795": {
+      "uid": "jh164470795",
+      "name": "ロデオクラフト RC DEEP CRA-PEA #さちおの茶",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164470795",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -77830,16 +77980,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154917464": {
-      "uid": "jh154917464",
-      "name": "ValkeIN アストラル 1.6g #1 ゴールド",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154917464",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154862218": {
       "uid": "jh154862218",
       "name": "ロデオクラフト キューム QM 2.8g #82 2014ノブカラー",
@@ -81435,16 +81575,6 @@
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 1.5g #092 メタメタグリーン",
       "price": "425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=149120573",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh149120367": {
-      "uid": "jh149120367",
-      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 1.5g #089 ハーブティー",
-      "price": "425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149120367",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -87005,16 +87135,6 @@
       "name": "ロデオクラフト ジキル JEKYLL Jr 0.9g #51 レッドグロー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=142994394",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh142994349": {
-      "uid": "jh142994349",
-      "name": "ロデオクラフト ジキル JEKYLL Jr 0.9g #47 福田02",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=142994349",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100990,6 +101110,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95803680": {
+      "uid": "jh95803680",
+      "name": "TIMON ちび パニクラDR-SS #タッキーブラウン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95803680",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95803668": {
       "uid": "jh95803668",
       "name": "TIMON ちび パニクラDR-SS #タッキーグロー",
@@ -101801,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T05:25:34.086450+03:00"
+  "last_check": "2026-12-23T05:36:20.792906+03:00"
 }
