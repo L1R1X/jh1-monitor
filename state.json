@@ -30,36 +30,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313127": {
-      "uid": "jh195313127",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026強化カラシ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313127",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313024": {
-      "uid": "jh195313024",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313020": {
-      "uid": "jh195313020",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313020",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -895,16 +865,6 @@
       "name": "アングラーズシステム ドーナ DOHNA 2.5g #アンバーグロー【HERO'S】",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194937999",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194937988": {
-      "uid": "jh194937988",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #アンバーグロー【HERO'S】",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194937988",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -27345,16 +27305,6 @@
       "name": "なぶら家 CHIP チップ 0.8g #悶絶ブレイク【HERO'S】",
       "price": "495 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187925840",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh187925803": {
-      "uid": "jh187925803",
-      "name": "なぶら家 accuracy アキュラシー0.9g #悶絶パープルⅢ【HERO'S】",
-      "price": "495 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187925803",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101851,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T16:15:16.779026+03:00"
+  "last_check": "2026-12-23T16:24:57.277396+03:00"
 }
