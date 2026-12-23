@@ -17850,6 +17850,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190050705": {
+      "uid": "jh190050705",
+      "name": "TIMON ペピーノ DR-SS #W蛍光パンチ",
+      "price": "1,375 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190050705",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190050699": {
       "uid": "jh190050699",
       "name": "TIMON ペピーノ DR-SS #完熟マンゴー",
@@ -17945,6 +17955,16 @@
       "name": "TIMON ペピーノ DR-SS #タッキーグロー/ブラウン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190050658",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190050644": {
+      "uid": "jh190050644",
+      "name": "TIMON ペピーノ DR-SS #ショボクレグロー/パンプキン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190050644",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -91490,6 +91510,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh136024222": {
+      "uid": "jh136024222",
+      "name": "ロデオクラフト USSA ウッサ XS #蛍光ピンク",
+      "price": "1,750 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136024222",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh136024211": {
       "uid": "jh136024211",
       "name": "ロデオクラフト USSA ウッサ XS #2014 ノブカラー",
@@ -102011,5 +102041,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-23T12:16:59.880631+03:00"
+  "last_check": "2026-12-23T12:25:15.915416+03:00"
 }
