@@ -40,6 +40,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195313024": {
+      "uid": "jh195313024",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313024",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195313020": {
+      "uid": "jh195313020",
+      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195313020",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -23415,6 +23435,26 @@
       "name": "ValkeIN ブラックブラスト 2.2g #20 イエローオレンジ/ブラック",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188898993",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188898992": {
+      "uid": "jh188898992",
+      "name": "ValkeIN ブラックブラスト 2.2g #15 シルバー/ブルー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188898992",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188898989": {
+      "uid": "jh188898989",
+      "name": "ValkeIN ブラックブラスト 2.2g #13 蛍光ピンク",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188898989",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -46980,6 +47020,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180545938": {
+      "uid": "jh180545938",
+      "name": "ロデオクラフト ノア NOA Jr 0.9g #ゴージャスペレット【1091】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180545938",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180538698": {
       "uid": "jh180538698",
       "name": "DAYSPROUT ディスプラウト イーグルプレイヤーMR #ゴリゴリ【HERO'S】",
@@ -62335,16 +62385,6 @@
       "name": "ロデオクラフト ノア NOA-L 0.7g #42 プリン",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169759096",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh169759092": {
-      "uid": "jh169759092",
-      "name": "ロデオクラフト ノア NOA-L 0.7g #39 マットチョコレート",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169759092",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101320,16 +101360,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh95434758": {
-      "uid": "jh95434758",
-      "name": "ロデオクラフト 999.9 White wolf 7’04” 16lb class",
-      "price": "65,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=95434758",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh95316035": {
       "uid": "jh95316035",
       "name": "クレハ シーガーR18 フロロリミテッド 1lb",
@@ -101971,5 +102001,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T11:36:47.292145+03:00"
+  "last_check": "2026-12-24T11:46:02.360146+03:00"
 }
