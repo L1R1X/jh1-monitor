@@ -1420,6 +1420,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194459368": {
+      "uid": "jh194459368",
+      "name": "ベルベットアーツ Daisy デイジー 0.7g #35 イエローレッド/ブラウン",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194459368",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194459366": {
       "uid": "jh194459366",
       "name": "ベルベットアーツ Daisy デイジー 0.7g #34 グローオレンジバンド",
@@ -7660,16 +7670,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192650530": {
-      "uid": "jh192650530",
-      "name": "Deep Paradox TYSON 1.3g #5 ゲンちゃんブラウニー",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650530",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192650527": {
       "uid": "jh192650527",
       "name": "Deep Paradox TYSON 1.3g #4 ゲンちゃんセカンド",
@@ -7685,16 +7685,6 @@
       "name": "Deep Paradox TYSON 1.3g #3 コバユウの金",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192650522",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192650516": {
-      "uid": "jh192650516",
-      "name": "Deep Paradox TYSON 1.3g #2 2022松本カラー",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650516",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101921,5 +101911,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T06:45:33.588725+03:00"
+  "last_check": "2026-12-24T06:55:11.544010+03:00"
 }
