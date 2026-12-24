@@ -67800,16 +67800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh165214013": {
-      "uid": "jh165214013",
-      "name": "FPBルアーズ ナイアス 3.0g #10 ペレットチョコレート",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165214013",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh165213828": {
       "uid": "jh165213828",
       "name": "FPBルアーズ ナイアス 3.0g #9 黄蜜柑(キミカン)",
@@ -79795,6 +79785,16 @@
       "name": "サウリブ marcus マルカス 0.7g #SP14 プチオレ",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=153857080",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh153857075": {
+      "uid": "jh153857075",
+      "name": "サウリブ marcus マルカス 0.7g #SP008 メグカラ",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=153857075",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102021,5 +102021,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T14:24:20.974451+03:00"
+  "last_check": "2026-12-24T14:34:50.547347+03:00"
 }
