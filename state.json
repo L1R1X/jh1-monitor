@@ -3050,11 +3050,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193890815": {
+      "uid": "jh193890815",
+      "name": "DAIWA ワブクラJr.25F DR#胡麻塩グロー",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193890815",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193890802": {
       "uid": "jh193890802",
       "name": "DAIWA ワブクラJr.25F DR#クリア",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890802",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193890775": {
+      "uid": "jh193890775",
+      "name": "DAIWA リバースニョロクレイジー 57F DR #デリシャスペレット",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193890775",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -31770,6 +31790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh185984564": {
+      "uid": "jh185984564",
+      "name": "ムカイ バックストローク 55S #チカチカ",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=185984564",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh185984562": {
       "uid": "jh185984562",
       "name": "ムカイ バックストローク 55S #クラッシュレインボー",
@@ -51910,6 +51940,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh178096994": {
+      "uid": "jh178096994",
+      "name": "タックルハウス ミニシケイダーHS ヘビーシンキング #ケイムラクリア【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178096994",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh178096985": {
       "uid": "jh178096985",
       "name": "タックルハウス ミニシケイダーHS ヘビーシンキング #グリーングロー【HERO'S】",
@@ -64995,6 +65035,16 @@
       "name": "TIMON ペピーノ MR #イトカツハニーレモンZUV",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167824340",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh167824314": {
+      "uid": "jh167824314",
+      "name": "TIMON ペピーノ DR #MSTカルテットチャート",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167824314",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -91410,16 +91460,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh136024061": {
-      "uid": "jh136024061",
-      "name": "ロデオクラフト USSA ウッサ XS #キラキラ",
-      "price": "1,750 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136024061",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh136024057": {
       "uid": "jh136024057",
       "name": "ロデオクラフト USSA ウッサ XS #さちおの茶",
@@ -101911,5 +101951,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T04:25:51.325784+03:00"
+  "last_check": "2026-12-24T04:34:42.892538+03:00"
 }
