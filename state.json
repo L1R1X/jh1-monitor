@@ -34290,6 +34290,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh184754115": {
+      "uid": "jh184754115",
+      "name": "TIMON リクーゼ 1.7g #218 ダイゴマシマシウズラ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184754115",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh184753768": {
       "uid": "jh184753768",
       "name": "TIMON リクーゼ 1.7g #209 サンセット",
@@ -34313,7 +34323,7 @@
     "jh184753626": {
       "uid": "jh184753626",
       "name": "TIMON リクーゼ 1.7g #176 ヤジーセカンドゴールド",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184753626",
       "shop": "JH",
       "extra": "",
@@ -34323,7 +34333,7 @@
     "jh184753515": {
       "uid": "jh184753515",
       "name": "TIMON リクーゼ 1.7g #141 オレチャートキン",
-      "price": "465 ¥(税込)",
+      "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184753515",
       "shop": "JH",
       "extra": "",
@@ -46715,6 +46725,16 @@
       "name": "Deep Paradox ロゴステッカー 大小セット",
       "price": "770 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180598644",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180549647": {
+      "uid": "jh180549647",
+      "name": "ロデオクラフト BF 0.7g #マダムブラウン【1091】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180549647",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101921,5 +101941,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T07:26:00.833657+03:00"
+  "last_check": "2026-12-24T07:35:27.307666+03:00"
 }
