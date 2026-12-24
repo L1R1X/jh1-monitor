@@ -6980,6 +6980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192818157": {
+      "uid": "jh192818157",
+      "name": "ロデオクラフト RC WAH ワウ 33HF♪ #RCポテトヘッド",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192818157",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192818124": {
       "uid": "jh192818124",
       "name": "ロデオクラフト RC WAH ワウ 33HF♪ #20安塚",
@@ -88673,10 +88683,10 @@
     "jh139447967": {
       "uid": "jh139447967",
       "name": "ロデオクラフト モカ ラトル♪ DR SS 2HOOK #K.F Ⅲ（レッドグロー）",
-      "price": "1,650 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=139447967",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -89990,16 +90000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138115986": {
-      "uid": "jh138115986",
-      "name": "TIMON BUNG ブング 0.4g #172 ソリッドレッドグロー",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138115986",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138115965": {
       "uid": "jh138115965",
       "name": "TIMON BUNG ブング 0.4g #171 ソリッドオレンジグロー",
@@ -90595,16 +90595,6 @@
       "name": "ロデオクラフト ノア NOA-S 1.4g #5 鉄板!!南関東",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=137515074",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh137515001": {
-      "uid": "jh137515001",
-      "name": "ロデオクラフト ノア NOA-S 1.4g #3 Any キャメル",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=137515001",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101941,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T05:55:34.381260+03:00"
+  "last_check": "2026-12-24T06:06:09.749032+03:00"
 }
