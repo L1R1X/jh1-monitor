@@ -1640,6 +1640,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194415305": {
+      "uid": "jh194415305",
+      "name": "ValkeIN ブラックブラスト 1.3g #パチョレック【有頂天】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194415305",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194413800": {
       "uid": "jh194413800",
       "name": "アンデッドファクトリー HAZARD ハザードEX 1.1g #H5",
@@ -11270,6 +11280,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh191572666": {
+      "uid": "jh191572666",
+      "name": "TIMON マイクロパニクラ MR-SS #クリアー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191572666",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh191564823": {
       "uid": "jh191564823",
       "name": "neo-STYLE B-Vibe 2.5g #26 ハッピー",
@@ -15225,6 +15245,16 @@
       "name": "TIMON マイクロパニクラ MR-Fラトル #エンドグローペレブラウン",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190882578",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190882495": {
+      "uid": "jh190882495",
+      "name": "TIMON マイクロパニクラ MR-Fラトル #クリアー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190882495",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101971,5 +102001,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T08:34:30.999288+03:00"
+  "last_check": "2026-12-24T08:45:45.254148+03:00"
 }
