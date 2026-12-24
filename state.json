@@ -90000,16 +90000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138116024": {
-      "uid": "jh138116024",
-      "name": "TIMON BUNG ブング 0.6g #167 グローペレット",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138116024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138116017": {
       "uid": "jh138116017",
       "name": "TIMON BUNG ブング 0.6g #166 レッドグローピンク",
@@ -91205,56 +91195,6 @@
       "name": "ロデオクラフト ノア NOA BOSS 5.5g #62 安塚リクエスト",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=136223601",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136223587": {
-      "uid": "jh136223587",
-      "name": "ロデオクラフト ノア NOA BOSS 5.5g #27 表蛍R/裏ゴールド",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136223587",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136223572": {
-      "uid": "jh136223572",
-      "name": "ロデオクラフト ノア NOA BOSS 5.5g #6 蛍光ピンク",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136223572",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136223562": {
-      "uid": "jh136223562",
-      "name": "ロデオクラフト ノア NOA BOSS 5.5g #2 シルバー",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136223562",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136223551": {
-      "uid": "jh136223551",
-      "name": "ロデオクラフト ノア NOA BOSS 5.5g #1 ゴールド",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136223551",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh136222633": {
-      "uid": "jh136222633",
-      "name": "ロデオクラフト ノア NOA-B 3.4g #72 K.F Ⅵ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136222633",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102001,5 +101941,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T05:06:05.784945+03:00"
+  "last_check": "2026-12-24T05:16:26.373603+03:00"
 }
