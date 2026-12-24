@@ -42000,16 +42000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh182063640": {
-      "uid": "jh182063640",
-      "name": "ValkeIN ヴァルキャノン 1.8g #C205 マジックポイズン",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=182063640",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh182063635": {
       "uid": "jh182063635",
       "name": "ValkeIN ヴァルキャノン 1.8g #M171 ジャストショットピンク",
@@ -102041,5 +102031,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T13:35:13.665249+03:00"
+  "last_check": "2026-12-24T13:46:36.007951+03:00"
 }
