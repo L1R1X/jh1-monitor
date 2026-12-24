@@ -1100,6 +1100,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194527682": {
+      "uid": "jh194527682",
+      "name": "ValkeIN ブラックブラスト 1.3g #シルバーエンド 【1091】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194527682",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194527676": {
       "uid": "jh194527676",
       "name": "ValkeIN ブラックブラスト 1.3g #ゴールドエンド 【1091】",
@@ -11005,16 +11015,6 @@
       "name": "ValkeIN ヘイズ DD #ピトー【TSカラー】",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191635913",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh191635821": {
-      "uid": "jh191635821",
-      "name": "ValkeIN ブラックブラスト 2.2g #ブランカ【TSカラー】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191635821",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -23355,26 +23355,6 @@
       "name": "ValkeIN ブラックブラスト 2.2g #20 イエローオレンジ/ブラック",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188898993",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188898992": {
-      "uid": "jh188898992",
-      "name": "ValkeIN ブラックブラスト 2.2g #15 シルバー/ブルー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188898992",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188898989": {
-      "uid": "jh188898989",
-      "name": "ValkeIN ブラックブラスト 2.2g #13 蛍光ピンク",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188898989",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -46950,16 +46930,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180545938": {
-      "uid": "jh180545938",
-      "name": "ロデオクラフト ノア NOA Jr 0.9g #ゴージャスペレット【1091】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180545938",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180538698": {
       "uid": "jh180538698",
       "name": "DAYSPROUT ディスプラウト イーグルプレイヤーMR #ゴリゴリ【HERO'S】",
@@ -62915,6 +62885,16 @@
       "name": "オフィスユーカリ B-SPARK 2.0g #21 すぬぬん",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=169517246",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh169447892": {
+      "uid": "jh169447892",
+      "name": "ValkeIN シャイラ 1.2g #AJM12【安島SECRET】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169447892",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101941,5 +101921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T07:35:27.307666+03:00"
+  "last_check": "2026-12-24T07:45:53.137631+03:00"
 }
