@@ -7370,6 +7370,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192654034": {
+      "uid": "jh192654034",
+      "name": "TIMON カーボンリリーサー #ブラック/カーボンブラック",
+      "price": "8,900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192654034",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192653980": {
       "uid": "jh192653980",
       "name": "TIMON アイチューナー#グロー",
@@ -101931,5 +101941,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T05:44:13.850562+03:00"
+  "last_check": "2026-12-24T05:49:26.026381+03:00"
 }
