@@ -1910,11 +1910,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194355999": {
+      "uid": "jh194355999",
+      "name": "エバーグリーン クラッシュダイバー 40F #50 イリュージョンゴールド",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194355999",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194355991": {
       "uid": "jh194355991",
       "name": "エバーグリーン クラッシュダイバー 40F #49 スモーキーオリーブ",
       "price": "1,280 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194355991",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194355988": {
+      "uid": "jh194355988",
+      "name": "エバーグリーン クラッシュダイバー 40F #48 サイティングシルバー",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194355988",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194355980": {
+      "uid": "jh194355980",
+      "name": "エバーグリーン クラッシュダイバー 40F #47 シルバーサイド",
+      "price": "1,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194355980",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101941,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T08:06:05.677464+03:00"
+  "last_check": "2026-12-24T08:15:37.298760+03:00"
 }
