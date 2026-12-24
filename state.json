@@ -40,36 +40,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313024": {
-      "uid": "jh195313024",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313020": {
-      "uid": "jh195313020",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313020",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313012": {
-      "uid": "jh195313012",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ホワイトアイK",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313012",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -59280,36 +59250,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh172014698": {
-      "uid": "jh172014698",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #62 安塚リクエスト",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014698",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014682": {
-      "uid": "jh172014682",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #39 マットチョコレート",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014682",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014490": {
-      "uid": "jh172014490",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #2 シルバー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014490",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh172014433": {
       "uid": "jh172014433",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #1 ゴールド",
@@ -90000,6 +89940,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh138116024": {
+      "uid": "jh138116024",
+      "name": "TIMON BUNG ブング 0.6g #167 グローペレット",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138116024",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh138116017": {
       "uid": "jh138116017",
       "name": "TIMON BUNG ブング 0.6g #166 レッドグローピンク",
@@ -91195,6 +91145,56 @@
       "name": "ロデオクラフト ノア NOA BOSS 5.5g #62 安塚リクエスト",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=136223601",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh136223587": {
+      "uid": "jh136223587",
+      "name": "ロデオクラフト ノア NOA BOSS 5.5g #27 表蛍R/裏ゴールド",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136223587",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh136223572": {
+      "uid": "jh136223572",
+      "name": "ロデオクラフト ノア NOA BOSS 5.5g #6 蛍光ピンク",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136223572",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh136223562": {
+      "uid": "jh136223562",
+      "name": "ロデオクラフト ノア NOA BOSS 5.5g #2 シルバー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136223562",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh136223551": {
+      "uid": "jh136223551",
+      "name": "ロデオクラフト ノア NOA BOSS 5.5g #1 ゴールド",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136223551",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh136222633": {
+      "uid": "jh136222633",
+      "name": "ロデオクラフト ノア NOA-B 3.4g #72 K.F Ⅵ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136222633",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101941,5 +101941,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T05:16:26.373603+03:00"
+  "last_check": "2026-12-24T05:25:44.258497+03:00"
 }
