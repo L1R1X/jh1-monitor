@@ -500,16 +500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195173243": {
-      "uid": "jh195173243",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #キングオブリバース【HERO'S】",
-      "price": "620 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195173243",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195125778": {
       "uid": "jh195125778",
       "name": "カルテラス×ロブルアー ルラン 0.8g #10 ブラックグロー",
@@ -58200,6 +58190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173482247": {
+      "uid": "jh173482247",
+      "name": "X-BRAID ハイエンドフロロ 80yds #0.5号（2.8lb）",
+      "price": "1,880 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173482247",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173482236": {
       "uid": "jh173482236",
       "name": "X-BRAID ハイエンドフロロ 80yds #0.4号（2.4lb）",
@@ -101921,5 +101921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T07:14:33.854136+03:00"
+  "last_check": "2026-12-24T07:26:00.833657+03:00"
 }
