@@ -1950,16 +1950,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194355991": {
-      "uid": "jh194355991",
-      "name": "エバーグリーン クラッシュダイバー 40F #49 スモーキーオリーブ",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194355991",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194355988": {
       "uid": "jh194355988",
       "name": "エバーグリーン クラッシュダイバー 40F #48 サイティングシルバー",
@@ -32735,16 +32725,6 @@
       "name": "ValkeIN クーガ FFS #カフェシャレッドグロー【1091】",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=185367075",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh185316503": {
-      "uid": "jh185316503",
-      "name": "Deep Paradox KID-DADDY 0.95g #全色セット10枚入り",
-      "price": "5,999 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=185316503",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -67800,6 +67780,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh164952232": {
+      "uid": "jh164952232",
+      "name": "ValkeIN ハイバースト1.6g #ゴールドエンド【1091】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164952232",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh164952110": {
       "uid": "jh164952110",
       "name": "ValkeIN ハイバースト2.4g #シルバーエンド【1091】",
@@ -68395,6 +68385,16 @@
       "name": "ロデオクラフト RC DEEP CRA-PEA #黒まんじゅう",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164470789",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh164470786": {
+      "uid": "jh164470786",
+      "name": "ロデオクラフト RC DEEP CRA-PEA #16ノブ",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164470786",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101801,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T17:25:41.229451+03:00"
+  "last_check": "2026-12-24T17:35:22.848274+03:00"
 }
