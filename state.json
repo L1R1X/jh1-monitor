@@ -20040,6 +20040,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189661768": {
+      "uid": "jh189661768",
+      "name": "TIMON キビパニ MR-SS #シャインBBG",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661768",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189661766": {
       "uid": "jh189661766",
       "name": "TIMON キビパニ MR-SS #タッキーBPゴーストブラウン",
@@ -26810,6 +26820,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188051767": {
+      "uid": "jh188051767",
+      "name": "TIMON PaniCra' MR #エンドグローペレパン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051767",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188051756": {
       "uid": "jh188051756",
       "name": "TIMON PaniCra' MR #カドピングロー",
@@ -26875,6 +26895,26 @@
       "name": "TIMON PaniCra' MR #エンドグローペレブラウン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188051713",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188051699": {
+      "uid": "jh188051699",
+      "name": "TIMON PaniCra' MR #エンドパンプキン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051699",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188051686": {
+      "uid": "jh188051686",
+      "name": "TIMON PaniCra' MR #ショボクレレッドグロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051686",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -75640,16 +75680,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155931315": {
-      "uid": "jh155931315",
-      "name": "ロデオクラフト USSA ウッサ XS ノンラトル #蛍光ピンク",
-      "price": "1,700 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155931315",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155931304": {
       "uid": "jh155931304",
       "name": "ロデオクラフト USSA ウッサ XS ノンラトル #2014 ノブカラー",
@@ -80935,16 +80965,6 @@
       "name": "ロデオクラフト RCポーリー 69SRF #1 絶影",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=149594450",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh149375035": {
-      "uid": "jh149375035",
-      "name": "サウリブ Shaath シャース 0.75g #SA003 ドンピン",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149375035",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -96700,6 +96720,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh114185211": {
+      "uid": "jh114185211",
+      "name": "TIMON デカミッツドライ ラトル♪ #タッキーネオン",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=114185211",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh114185206": {
       "uid": "jh114185206",
       "name": "TIMON デカミッツドライ ラトル♪ #エンドヌケオレ",
@@ -101951,5 +101981,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T04:34:42.892538+03:00"
+  "last_check": "2026-12-24T04:45:49.583881+03:00"
 }
