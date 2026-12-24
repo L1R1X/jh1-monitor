@@ -7650,16 +7650,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192650579": {
-      "uid": "jh192650579",
-      "name": "Deep Paradox TYSON 1.3g #11 ラッキーマン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650579",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192650576": {
       "uid": "jh192650576",
       "name": "Deep Paradox TYSON 1.3g #10 蛍光ピンク",
@@ -101801,5 +101791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T17:55:54.628386+03:00"
+  "last_check": "2026-12-24T18:06:50.449238+03:00"
 }
