@@ -59890,16 +59890,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh171416392": {
-      "uid": "jh171416392",
-      "name": "ロデオクラフト ミニステッカー #ネイビー",
-      "price": "400 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=171416392",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh171402082": {
       "uid": "jh171402082",
       "name": "New Drawer Hunt GRANDE 1.3g #ゴールドエンド【1091】",
@@ -101661,5 +101651,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T01:54:16.566341+03:00"
+  "last_check": "2026-12-25T02:06:17.271059+03:00"
 }
