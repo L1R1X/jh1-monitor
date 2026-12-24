@@ -7570,16 +7570,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192653226": {
-      "uid": "jh192653226",
-      "name": "Deep Paradox TYSON 1.3g #全色セット15枚入り",
-      "price": "9,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192653226",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192653061": {
       "uid": "jh192653061",
       "name": "ロデオクラフト モカDR F 2HOOK #18井野【1091】",
@@ -41995,6 +41985,16 @@
       "name": "ValkeIN ヴァルキャノン 1.8g #C206 メタルトリュフグロー",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=182063660",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh182063640": {
+      "uid": "jh182063640",
+      "name": "ValkeIN ヴァルキャノン 1.8g #C205 マジックポイズン",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=182063640",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102031,5 +102031,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T13:46:36.007951+03:00"
+  "last_check": "2026-12-24T13:56:21.413668+03:00"
 }
