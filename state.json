@@ -16480,16 +16480,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190425196": {
-      "uid": "jh190425196",
-      "name": "アングラーズシステム ドーナ DOHNA 3.0g #チャートヤマメ【有頂天】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190425196",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190425188": {
       "uid": "jh190425188",
       "name": "アングラーズシステム ドーナ DOHNA 3.0g #赤金ヤマメ【有頂天】",
@@ -16505,16 +16495,6 @@
       "name": "アングラーズシステム ドーナ DOHNA 2.0g #グリメタヤマメ【有頂天】",
       "price": "605 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190425129",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190425100": {
-      "uid": "jh190425100",
-      "name": "アングラーズシステム ドーナ DOHNA 2.0g #赤金ヤマメ【有頂天】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190425100",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -72000,6 +71980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh158536964": {
+      "uid": "jh158536964",
+      "name": "アングラーズシステム ドーナ DOHNA 2.5g #SP2【有頂天】",
+      "price": "540 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158536964",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh158536937": {
       "uid": "jh158536937",
       "name": "アングラーズシステム ドーナ DOHNA 2.5g #SP1【有頂天】",
@@ -72595,6 +72585,16 @@
       "name": "ウォーターランド アルミん 5.0g #C05 Pホワイト/ピンクカモ",
       "price": "850 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157986631",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157986619": {
+      "uid": "jh157986619",
+      "name": "ウォーターランド アルミん 5.0g #C04 オリーヴ/ブラウンカモ",
+      "price": "850 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157986619",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101711,5 +101711,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T19:16:03.374048+03:00"
+  "last_check": "2026-12-24T19:25:46.825858+03:00"
 }
