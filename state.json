@@ -42240,6 +42240,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh181682770": {
+      "uid": "jh181682770",
+      "name": "IOS-Factory ダイワ Direct 23系 #ブラック",
+      "price": "7,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181682770",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh181682767": {
       "uid": "jh181682767",
       "name": "IOS-Factory ダイワ Direct 23系 #ブラウン",
@@ -102041,5 +102051,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T11:55:02.325957+03:00"
+  "last_check": "2026-12-24T12:07:50.146875+03:00"
 }
