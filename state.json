@@ -9230,16 +9230,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191995164": {
-      "uid": "jh191995164",
-      "name": "DAIWA ワブクラJr.25SS SR#ひよこピヨちゃん",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191995164",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191993058": {
       "uid": "jh191993058",
       "name": "ムカイ バックストローク 55S #レッドグロー・ブルパー【サウリブ】",
@@ -37330,16 +37320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh183935232": {
-      "uid": "jh183935232",
-      "name": "DAIWA ニョロクレイジー 57S #胡麻塩グロー",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183935232",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh183935224": {
       "uid": "jh183935224",
       "name": "DAIWA ニョロクレイジー 57S #クリア",
@@ -48600,6 +48580,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh179949284": {
+      "uid": "jh179949284",
+      "name": "TIMON TC レイゲン DR #B.N.S",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179949284",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh179949277": {
       "uid": "jh179949277",
       "name": "TIMON TC レイゲン DR #キャン花水月",
@@ -49195,6 +49185,16 @@
       "name": "ヤリエ Tクランカップ JR TYPE F #強襲オリーブウッド",
       "price": "1,200 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179527906",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh179507780": {
+      "uid": "jh179507780",
+      "name": "DAYSPROUT ディスプラウト ナックルウォーマーII",
+      "price": "4,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179507780",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101971,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T10:34:54.471175+03:00"
+  "last_check": "2026-12-24T10:45:57.133326+03:00"
 }
