@@ -2732,7 +2732,7 @@
     },
     "jh193959769": {
       "uid": "jh193959769",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #マジョクロ",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R9 マジョクロ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959769",
       "shop": "JH",
@@ -2742,7 +2742,7 @@
     },
     "jh193959766": {
       "uid": "jh193959766",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #イクラ",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R8 イクラ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959766",
       "shop": "JH",
@@ -2752,7 +2752,7 @@
     },
     "jh193959762": {
       "uid": "jh193959762",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #クロカワ",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R7 クロカワ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959762",
       "shop": "JH",
@@ -2762,7 +2762,7 @@
     },
     "jh193959747": {
       "uid": "jh193959747",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #G6",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R6 G6",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959747",
       "shop": "JH",
@@ -2772,7 +2772,7 @@
     },
     "jh193959741": {
       "uid": "jh193959741",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #ホタルノヒカリ",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R5 ホタルノヒカリ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959741",
       "shop": "JH",
@@ -2782,7 +2782,7 @@
     },
     "jh193959735": {
       "uid": "jh193959735",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #ピンキー",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R3 ピンキー",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959735",
       "shop": "JH",
@@ -2792,7 +2792,7 @@
     },
     "jh193959722": {
       "uid": "jh193959722",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #しもペナ",
+      "name": "カルテラス×ロブルアー ルラン 0.8g #R2 しもペナ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193959722",
       "shop": "JH",
@@ -74960,16 +74960,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh156192101": {
-      "uid": "jh156192101",
-      "name": "ロデオクラフト モカ ラトル♪ DR SS 2HOOK #さちおの茶",
-      "price": "1,650 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156192101",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh156192039": {
       "uid": "jh156192039",
       "name": "ロデオクラフト モカ ラトル♪ DR F 2HOOK #さちおの茶",
@@ -88680,16 +88670,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh139447967": {
-      "uid": "jh139447967",
-      "name": "ロデオクラフト モカ ラトル♪ DR SS 2HOOK #K.F Ⅲ（レッドグロー）",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=139447967",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh139447892": {
       "uid": "jh139447892",
       "name": "ロデオクラフト モカ ラトル♪ SR SS 2HOOK #蛍光ピンク",
@@ -90000,6 +89980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh138115986": {
+      "uid": "jh138115986",
+      "name": "TIMON BUNG ブング 0.4g #172 ソリッドレッドグロー",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138115986",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh138115965": {
       "uid": "jh138115965",
       "name": "TIMON BUNG ブング 0.4g #171 ソリッドオレンジグロー",
@@ -90595,6 +90585,16 @@
       "name": "ロデオクラフト ノア NOA-S 1.4g #5 鉄板!!南関東",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=137515074",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh137515001": {
+      "uid": "jh137515001",
+      "name": "ロデオクラフト ノア NOA-S 1.4g #3 Any キャメル",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=137515001",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101931,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T06:06:09.749032+03:00"
+  "last_check": "2026-12-24T06:15:58.898338+03:00"
 }
