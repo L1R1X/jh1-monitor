@@ -48560,6 +48560,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh179949284": {
+      "uid": "jh179949284",
+      "name": "TIMON TC レイゲン DR #B.N.S",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179949284",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh179949277": {
       "uid": "jh179949277",
       "name": "TIMON TC レイゲン DR #キャン花水月",
@@ -74865,6 +74875,16 @@
       "name": "ロデオクラフト ファットモカJr DR SS #キラキラ",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=156415808",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh156415794": {
+      "uid": "jh156415794",
+      "name": "ロデオクラフト ファットモカJr DR SS #S.M VI",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156415794",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101981,5 +102001,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-24T04:45:49.583881+03:00"
+  "last_check": "2026-12-24T04:55:05.313467+03:00"
 }
