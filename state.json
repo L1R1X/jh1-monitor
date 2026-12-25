@@ -59860,16 +59860,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh171801144": {
-      "uid": "jh171801144",
-      "name": "LEVITATION ドラグワッシャー ダイワ用 リアル用 3枚入り",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=171801144",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh171801141": {
       "uid": "jh171801141",
       "name": "LEVITATION ドラグワッシャー ダイワ用 モノコック 3枚入り",
@@ -102021,5 +102011,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T08:36:14.130499+03:00"
+  "last_check": "2026-12-25T08:44:32.427603+03:00"
 }
