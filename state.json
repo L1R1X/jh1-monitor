@@ -13710,16 +13710,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190950417": {
-      "uid": "jh190950417",
-      "name": "なぶら家 accuracy アキュラシー0.6g #NO.79 ダークアース",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190950417",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190950411": {
       "uid": "jh190950411",
       "name": "なぶら家 accuracy アキュラシー0.6g #NO.78 マスタード",
@@ -13785,16 +13775,6 @@
       "name": "なぶら家 accuracy アキュラシー0.6g #NO.51 サウダージ",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190950331",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190950326": {
-      "uid": "jh190950326",
-      "name": "なぶら家 accuracy アキュラシー0.6g #NO.50 アカミドグロー",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190950326",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -38955,16 +38935,6 @@
       "name": "New Drawer Hunt ハント 0.9g #マダムブラウン【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183354678",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh183354594": {
-      "uid": "jh183354594",
-      "name": "New Drawer Hunt ハント 0.7g #マダムブラウン【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183354594",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -76860,31 +76830,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155537038": {
-      "uid": "jh155537038",
-      "name": "New Drawer Hunt ハント 0.7g #T-35 リボルバー(UV)",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155537038",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155537018": {
       "uid": "jh155537018",
       "name": "New Drawer Hunt ハント 0.7g #T-34 ディメンション(UV)",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155537018",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh155536990": {
-      "uid": "jh155536990",
-      "name": "New Drawer Hunt ハント 0.7g #T-33 マッディー強太郎",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155536990",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -81255,16 +81205,6 @@
       "name": "New Drawer Hunt ハント 0.7g #T-13 剛毅",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=149127190",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh149127187": {
-      "uid": "jh149127187",
-      "name": "New Drawer Hunt ハント 0.7g #T-12 剛健",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149127187",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -85800,6 +85740,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh145876012": {
+      "uid": "jh145876012",
+      "name": "なぶら家 CHIP チップ 0.8g #NO.14 とびがらし",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145876012",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145876008": {
+      "uid": "jh145876008",
+      "name": "なぶら家 CHIP チップ 0.8g #NO.13 ウィード",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145876008",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145876005": {
+      "uid": "jh145876005",
+      "name": "なぶら家 CHIP チップ 0.8g #NO.12 うすぃーの",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145876005",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh145876002": {
       "uid": "jh145876002",
       "name": "なぶら家 CHIP チップ 0.8g #NO.11 フラッシュピンク",
@@ -86395,6 +86365,36 @@
       "name": "SHIMANO カーディフ ちびとろ 25F #12 ビスケット",
       "price": "990 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=145650621",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145639735": {
+      "uid": "jh145639735",
+      "name": "サウリブ Shaath シャース 3.4g #SP011 メタルー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145639735",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145639728": {
+      "uid": "jh145639728",
+      "name": "サウリブ Shaath シャース 3.4g #SP010 頂鱒",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145639728",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145637173": {
+      "uid": "jh145637173",
+      "name": "サウリブ Shaath シャース 3.4g #SD011 TAKA KIBUN",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145637173",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101851,5 +101851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T14:46:52.061614+03:00"
+  "last_check": "2026-12-25T14:54:46.887049+03:00"
 }
