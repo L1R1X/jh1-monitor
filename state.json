@@ -3070,16 +3070,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193959722": {
-      "uid": "jh193959722",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #R2 しもペナ",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193959722",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193909938": {
       "uid": "jh193909938",
       "name": "IOS-Factory シマノ用ラインローラー IMPACT #ガンメタパープル",
@@ -8395,6 +8385,16 @@
       "name": "KARTELLAS ウルキ22 Type HV #10 桜",
       "price": "1,300 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192500177",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192471630": {
+      "uid": "jh192471630",
+      "name": "DAIWA ワブクラJr.25F SR#レッドグローライン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192471630",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -20425,6 +20425,16 @@
       "name": "TIMON ティーグラベル 1.4g #119 タッキーGペレット",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189659470",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189659431": {
+      "uid": "jh189659431",
+      "name": "TIMON ティーグラベル 1.4g #115 タッキーピンク",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189659431",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -99070,6 +99080,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh107408405": {
+      "uid": "jh107408405",
+      "name": "TIMON ティアロ1.6g #ダイゴミクス",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=107408405",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh107408359": {
       "uid": "jh107408359",
       "name": "TIMON ティアロ1.6g #ダイゴマイトⅡ",
@@ -101991,5 +102011,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T09:26:31.137600+03:00"
+  "last_check": "2026-12-25T09:37:41.874564+03:00"
 }
