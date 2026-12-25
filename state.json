@@ -6440,6 +6440,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193161224": {
+      "uid": "jh193161224",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193161224",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
@@ -56360,6 +56370,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh174778557": {
+      "uid": "jh174778557",
+      "name": "なぶら家 2WIN 2g #11 ピン羽",
+      "price": "645 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174778557",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh174740116": {
       "uid": "jh174740116",
       "name": "ディスプラウト メッシュ 0.8g #25グリメタブルー",
@@ -64960,6 +64980,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh167889935": {
+      "uid": "jh167889935",
+      "name": "サウリブ Shaath Fe フィー 0.4g #012 クリームラメ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167889935",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh167889934": {
       "uid": "jh167889934",
       "name": "サウリブ Shaath Fe フィー 0.4g #011 かげぼうし",
@@ -67815,6 +67845,16 @@
       "name": "FPBルアーズ ナイアス 3.0g #11 ブラウニー",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165214096",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh165214013": {
+      "uid": "jh165214013",
+      "name": "FPBルアーズ ナイアス 3.0g #10 ペレットチョコレート",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165214013",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102011,5 +102051,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T07:16:54.279928+03:00"
+  "last_check": "2026-12-25T07:25:58.122050+03:00"
 }
