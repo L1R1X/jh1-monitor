@@ -49620,16 +49620,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179040202": {
-      "uid": "jh179040202",
-      "name": "Deep Paradox グラビティ 1.65g #14 マッディグリーン(グロー)",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040202",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179040180": {
       "uid": "jh179040180",
       "name": "Deep Paradox グラビティ 1.65g #13 蛍光ピンク",
@@ -101491,5 +101481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T03:55:45.950452+03:00"
+  "last_check": "2026-12-25T04:07:36.702993+03:00"
 }
