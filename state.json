@@ -16640,16 +16640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190432028": {
-      "uid": "jh190432028",
-      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #1 桃色監督",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190432028",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190425208": {
       "uid": "jh190425208",
       "name": "アングラーズシステム ドーナ DOHNA 3.0g #グリメタヤマメ【有頂天】",
@@ -73210,16 +73200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh157892167": {
-      "uid": "jh157892167",
-      "name": "ウォーターランド アルミん 3.4g #B09 グリーン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=157892167",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh157892155": {
       "uid": "jh157892155",
       "name": "ウォーターランド アルミん 3.4g #B07 レッド",
@@ -77995,6 +77975,16 @@
       "name": "ロデオクラフト BF 0.7g #75 N.O2(奥山カラー)",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154860652",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154860625": {
+      "uid": "jh154860625",
+      "name": "ロデオクラフト BF 0.9g #81 2018福田カラー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154860625",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101781,5 +101771,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T11:38:07.463241+03:00"
+  "last_check": "2026-12-25T11:45:45.230452+03:00"
 }
