@@ -58940,6 +58940,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh172357121": {
+      "uid": "jh172357121",
+      "name": "FPBルアーズ ビーハート 2.8g #グリーンチャート【1091】",
+      "price": "620 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=172357121",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh172356450": {
       "uid": "jh172356450",
       "name": "サウリブ Shaath シャース 2.3g グリーンチャート【1091】",
@@ -58965,6 +58975,16 @@
       "name": "なぶら家 accuracy アキュラシー1.2g #グリーンチャート【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172356407",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh172356402": {
+      "uid": "jh172356402",
+      "name": "なぶら家 accuracy アキュラシー0.9g #グリーンチャート【1091】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=172356402",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101801,5 +101821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T05:56:15.745133+03:00"
+  "last_check": "2026-12-25T06:05:46.214916+03:00"
 }
