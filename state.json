@@ -36210,16 +36210,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184245973": {
-      "uid": "jh184245973",
-      "name": "ValkeIN ブラックブラスト 1.8g #グリーンチャート【1091】",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184245973",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184226553": {
       "uid": "jh184226553",
       "name": "DAYSPROUT ピコイーグルプレイヤーF G2 #YTの兄貴【アンシスコラボ】",
@@ -87600,6 +87590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh140259610": {
+      "uid": "jh140259610",
+      "name": "ValkeIN ハイバースト1.4g #15 シルバーブルー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140259610",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh140259600": {
       "uid": "jh140259600",
       "name": "ValkeIN ハイバースト1.4g #13 蛍光ピンク",
@@ -101621,5 +101621,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T20:05:13.822350+03:00"
+  "last_check": "2026-12-25T20:15:08.510784+03:00"
 }
