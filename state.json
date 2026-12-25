@@ -19200,16 +19200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189796506": {
-      "uid": "jh189796506",
-      "name": "O.S.P Melo DR-SS #008 いとしのチェリー【狩野祐太】",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189796506",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189796491": {
       "uid": "jh189796491",
       "name": "O.S.P Melo DR-SS #006 S.M IV【松本幸雄】",
@@ -56395,6 +56385,16 @@
       "name": "ディスプラウト メッシュ 0.8g #16オレンジテール",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=174740035",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh174740023": {
+      "uid": "jh174740023",
+      "name": "ディスプラウト メッシュ 0.8g #15シルバーホワイト",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174740023",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101600,6 +101600,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95222507": {
+      "uid": "jh95222507",
+      "name": "IOS-Factory IOS-01 PRO OIL",
+      "price": "4,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95222507",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95214529": {
       "uid": "jh95214529",
       "name": "IOS-Factory D-システム 旧TD系 復刻版",
@@ -101791,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T06:36:13.712777+03:00"
+  "last_check": "2026-12-25T06:44:35.336151+03:00"
 }
