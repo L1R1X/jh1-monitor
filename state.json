@@ -75320,16 +75320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh156100421": {
-      "uid": "jh156100421",
-      "name": "ValkeIN ライオーム NANO #ワラシナシューティングチャート",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156100421",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh156025011": {
       "uid": "jh156025011",
       "name": "ディスプラウト Mut ムート 1.2g #16 マコオレ金",
@@ -79195,6 +79185,16 @@
       "name": "ロデオクラフト 999.9 マイスター レッドウルフ62M",
       "price": "64,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154640419",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154636992": {
+      "uid": "jh154636992",
+      "name": "TIMON ちびクワトロスプーン 0.6g #192 ダイゴブリーズ",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154636992",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101971,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T10:06:47.491986+03:00"
+  "last_check": "2026-12-25T10:17:05.069253+03:00"
 }
