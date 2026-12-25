@@ -48000,16 +48000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180078874": {
-      "uid": "jh180078874",
-      "name": "TIMON ロミー 2.1g #218 ダイゴマシマシウズラ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180078874",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180078841": {
       "uid": "jh180078841",
       "name": "TIMON ロミー 2.1g #217 メイメツカラシ",
@@ -64420,16 +64410,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167890438": {
-      "uid": "jh167890438",
-      "name": "サウリブ Shaath Fe フィー 0.6g #009 やまかがし",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890438",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167890403": {
       "uid": "jh167890403",
       "name": "サウリブ Shaath Fe フィー 0.6g #008 ひねとうがらし",
@@ -64450,16 +64430,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167890345": {
-      "uid": "jh167890345",
-      "name": "サウリブ Shaath Fe フィー 0.6g #006 GOケイピン",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890345",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167890320": {
       "uid": "jh167890320",
       "name": "サウリブ Shaath Fe フィー 0.6g #005 GOフロッグ",
@@ -64470,31 +64440,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167890282": {
-      "uid": "jh167890282",
-      "name": "サウリブ Shaath Fe フィー 0.6g #004 ゴーペレ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890282",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167890242": {
       "uid": "jh167890242",
       "name": "サウリブ Shaath Fe フィー 0.6g #003 シャイナブルー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167890242",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167890220": {
-      "uid": "jh167890220",
-      "name": "サウリブ Shaath Fe フィー 0.6g #002 コパーピンク",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890220",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -78690,16 +78640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154636992": {
-      "uid": "jh154636992",
-      "name": "TIMON ちびクワトロスプーン 0.6g #192 ダイゴブリーズ",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154636992",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154636811": {
       "uid": "jh154636811",
       "name": "TIMON ちびクワトロスプーン 0.4g #192 ダイゴブリーズ",
@@ -81410,16 +81350,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh149003160": {
-      "uid": "jh149003160",
-      "name": "TIMON ちびクワトロスプーン 0.6g #125 ダイゴマイトマッディー",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149003160",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh149003138": {
       "uid": "jh149003138",
       "name": "TIMON ちびクワトロスプーン 0.6g #103 エンドインパクト",
@@ -82745,16 +82675,6 @@
       "name": "TIMON ちび パニクラDR #タッキーブラウン",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=147937585",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh147913748": {
-      "uid": "jh147913748",
-      "name": "TIMON ちびクワトロスプーン 0.6g #180 ヤジーシルホワUV",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=147913748",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101481,5 +101401,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T04:15:49.943603+03:00"
+  "last_check": "2026-12-25T04:26:41.932792+03:00"
 }
