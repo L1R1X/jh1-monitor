@@ -3080,16 +3080,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193891021": {
-      "uid": "jh193891021",
-      "name": "DAIWA ワブクラJr.25SS DR#デリシャスペレット",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193891021",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193890996": {
       "uid": "jh193890996",
       "name": "DAIWA ワブクラJr.25SS DR#Wレッド",
@@ -3105,16 +3095,6 @@
       "name": "DAIWA ワブクラJr.25SS DR#トッピングフード",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890973",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193890968": {
-      "uid": "jh193890968",
-      "name": "DAIWA ワブクラJr.25SS DR#クリア胡麻塩ライン",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193890968",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -18470,16 +18450,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189942487": {
-      "uid": "jh189942487",
-      "name": "DAIWA ワブクラJr.25F SR#トッピングフード",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189942487",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189942457": {
       "uid": "jh189942457",
       "name": "DAIWA ワブクラJr.25F SR#塩胡麻グロー",
@@ -24525,16 +24495,6 @@
       "name": "ウォーターランド アルミん 4.3g #赤金ヤマメ【有頂天】",
       "price": "750 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188613187",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188604171": {
-      "uid": "jh188604171",
-      "name": "DAIWA ワブクラJr.25SS SR#レッドグローライン",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188604171",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -49560,16 +49520,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179281159": {
-      "uid": "jh179281159",
-      "name": "ユニチカ 強靭エステル 240m 1.8LB(0.3号)",
-      "price": "1,155 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179281159",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179281151": {
       "uid": "jh179281151",
       "name": "ユニチカ 強靭エステル 240m 1.5LB(0.25号)",
@@ -49675,16 +49625,6 @@
       "name": "ロデオクラフト ファットモカJr DR F #19ノブ",
       "price": "1,595 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179137612",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179137585": {
-      "uid": "jh179137585",
-      "name": "ロデオクラフト ファットモカJr SR SS #RCポテトヘッド",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179137585",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101871,5 +101811,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T11:05:44.934927+03:00"
+  "last_check": "2026-12-25T11:14:37.891863+03:00"
 }
