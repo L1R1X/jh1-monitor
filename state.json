@@ -1,5 +1,25 @@
 {
   "items": {
+    "jh195434955": {
+      "uid": "jh195434955",
+      "name": "DAIWA ダブルクラッチ 60SHF #オレッドRG",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195434955",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195434922": {
+      "uid": "jh195434922",
+      "name": "DAIWA ダブルクラッチ 60SHF #デリシャスペレット",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195434922",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195313196": {
       "uid": "jh195313196",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026強化カラシ",
@@ -325,6 +345,26 @@
       "name": "ラッキークラフト WAH ワウ 33F #サクラミソGG",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195277366",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274577": {
+      "uid": "jh195274577",
+      "name": "ラッキークラフト ワウ 37F #バインド【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274577",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274563": {
+      "uid": "jh195274563",
+      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274563",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -55900,16 +55940,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh174778557": {
-      "uid": "jh174778557",
-      "name": "なぶら家 2WIN 2g #11 ピン羽",
-      "price": "645 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=174778557",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh174740116": {
       "uid": "jh174740116",
       "name": "ディスプラウト メッシュ 0.8g #25グリメタブルー",
@@ -90860,16 +90890,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh136177346": {
-      "uid": "jh136177346",
-      "name": "DAIWA ダブルクラッチ 60F1 #ウッチーシークレット",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136177346",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh136117439": {
       "uid": "jh136117439",
       "name": "ValkeIN クーガ #カカオハニー",
@@ -101371,5 +101391,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T05:05:18.742753+03:00"
+  "last_check": "2026-12-25T05:14:48.659306+03:00"
 }
