@@ -11240,16 +11240,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191635923": {
-      "uid": "jh191635923",
-      "name": "ValkeIN ヘイズ DD #マルドリRG【TSカラー】",
-      "price": "1,570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191635923",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191635913": {
       "uid": "jh191635913",
       "name": "ValkeIN ヘイズ DD #ピトー【TSカラー】",
@@ -24805,16 +24795,6 @@
       "name": "ValkeIN HAZE NANO F #スリンク【TSカラー】",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188533356",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188533332": {
-      "uid": "jh188533332",
-      "name": "ValkeIN HAZE NANO F #マルドリRG【TSカラー】",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188533332",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102011,5 +101991,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T08:54:50.563088+03:00"
+  "last_check": "2026-12-25T09:05:08.999618+03:00"
 }
