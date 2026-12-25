@@ -400,16 +400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195261994": {
-      "uid": "jh195261994",
-      "name": "パームス リトルダイナー グランデガノフ 31S #ひのえ2",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195261994",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195261993": {
       "uid": "jh195261993",
       "name": "パームス リトルダイナー グランデガノフ 31S #黄身だけのオレンジ",
@@ -69600,6 +69590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh162397236": {
+      "uid": "jh162397236",
+      "name": "VANFOOK エキスパートフック SP-21F #8 【50本入り】",
+      "price": "1,440 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162397236",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh162397230": {
       "uid": "jh162397230",
       "name": "VANFOOK エキスパートフック SP-21F #10 【50本入り】",
@@ -101491,5 +101491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T03:36:17.313695+03:00"
+  "last_check": "2026-12-25T03:44:53.983592+03:00"
 }
