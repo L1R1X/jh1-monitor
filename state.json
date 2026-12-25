@@ -28870,16 +28870,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh187431344": {
-      "uid": "jh187431344",
-      "name": "ValkeIN ハイバースト2.4g #イケイケゴールド【有頂天】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187431344",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh187431322": {
       "uid": "jh187431322",
       "name": "ValkeIN ハイバースト1.6g #イケイケゴールド【有頂天】",
@@ -92310,16 +92300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh131640786": {
-      "uid": "jh131640786",
-      "name": "オフィスユーカリ 匠スナップ JAPAN SP #000（10本入り）",
-      "price": "360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=131640786",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh131640778": {
       "uid": "jh131640778",
       "name": "オフィスユーカリ 匠スナップ JAPAN SP #0000（10本入り）",
@@ -101891,5 +101871,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T10:55:37.516166+03:00"
+  "last_check": "2026-12-25T11:05:44.934927+03:00"
 }
