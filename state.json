@@ -49550,6 +49550,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh179067345": {
+      "uid": "jh179067345",
+      "name": "ロデオクラフト ノア NOA-S 1.4g #グリーンチャート【1091】",
+      "price": "590 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179067345",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh179046725": {
       "uid": "jh179046725",
       "name": "ムカイ Smash EX F #タフブラウン",
@@ -101290,16 +101300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh95222507": {
-      "uid": "jh95222507",
-      "name": "IOS-Factory IOS-01 PRO OIL",
-      "price": "4,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=95222507",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh95214529": {
       "uid": "jh95214529",
       "name": "IOS-Factory D-システム 旧TD系 復刻版",
@@ -101491,5 +101491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T05:35:59.833723+03:00"
+  "last_check": "2026-12-25T05:46:05.538202+03:00"
 }
