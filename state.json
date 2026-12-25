@@ -1550,16 +1550,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194509464": {
-      "uid": "jh194509464",
-      "name": "ValkeIN シャインライド 55 #フライングアーミー",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194509464",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194509458": {
       "uid": "jh194509458",
       "name": "ValkeIN シャインライド 55 #ジャストショットピンク",
@@ -21010,16 +21000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189405889": {
-      "uid": "jh189405889",
-      "name": "スミス おっきなズルビー #06 ビターチョコ",
-      "price": "1,140 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189405889",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189405877": {
       "uid": "jh189405877",
       "name": "スミス おっきなズルビー #05 サンドベージュRG",
@@ -21615,26 +21595,6 @@
       "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.35",
       "price": "1,440 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189290487",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189290458": {
-      "uid": "jh189290458",
-      "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.3",
-      "price": "1,440 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189290458",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189289858": {
-      "uid": "jh189289858",
-      "name": "アングラーズシステム ビオンディ BionDy 1.1g #LP09",
-      "price": "495 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189289858",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101961,5 +101921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T14:04:42.317269+03:00"
+  "last_check": "2026-12-25T14:14:37.804446+03:00"
 }
