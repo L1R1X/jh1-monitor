@@ -1,15 +1,5 @@
 {
   "items": {
-    "jh195434955": {
-      "uid": "jh195434955",
-      "name": "DAIWA ダブルクラッチ 60SHF #オレッドRG",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195434955",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195434922": {
       "uid": "jh195434922",
       "name": "DAIWA ダブルクラッチ 60SHF #デリシャスペレット",
@@ -19705,16 +19695,6 @@
       "name": "ロブルアー バービーガール SS #10 が〜こちゃん",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189792392",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189792389": {
-      "uid": "jh189792389",
-      "name": "ロブルアー バービーガール SS #6 カモフラオリーブ",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189792389",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -49575,16 +49555,6 @@
       "name": "ユニチカ 低伸度ナイロン 240m 3LB(0.6号)",
       "price": "1,155 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179281255",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179281233": {
-      "uid": "jh179281233",
-      "name": "ユニチカ 低伸度ナイロン 240m 2LB(0.4号)",
-      "price": "1,155 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179281233",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -83430,16 +83400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh147246817": {
-      "uid": "jh147246817",
-      "name": "TIMON ちびクワトロスプーン 0.4g #35 ホワイト",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=147246817",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh147246606": {
       "uid": "jh147246606",
       "name": "TIMON ちびクワトロスプーン 0.4g #34 ピンク",
@@ -90295,16 +90255,6 @@
       "name": "オフィスユーカリ B-SPARK 2.0g #1 Rグロー",
       "price": "740 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138044902",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh137980890": {
-      "uid": "jh137980890",
-      "name": "ValkeIN ライオーム NANO #パンプキンチョコ",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=137980890",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100200,6 +100150,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh98854458": {
+      "uid": "jh98854458",
+      "name": "ロデオクラフト BF 0.5g #18 草色",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=98854458",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh98854454": {
       "uid": "jh98854454",
       "name": "ロデオクラフト BF 0.5g #2 シルバー",
@@ -101400,6 +101360,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95314261": {
+      "uid": "jh95314261",
+      "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #023オリーブホタル",
+      "price": "425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95314261",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95314244": {
       "uid": "jh95314244",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 0.9g #020ビターチョコ",
@@ -101931,5 +101901,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T10:36:11.380269+03:00"
+  "last_check": "2026-12-25T10:44:39.105329+03:00"
 }
