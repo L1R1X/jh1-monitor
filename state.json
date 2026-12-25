@@ -480,41 +480,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195277403": {
-      "uid": "jh195277403",
-      "name": "ラッキークラフト ワウ 37F #レッドラム",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195277403",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195277389": {
       "uid": "jh195277389",
       "name": "ラッキークラフト ワウ 37F #サクラミソGG",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195277389",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195277372": {
-      "uid": "jh195277372",
-      "name": "ラッキークラフト WAH ワウ 33F #レッドラム",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195277372",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195277366": {
-      "uid": "jh195277366",
-      "name": "ラッキークラフト WAH ワウ 33F #サクラミソGG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195277366",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -21000,6 +20970,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189405889": {
+      "uid": "jh189405889",
+      "name": "スミス おっきなズルビー #06 ビターチョコ",
+      "price": "1,140 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189405889",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189405877": {
       "uid": "jh189405877",
       "name": "スミス おっきなズルビー #05 サンドベージュRG",
@@ -21595,6 +21575,26 @@
       "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.35",
       "price": "1,440 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189290487",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189290458": {
+      "uid": "jh189290458",
+      "name": "DAIWA PRESSO エリアエステル テクニカルチューン #0.3",
+      "price": "1,440 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189290458",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189289858": {
+      "uid": "jh189289858",
+      "name": "アングラーズシステム ビオンディ BionDy 1.1g #LP09",
+      "price": "495 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189289858",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101921,5 +101921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T14:14:37.804446+03:00"
+  "last_check": "2026-12-25T14:25:50.732844+03:00"
 }
