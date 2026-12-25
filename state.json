@@ -79200,16 +79200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154636992": {
-      "uid": "jh154636992",
-      "name": "TIMON ちびクワトロスプーン 0.6g #192 ダイゴブリーズ",
-      "price": "465 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154636992",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154636811": {
       "uid": "jh154636811",
       "name": "TIMON ちびクワトロスプーン 0.4g #192 ダイゴブリーズ",
@@ -83745,16 +83735,6 @@
       "name": "なぶら家 Exceed エクシード 2.0g #NO.5 キリン",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=147149180",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh147149173": {
-      "uid": "jh147149173",
-      "name": "なぶら家 Exceed エクシード 2.0g #NO.4 オレ金N",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=147149173",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101991,5 +101971,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T09:54:25.229981+03:00"
+  "last_check": "2026-12-25T10:06:47.491986+03:00"
 }
