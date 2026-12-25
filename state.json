@@ -87600,16 +87600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh140259610": {
-      "uid": "jh140259610",
-      "name": "ValkeIN ハイバースト1.4g #15 シルバーブルー",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140259610",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh140259600": {
       "uid": "jh140259600",
       "name": "ValkeIN ハイバースト1.4g #13 蛍光ピンク",
@@ -96040,16 +96030,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh117276248": {
-      "uid": "jh117276248",
-      "name": "neo-STYLE B-Vibe 1.7g #18 スーパーネイビーラメ",
-      "price": "650 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=117276248",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh117204102": {
       "uid": "jh117204102",
       "name": "ロデオクラフト モカSR HF 2HOOK #クリアー（マット）",
@@ -101641,5 +101621,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T19:56:07.116901+03:00"
+  "last_check": "2026-12-25T20:05:13.822350+03:00"
 }
