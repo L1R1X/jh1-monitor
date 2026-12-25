@@ -8400,16 +8400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192471630": {
-      "uid": "jh192471630",
-      "name": "DAIWA ワブクラJr.25F SR#レッドグローライン",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192471630",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192451106": {
       "uid": "jh192451106",
       "name": "小満屋ドラグ プラス シマノ用 Type S",
@@ -28900,16 +28890,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh187496614": {
-      "uid": "jh187496614",
-      "name": "TIMON オニベジキャップ #グレー",
-      "price": "4,200 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187496614",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh187431424": {
       "uid": "jh187431424",
       "name": "ValkeIN ブラックブラスト 1.8g #イケイケゴールド【有頂天】",
@@ -44205,6 +44185,26 @@
       "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #7 桃色KO",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181115898",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181115419": {
+      "uid": "jh181115419",
+      "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #6 蛍光ピンク",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181115419",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181115330": {
+      "uid": "jh181115330",
+      "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #2 シルバー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181115330",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101991,5 +101991,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T09:14:40.648062+03:00"
+  "last_check": "2026-12-25T09:26:31.137600+03:00"
 }
