@@ -83400,16 +83400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh147149405": {
-      "uid": "jh147149405",
-      "name": "なぶら家 Exceed エクシード 3.4g #NO.8 2丁目ピンク",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=147149405",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh147149383": {
       "uid": "jh147149383",
       "name": "なぶら家 Exceed エクシード 3.4g #NO.6 チャー",
@@ -101811,5 +101801,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T11:14:37.891863+03:00"
+  "last_check": "2026-12-25T11:25:54.361508+03:00"
 }
