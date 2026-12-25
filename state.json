@@ -14190,16 +14190,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190934082": {
-      "uid": "jh190934082",
-      "name": "ロデオクラフト ノア NOA 1.8g #14 蛍光イエロー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190934082",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190934076": {
       "uid": "jh190934076",
       "name": "ロデオクラフト ノア NOA 1.8g #13 ブラック",
@@ -19255,16 +19245,6 @@
       "name": "FOCUS フォーカス Sway 1.7ｇ #3 2022松本カラー",
       "price": "605 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189795355",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189795348": {
-      "uid": "jh189795348",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #2 BOOS金",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189795348",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -47010,16 +46990,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180494336": {
-      "uid": "jh180494336",
-      "name": "Deep Paradox Gravity 1.35g #16 トリマッディ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180494336",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180494335": {
       "uid": "jh180494335",
       "name": "Deep Paradox Gravity 1.35g #15 手のひら返し(グロー)",
@@ -49770,16 +49740,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh179040238": {
-      "uid": "jh179040238",
-      "name": "Deep Paradox グラビティ 1.65g #16 トリマッディ",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040238",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh179040222": {
       "uid": "jh179040222",
       "name": "Deep Paradox グラビティ 1.65g #15 手のひら返し(グロー)",
@@ -49885,16 +49845,6 @@
       "name": "Deep Paradox グラビティ 1.65g #5 ゲンちゃんセカンド",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=179040087",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh179040081": {
-      "uid": "jh179040081",
-      "name": "Deep Paradox グラビティ 1.65g #4 ダンスホール",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=179040081",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -74790,16 +74740,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh156289291": {
-      "uid": "jh156289291",
-      "name": "バリバス S.Tエリア ES2 エステル レモニー #0.4号",
-      "price": "880 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156289291",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh156289287": {
       "uid": "jh156289287",
       "name": "バリバス S.Tエリア ES2 エステル レモニー #0.3号",
@@ -92220,16 +92160,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh131395854": {
-      "uid": "jh131395854",
-      "name": "ユニチカ アイキャッチPEⅡ 150m #0.3号 3lb",
-      "price": "2,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=131395854",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh131047532": {
       "uid": "jh131047532",
       "name": "なぶら家 零操 accuracy アキュラシー0.3g #NO.87 BS",
@@ -101731,5 +101661,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T15:45:41.669916+03:00"
+  "last_check": "2026-12-25T15:55:59.581296+03:00"
 }
