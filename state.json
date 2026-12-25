@@ -300,16 +300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195310736": {
-      "uid": "jh195310736",
-      "name": "ValkeIN DainsleiF Code Graigan 6'1UL-TS",
-      "price": "50,160 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195310736",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195300786": {
       "uid": "jh195300786",
       "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #KAGEHOUSHI",
@@ -101621,5 +101611,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T20:44:58.670225+03:00"
+  "last_check": "2026-12-25T20:55:43.386954+03:00"
 }
