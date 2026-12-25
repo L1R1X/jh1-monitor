@@ -47680,16 +47680,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180220166": {
-      "uid": "jh180220166",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g 全色アソート1セット8枚入り",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=180220166",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180203546": {
       "uid": "jh180203546",
       "name": "Richaeds Pentastick PS2F 6LB-506R",
@@ -54595,6 +54585,16 @@
       "name": "ValkeIN ハイバースト0.4g #No.49 ターニンググリーン",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=175810769",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh175810766": {
+      "uid": "jh175810766",
+      "name": "ValkeIN ハイバースト0.4g #No.48 ピーチウッド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=175810766",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -77995,16 +77995,6 @@
       "name": "ロデオクラフト BF 0.7g #75 N.O2(奥山カラー)",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154860652",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh154860625": {
-      "uid": "jh154860625",
-      "name": "ロデオクラフト BF 0.9g #81 2018福田カラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154860625",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101791,5 +101781,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T11:31:20.057385+03:00"
+  "last_check": "2026-12-25T11:38:07.463241+03:00"
 }
