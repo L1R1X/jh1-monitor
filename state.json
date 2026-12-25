@@ -46740,6 +46740,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh180534716": {
+      "uid": "jh180534716",
+      "name": "ロデオクラフト 999.9 Meister グレイウルフ 63ML-TRZ",
+      "price": "68,000 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180534716",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh180530015": {
       "uid": "jh180530015",
       "name": "ValkeIN ルアーワレット XL #ブラック/ホワイト",
@@ -69585,16 +69595,6 @@
       "name": "VANFOOK エキスパートフック SP-21F #7 【50本入り】",
       "price": "1,440 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=162397263",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh162397236": {
-      "uid": "jh162397236",
-      "name": "VANFOOK エキスパートフック SP-21F #8 【50本入り】",
-      "price": "1,440 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=162397236",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101491,5 +101491,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T03:25:49.261453+03:00"
+  "last_check": "2026-12-25T03:36:17.313695+03:00"
 }
