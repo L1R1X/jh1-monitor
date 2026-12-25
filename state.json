@@ -54600,16 +54600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh175810766": {
-      "uid": "jh175810766",
-      "name": "ValkeIN ハイバースト0.4g #No.48 ピーチウッド",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=175810766",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh175810764": {
       "uid": "jh175810764",
       "name": "ValkeIN ハイバースト0.4g #No.20 イエローオレンジ / ブラック",
@@ -75460,16 +75450,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155990604": {
-      "uid": "jh155990604",
-      "name": "TIMON ペピーノ DR #ラムレーズン",
-      "price": "1,375 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155990604",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155990543": {
       "uid": "jh155990543",
       "name": "TIMON ペピーノ DR #タッキーグロー/ブラウン",
@@ -83395,6 +83375,16 @@
       "name": "なぶら家 Exceed エクシード 3.4g #NO.9 フラッシュピンク",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=147149412",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh147149405": {
+      "uid": "jh147149405",
+      "name": "なぶら家 Exceed エクシード 3.4g #NO.8 2丁目ピンク",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=147149405",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101801,5 +101791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T11:25:54.361508+03:00"
+  "last_check": "2026-12-25T11:31:20.057385+03:00"
 }
