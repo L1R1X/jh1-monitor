@@ -270,26 +270,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313024": {
-      "uid": "jh195313024",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギブルー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh195313020": {
-      "uid": "jh195313020",
-      "name": "なぶら家 accuracy アキュラシー0.9g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313020",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195312811": {
       "uid": "jh195312811",
       "name": "なぶら家 accuracy アキュラシー0.6g #2026強化カラシ",
@@ -43315,16 +43295,6 @@
       "name": "サウリブ Shaath Fe フィー 0.6g #シルバーブルー",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181301621",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181301608": {
-      "uid": "jh181301608",
-      "name": "サウリブ Shaath Fe フィー 0.4g #金虫",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181301608",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101801,5 +101771,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-25T06:44:35.336151+03:00"
+  "last_check": "2026-12-25T06:54:57.560233+03:00"
 }
