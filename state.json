@@ -48050,16 +48050,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180219826": {
-      "uid": "jh180219826",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #41 オリーブブルーパール",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219826",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180219816": {
       "uid": "jh180219816",
       "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #40 ブラウングリーンパール",
@@ -97830,16 +97820,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh111536969": {
-      "uid": "jh111536969",
-      "name": "ロデオクラフト BF 0.5g #71 Y.M Ⅱ",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=111536969",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh111536966": {
       "uid": "jh111536966",
       "name": "ロデオクラフト BF 0.5g #62 安塚リクエスト",
@@ -100520,16 +100500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh98854490": {
-      "uid": "jh98854490",
-      "name": "ロデオクラフト BF 0.5g #46 福田01",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=98854490",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh98854473": {
       "uid": "jh98854473",
       "name": "ロデオクラフト BF 0.5g #39 マットチョコレート",
@@ -102311,5 +102281,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T06:04:56.539557+03:00"
+  "last_check": "2026-12-26T06:17:35.892233+03:00"
 }
