@@ -18880,16 +18880,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh189953621": {
-      "uid": "jh189953621",
-      "name": "なぶら家 2WIN 2g #グリーンチャート【1091】",
-      "price": "760 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189953621",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh189953599": {
       "uid": "jh189953599",
       "name": "オフィスユーカリ B-SPARK 2.9g #グリーンチャート【1091】",
@@ -83410,16 +83400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh148178880": {
-      "uid": "jh148178880",
-      "name": "なぶら家 accuracy アキュラシー1.3g #NO.48 SIDE1",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=148178880",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh148178873": {
       "uid": "jh148178873",
       "name": "なぶら家 accuracy アキュラシー1.3g #NO.47 くりまん",
@@ -84930,16 +84910,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146629985": {
-      "uid": "jh146629985",
-      "name": "ValkeIN アストラル 2.4g #20 イエローオレンジ／ブラック",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146629985",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146629980": {
       "uid": "jh146629980",
       "name": "ValkeIN アストラル 2.4g #19 レッド／ゴールド",
@@ -84965,16 +84935,6 @@
       "name": "ValkeIN アストラル 2.4g #13 蛍光ピンク",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146629971",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146629967": {
-      "uid": "jh146629967",
-      "name": "ValkeIN アストラル 2.4g #12 チャート",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146629967",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102381,5 +102341,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T15:15:32.932606+03:00"
+  "last_check": "2026-12-26T15:25:31.809237+03:00"
 }
