@@ -8400,16 +8400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192650513": {
-      "uid": "jh192650513",
-      "name": "Deep Paradox TYSON 1.3g #1 炎ファースト",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650513",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192635401": {
       "uid": "jh192635401",
       "name": "なぶら家 ULSRA ウルスラ 62L",
@@ -88800,6 +88790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh140101876": {
+      "uid": "jh140101876",
+      "name": "オフィスユーカリ マグネット LURE CATCH #緑",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140101876",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh140101873": {
       "uid": "jh140101873",
       "name": "オフィスユーカリ マグネット LURE CATCH #黒",
@@ -102421,5 +102421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T10:16:07.351683+03:00"
+  "last_check": "2026-12-26T10:24:06.976457+03:00"
 }
