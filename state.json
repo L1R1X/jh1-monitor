@@ -54300,16 +54300,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh176993510": {
-      "uid": "jh176993510",
-      "name": "ロデオクラフト ノア NOA 1.5g #開眼ブルオリ【NewDrawerコラボ】",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=176993510",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh176993497": {
       "uid": "jh176993497",
       "name": "ロデオクラフト ノア NOA 1.5g #ゴブラドール【NewDrawerコラボ】",
@@ -83400,6 +83390,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh148178880": {
+      "uid": "jh148178880",
+      "name": "なぶら家 accuracy アキュラシー1.3g #NO.48 SIDE1",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=148178880",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh148178873": {
       "uid": "jh148178873",
       "name": "なぶら家 accuracy アキュラシー1.3g #NO.47 くりまん",
@@ -102341,5 +102341,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T15:25:31.809237+03:00"
+  "last_check": "2026-12-26T15:37:06.129854+03:00"
 }
