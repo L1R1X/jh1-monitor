@@ -95780,16 +95780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh122437504": {
-      "uid": "jh122437504",
-      "name": "ValkeIN シャイラ 1.2g #AJM4【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=122437504",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh122437497": {
       "uid": "jh122437497",
       "name": "ValkeIN シャイラ 1.2g #AJM3【安島SECRET】",
@@ -102151,5 +102141,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T02:35:41.265698+03:00"
+  "last_check": "2026-12-27T02:44:50.806244+03:00"
 }
