@@ -65400,6 +65400,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh167890242": {
+      "uid": "jh167890242",
+      "name": "サウリブ Shaath Fe フィー 0.6g #003 シャイナブルー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167890242",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh167890220": {
       "uid": "jh167890220",
       "name": "サウリブ Shaath Fe フィー 0.6g #002 コパーピンク",
@@ -102421,5 +102431,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T12:45:33.253232+03:00"
+  "last_check": "2026-12-26T12:54:56.529353+03:00"
 }
