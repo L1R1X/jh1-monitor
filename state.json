@@ -18200,16 +18200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190147527": {
-      "uid": "jh190147527",
-      "name": "ValkeIN ライオーム NANO #粒々ハロウィーン",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190147527",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190147502": {
       "uid": "jh190147502",
       "name": "ValkeIN ライオーム NANO #マットゴーストシェル",
@@ -23875,16 +23865,6 @@
       "name": "ValkeIN シャインライド #スターゲイズ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188899749",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188899746": {
-      "uid": "jh188899746",
-      "name": "ValkeIN シャインライド #粒ヶハロウィーン",
-      "price": "1,570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899746",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -59920,16 +59900,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh172010824": {
-      "uid": "jh172010824",
-      "name": "ValkeIN ライオーム NANO #マットスプラッシュグロー",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172010824",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh172010800": {
       "uid": "jh172010800",
       "name": "ValkeIN ライオーム NANO #パパオレコークライン",
@@ -89400,6 +89370,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh139373063": {
+      "uid": "jh139373063",
+      "name": "ロデオクラフト ノア NOA m 0.6g #2 シルバー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=139373063",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh139373040": {
+      "uid": "jh139373040",
+      "name": "ロデオクラフト ノア NOA m 0.6g #1 ゴールド",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=139373040",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh139253401": {
+      "uid": "jh139253401",
+      "name": "ValkeIN ハイバースト2.4g #68 ゲレンデシークレット",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=139253401",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh139253400": {
       "uid": "jh139253400",
       "name": "ValkeIN ハイバースト2.4g #67 リアクションピエロ",
@@ -102431,5 +102431,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T12:16:06.980540+03:00"
+  "last_check": "2026-12-26T12:24:54.018372+03:00"
 }
