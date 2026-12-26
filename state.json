@@ -5380,6 +5380,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193463668": {
+      "uid": "jh193463668",
+      "name": "オフィスユーカリ B-SPA Tik 2.5g #S6 サーキットシルバーTG1",
+      "price": "845 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193463668",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193463652": {
       "uid": "jh193463652",
       "name": "オフィスユーカリ B-SPA Tik 2.5g #S5 サーキットBスノー",
@@ -5395,6 +5405,16 @@
       "name": "オフィスユーカリ B-SPA Tik 2.5g #S4 サーキットミリタリー",
       "price": "845 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193463633",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193463606": {
+      "uid": "jh193463606",
+      "name": "オフィスユーカリ B-SPA Tik 2.5g #S3 サーキットUVステルス",
+      "price": "845 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193463606",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -5460,11 +5480,41 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193463520": {
+      "uid": "jh193463520",
+      "name": "オフィスユーカリ B-SPA Tik 2.0g #S5 サーキットBスノー",
+      "price": "845 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193463520",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193463511": {
       "uid": "jh193463511",
       "name": "オフィスユーカリ B-SPA Tik 2.0g #S4 サーキットミリタリー",
       "price": "845 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193463511",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193463506": {
+      "uid": "jh193463506",
+      "name": "オフィスユーカリ B-SPA Tik 2.0g #S3 サーキットUVステルス",
+      "price": "845 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193463506",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193463499": {
+      "uid": "jh193463499",
+      "name": "オフィスユーカリ B-SPA Tik 2.0g #S2 サーキットグローハック",
+      "price": "845 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193463499",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102421,5 +102471,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T11:55:37.375283+03:00"
+  "last_check": "2026-12-26T12:05:09.915175+03:00"
 }
