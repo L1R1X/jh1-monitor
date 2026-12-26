@@ -670,6 +670,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195126942": {
+      "uid": "jh195126942",
+      "name": "UNDEAD FACTORY Laplace-D 鬼喰百鬼丸 61L",
+      "price": "61,750 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195126942",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195125778": {
       "uid": "jh195125778",
       "name": "カルテラス×ロブルアー ルラン 0.8g #10 ブラックグロー",
@@ -16265,16 +16275,6 @@
       "name": "ハンクル ザッガー ZAGGER 38 B1 Half #ORANGE LA PE",
       "price": "1,475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190581056",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190540686": {
-      "uid": "jh190540686",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #67 源氏蛍",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190540686",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -52195,16 +52195,6 @@
       "name": "TIMON ペピーノ SR #シュガースポット",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178017275",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178017271": {
-      "uid": "jh178017271",
-      "name": "TIMON ペピーノ SR #タッキーブラウン/オレンジ",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178017271",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101941,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T04:36:01.864056+03:00"
+  "last_check": "2026-12-26T04:44:38.057771+03:00"
 }
