@@ -14400,16 +14400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190934099": {
-      "uid": "jh190934099",
-      "name": "ロデオクラフト ノア NOA 1.8g #20 白龍",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190934099",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190934097": {
       "uid": "jh190934097",
       "name": "ロデオクラフト ノア NOA 1.8g #19 鉄板!!北関東",
@@ -19505,6 +19495,16 @@
       "name": "FOCUS フォーカス Sway 1.7ｇ #3 2022松本カラー",
       "price": "605 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189795355",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh189795348": {
+      "uid": "jh189795348",
+      "name": "FOCUS フォーカス Sway 1.7ｇ #2 BOOS金",
+      "price": "605 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189795348",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101981,5 +101981,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T05:06:19.657984+03:00"
+  "last_check": "2026-12-26T05:16:00.212466+03:00"
 }
