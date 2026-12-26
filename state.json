@@ -2650,6 +2650,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194076572": {
+      "uid": "jh194076572",
+      "name": "ロデオクラフト RC DSケース",
+      "price": "6,380 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194076572",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194019545": {
       "uid": "jh194019545",
       "name": "DAYSPROUT ディスプラウト ガメクラ F #PPチョコチップ",
@@ -7185,16 +7195,6 @@
       "name": "ロデオクラフト ファットウッサJr XS #2014ノブカラー",
       "price": "1,750 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192873954",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192873942": {
-      "uid": "jh192873942",
-      "name": "ロデオクラフト ファットウッサJr XS #さちおの茶",
-      "price": "1,750 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192873942",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -14395,6 +14395,16 @@
       "name": "ロデオクラフト ノア NOA 1.8g #22 鉄板!!S.T",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190934106",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190934099": {
+      "uid": "jh190934099",
+      "name": "ロデオクラフト ノア NOA 1.8g #20 白龍",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190934099",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101981,5 +101991,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T05:16:00.212466+03:00"
+  "last_check": "2026-12-26T05:25:44.556757+03:00"
 }
