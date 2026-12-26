@@ -12720,6 +12720,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh191222771": {
+      "uid": "jh191222771",
+      "name": "REVIVE Funnel ファンネル シマノ用40ｍｍ #マットブラック/マットブラック",
+      "price": "17,930 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191222771",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191222483": {
+      "uid": "jh191222483",
+      "name": "REVIVE Funnel ファンネル ダイワ用40ｍｍ #マットブラック/マットブラック",
+      "price": "17,930 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191222483",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh191140522": {
       "uid": "jh191140522",
       "name": "ValkeIN ブラックブラスト 1.8g #CHG5【CGカラー】",
@@ -101991,5 +102011,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T05:25:44.556757+03:00"
+  "last_check": "2026-12-26T05:34:49.230744+03:00"
 }
