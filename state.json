@@ -3010,16 +3010,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193897384": {
-      "uid": "jh193897384",
-      "name": "VANFOOK ボトムエキスパートフック BC-33F #12 【50本入り】",
-      "price": "1,440 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193897384",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193891027": {
       "uid": "jh193891027",
       "name": "DAIWA ワブクラJr.25SS DR#ひよこピヨちゃん",
@@ -75000,6 +74990,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh156808921": {
+      "uid": "jh156808921",
+      "name": "New Drawer Hunt GRANDE 1.3g #T-17 チャマチャマ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156808921",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh156808810": {
       "uid": "jh156808810",
       "name": "New Drawer Hunt GRANDE 1.3g #T-16 同世代",
@@ -102191,5 +102191,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T08:05:35.101282+03:00"
+  "last_check": "2026-12-26T08:15:58.682962+03:00"
 }
