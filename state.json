@@ -32510,16 +32510,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh185944309": {
-      "uid": "jh185944309",
-      "name": "ValkeIN ハイバースト0.8g #17 ブラックラメ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=185944309",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh185936574": {
       "uid": "jh185936574",
       "name": "サウリブ Shaath シャース 1.9g #SS032",
@@ -54595,6 +54585,16 @@
       "name": "ValkeIN ハイバースト1.6g #80 おいしい桃",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=176665349",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh176665330": {
+      "uid": "jh176665330",
+      "name": "ValkeIN ハイバースト1.6g #75 ポーカーブラウン",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176665330",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102181,5 +102181,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T18:46:04.829161+03:00"
+  "last_check": "2026-12-26T18:54:33.264360+03:00"
 }
