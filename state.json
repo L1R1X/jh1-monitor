@@ -65210,6 +65210,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh167273309": {
+      "uid": "jh167273309",
+      "name": "ヤリエ AGフック #7",
+      "price": "450 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167273309",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh167269178": {
       "uid": "jh167269178",
       "name": "ヤリエ STフック ナノテフ #9",
@@ -101380,6 +101390,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh95243900": {
+      "uid": "jh95243900",
+      "name": "ヤリエ MKフック シャープ #7",
+      "price": "450 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=95243900",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh95243858": {
       "uid": "jh95243858",
       "name": "ヤリエ MKフック シャープ #6",
@@ -101611,5 +101631,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T03:45:42.500217+03:00"
+  "last_check": "2026-12-26T03:57:09.087391+03:00"
 }
