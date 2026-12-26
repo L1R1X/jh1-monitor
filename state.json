@@ -13060,16 +13060,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191222771": {
-      "uid": "jh191222771",
-      "name": "REVIVE Funnel ファンネル シマノ用40ｍｍ #マットブラック/マットブラック",
-      "price": "17,930 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191222771",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191222483": {
       "uid": "jh191222483",
       "name": "REVIVE Funnel ファンネル ダイワ用40ｍｍ #マットブラック/マットブラック",
@@ -55195,6 +55185,16 @@
       "name": "ロデオクラフト キューム QM 3.3g #96 2020井野カラー2",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=175650891",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh175650878": {
+      "uid": "jh175650878",
+      "name": "ロデオクラフト キューム QM 3.3g #95 2020松本カラー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=175650878",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102161,5 +102161,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T01:25:50.735604+03:00"
+  "last_check": "2026-12-27T01:36:10.880512+03:00"
 }
