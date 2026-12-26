@@ -47690,16 +47690,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180219794": {
-      "uid": "jh180219794",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #39 マホガニー",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219794",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180219752": {
       "uid": "jh180219752",
       "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #38 ダークアース",
@@ -52195,6 +52185,16 @@
       "name": "TIMON ペピーノ SR #シュガースポット",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178017275",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178017271": {
+      "uid": "jh178017271",
+      "name": "TIMON ペピーノ SR #タッキーブラウン/オレンジ",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178017271",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101931,5 +101931,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T04:44:38.057771+03:00"
+  "last_check": "2026-12-26T04:56:01.838938+03:00"
 }
