@@ -7230,16 +7230,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819620": {
-      "uid": "jh192819620",
-      "name": "ロデオクラフト BF 0.5g #茶ッキン【FORODOX】",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=192819620",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819590": {
       "uid": "jh192819590",
       "name": "ロデオクラフト BF 0.5g #ソルティマジョーラ改【FORODOX】",
@@ -8395,6 +8385,16 @@
       "name": "ロブルアー メカバベル 0.5g #LT5 ずぼら生活",
       "price": "900 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192584452",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192571564": {
+      "uid": "jh192571564",
+      "name": "ディスプラウト Reccoa 1.6g #12 オールシルバー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192571564",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102441,5 +102441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T09:25:25.450428+03:00"
+  "last_check": "2026-12-26T09:36:25.463380+03:00"
 }
