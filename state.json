@@ -64800,26 +64800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh168343305": {
-      "uid": "jh168343305",
-      "name": "ValkeIN アストラル 1.6g #AJM4【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168343305",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh168343282": {
-      "uid": "jh168343282",
-      "name": "ValkeIN アストラル 1.6g #AJM3【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168343282",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh168342767": {
       "uid": "jh168342767",
       "name": "ValkeIN アストラル 1.6g #AJM2【安島SECRET】",
@@ -67123,10 +67103,10 @@
     "jh165923736": {
       "uid": "jh165923736",
       "name": "ロブルアー バベルエース 0.7g #10 クロカワ",
-      "price": "545 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=165923736",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -67145,16 +67125,6 @@
       "name": "ロブルアー バベルエース 0.7g #5 凸ポングロー",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165923729",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165923720": {
-      "uid": "jh165923720",
-      "name": "ロブルアー バベルエース 0.7g #2 レッドグロー",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165923720",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69025,16 +68995,6 @@
       "name": "ロデオクラフト RC BOTTOM CRA-PEA #キラキラ",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164470821",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh164470818": {
-      "uid": "jh164470818",
-      "name": "ロデオクラフト RC BOTTOM CRA-PEA #M.M III",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470818",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -76820,16 +76780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155682748": {
-      "uid": "jh155682748",
-      "name": "ロブルアー BABELWZ 1.2g #2 レッドグロー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155682748",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155682740": {
       "uid": "jh155682740",
       "name": "ロブルアー BABELWZ 1.2g #1 枝豆グロー",
@@ -79870,16 +79820,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh154466992": {
-      "uid": "jh154466992",
-      "name": "ロブルアー バベルエース 1.1g #10 クロカワ",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154466992",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh154466990": {
       "uid": "jh154466990",
       "name": "ロブルアー バベルエース 1.1g #9 キンバク",
@@ -79905,16 +79845,6 @@
       "name": "ロブルアー バベルエース 1.1g #2 レッドグロー",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154466983",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh154466979": {
-      "uid": "jh154466979",
-      "name": "ロブルアー バベルエース 1.1g #1 枝豆グロー",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=154466979",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102501,5 +102431,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T09:54:45.975784+03:00"
+  "last_check": "2026-12-26T10:06:23.798325+03:00"
 }
