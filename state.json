@@ -33600,16 +33600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh185095229": {
-      "uid": "jh185095229",
-      "name": "ラッキークラフト WAH ワウ 33F #カフェオーレシャーベット",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=185095229",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh185095219": {
       "uid": "jh185095219",
       "name": "ラッキークラフト WAH ワウ 33F #ゴマシャーベットII",
@@ -77730,16 +77720,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155247426": {
-      "uid": "jh155247426",
-      "name": "FOREST MIU ミュー 1.4g #NO.19 ロイヤルグロー(ピンク)",
-      "price": null,
-      "link": "https://fishing-shop-jh.com/?pid=155247426",
-      "shop": "JH",
-      "extra": "распродано",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155247423": {
       "uid": "jh155247423",
       "name": "FOREST MIU ミュー 1.4g #NO.18 マットブラック(青ラメ)",
@@ -79195,6 +79175,26 @@
       "name": "ロデオクラフト ノア NOA BOSS 5.5g #80 N.O 3",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=154652990",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154649055": {
+      "uid": "jh154649055",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #80 N.O 3",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154649055",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh154649019": {
+      "uid": "jh154649019",
+      "name": "ロデオクラフト ノア NOA-B 2.6g #79 K.F IV",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154649019",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102211,5 +102211,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T07:36:12.464122+03:00"
+  "last_check": "2026-12-26T07:46:27.479318+03:00"
 }
