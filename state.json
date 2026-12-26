@@ -89400,36 +89400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh139373063": {
-      "uid": "jh139373063",
-      "name": "ロデオクラフト ノア NOA m 0.6g #2 シルバー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=139373063",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh139373040": {
-      "uid": "jh139373040",
-      "name": "ロデオクラフト ノア NOA m 0.6g #1 ゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=139373040",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh139253401": {
-      "uid": "jh139253401",
-      "name": "ValkeIN ハイバースト2.4g #68 ゲレンデシークレット",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=139253401",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh139253400": {
       "uid": "jh139253400",
       "name": "ValkeIN ハイバースト2.4g #67 リアクションピエロ",
@@ -90795,16 +90765,6 @@
       "name": "ValkeIN ライオーム NANO #パンプキンチョコ",
       "price": "1,500 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=137980890",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh137980884": {
-      "uid": "jh137980884",
-      "name": "ValkeIN ライオーム NANO #パパラッチピンク",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=137980884",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102471,5 +102431,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T12:05:09.915175+03:00"
+  "last_check": "2026-12-26T12:16:06.980540+03:00"
 }
