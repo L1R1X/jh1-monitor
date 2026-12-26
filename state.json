@@ -54600,16 +54600,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh176665330": {
-      "uid": "jh176665330",
-      "name": "ValkeIN ハイバースト1.6g #75 ポーカーブラウン",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=176665330",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh176665278": {
       "uid": "jh176665278",
       "name": "ValkeIN ハイバースト1.6g #74 ゴールデンブラウン",
@@ -63630,16 +63620,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh169446434": {
-      "uid": "jh169446434",
-      "name": "ValkeIN ハイバースト0.8g #AJM7【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=169446434",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh169446405": {
       "uid": "jh169446405",
       "name": "ValkeIN ハイバースト0.8g #AJM6【安島SECRET】",
@@ -64245,16 +64225,6 @@
       "name": "ValkeIN ハイバースト0.8g #9 ブラウン",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168620113",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh168620059": {
-      "uid": "jh168620059",
-      "name": "ValkeIN ハイバースト0.8g #6 カラシ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168620059",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -75860,31 +75830,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh156023680": {
-      "uid": "jh156023680",
-      "name": "ValkeIN ハイバースト1.3g #カフェマジョ【1091】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156023680",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh156023653": {
       "uid": "jh156023653",
       "name": "ValkeIN ハイバースト1.3g #ホワイトビアー【1091】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=156023653",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh156023644": {
-      "uid": "jh156023644",
-      "name": "ValkeIN ハイバースト0.8g #カフェマジョ【1091】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=156023644",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -97480,16 +97430,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh112472291": {
-      "uid": "jh112472291",
-      "name": "ValkeIN ハイバースト1.6g #6 カラシ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=112472291",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh112472265": {
       "uid": "jh112472265",
       "name": "ValkeIN ハイバースト1.6g #5 ベージュ",
@@ -98835,16 +98775,6 @@
       "name": "ロデオクラフト ノア NOA 1.5g #38 透過チャート",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=108305655",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh108305645": {
-      "uid": "jh108305645",
-      "name": "ロデオクラフト ノア NOA 1.5g #30 和からし(マット)",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108305645",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102251,5 +102181,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T18:34:53.945760+03:00"
+  "last_check": "2026-12-26T18:46:04.829161+03:00"
 }
