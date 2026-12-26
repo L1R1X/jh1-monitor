@@ -500,16 +500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195280747": {
-      "uid": "jh195280747",
-      "name": "ロデオクラフト ノア NOA-S 1.0g #シルバーエンド【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195280747",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195280690": {
       "uid": "jh195280690",
       "name": "ロデオクラフト ノア NOA-S 1.0g #ゴールドエンド【1091】",
@@ -55520,16 +55510,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh175650343": {
-      "uid": "jh175650343",
-      "name": "ロデオクラフト BF 0.7g #89 2014福田カラー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=175650343",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh175650294": {
       "uid": "jh175650294",
       "name": "ロデオクラフト BF 0.5g #96 2020井野カラー2",
@@ -102341,5 +102321,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T15:56:12.315616+03:00"
+  "last_check": "2026-12-26T16:05:21.957320+03:00"
 }
