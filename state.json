@@ -39600,6 +39600,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh183128581": {
+      "uid": "jh183128581",
+      "name": "ロデオクラフト ファットモカJr SR HF #08 まほ丸",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183128581",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183128573": {
+      "uid": "jh183128573",
+      "name": "ロデオクラフト ファットモカJr SR HF #07 カゲロウ",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183128573",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh183128466": {
       "uid": "jh183128466",
       "name": "ロデオクラフト ファットモカJr SR HF #04 ゴールデントップ",
@@ -102251,5 +102271,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-26T17:16:05.682711+03:00"
+  "last_check": "2026-12-26T17:23:39.728543+03:00"
 }
