@@ -1,5 +1,15 @@
 {
   "items": {
+    "jh195434955": {
+      "uid": "jh195434955",
+      "name": "DAIWA ダブルクラッチ 60SHF #オレッドRG",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195434955",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195434922": {
       "uid": "jh195434922",
       "name": "DAIWA ダブルクラッチ 60SHF #デリシャスペレット",
@@ -3255,6 +3265,16 @@
       "name": "DAIWA ワブクラJr.25F DR#胡麻塩レッドグロー",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193890838",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193890823": {
+      "uid": "jh193890823",
+      "name": "DAIWA リバースニョロクレイジー 57F DR #グリパRGスカッパノン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193890823",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -13365,6 +13385,16 @@
       "name": "ValkeIN ヘイズ DD#三ケ日みかん【1091】",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191120897",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191120894": {
+      "uid": "jh191120894",
+      "name": "ValkeIN ヘイズ DD#Gパン【1091】",
+      "price": "1,570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191120894",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102481,5 +102511,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T10:54:53.069364+03:00"
+  "last_check": "2026-12-27T11:05:51.927646+03:00"
 }
