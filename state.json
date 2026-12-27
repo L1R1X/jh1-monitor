@@ -7300,6 +7300,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192819644": {
+      "uid": "jh192819644",
+      "name": "ロデオクラフト BF 0.5g #クズブルー【FORODOX】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192819644",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192819638": {
       "uid": "jh192819638",
       "name": "ロデオクラフト BF 0.5g #SHOW【FORODOX】",
@@ -66593,10 +66603,10 @@
     "jh166352554": {
       "uid": "jh166352554",
       "name": "ロデオクラフト ノア NOA 1.5g #グリーンチャート【1091】",
-      "price": "550 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=166352554",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -67185,26 +67195,6 @@
       "name": "ディスプラウト メッシュ 1.1g #22オリーブオレンジテール",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165577905",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165577904": {
-      "uid": "jh165577904",
-      "name": "ディスプラウト メッシュ 1.1g #21グリーンメタグローテール",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165577904",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165577902": {
-      "uid": "jh165577902",
-      "name": "ディスプラウト メッシュ 1.1g #20抹茶ティラミス",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165577902",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -69005,16 +68995,6 @@
       "name": "ロデオクラフト ノア NOA-B 2.2g #82 2014ノブカラー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164470487",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh164470486": {
-      "uid": "jh164470486",
-      "name": "ロデオクラフト ノア NOA-B 2.2g #80 N.O 3",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470486",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102131,5 +102111,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T03:07:05.009810+03:00"
+  "last_check": "2026-12-27T03:16:46.954185+03:00"
 }
