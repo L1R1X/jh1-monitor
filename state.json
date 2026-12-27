@@ -18190,6 +18190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190147527": {
+      "uid": "jh190147527",
+      "name": "ValkeIN ライオーム NANO #粒々ハロウィーン",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190147527",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190147502": {
       "uid": "jh190147502",
       "name": "ValkeIN ライオーム NANO #マットゴーストシェル",
@@ -23855,6 +23865,16 @@
       "name": "ValkeIN シャインライド #スターゲイズ",
       "price": "1,330 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188899749",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188899746": {
+      "uid": "jh188899746",
+      "name": "ValkeIN シャインライド #粒ヶハロウィーン",
+      "price": "1,570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188899746",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102481,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T05:15:38.902614+03:00"
+  "last_check": "2026-12-27T05:24:59.680882+03:00"
 }
