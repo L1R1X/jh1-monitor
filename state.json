@@ -2160,6 +2160,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194352565": {
+      "uid": "jh194352565",
+      "name": "ロデオクラフト モカ ラトル♪ SR SS 2HOOK #FOCUSおまめ",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194352565",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194352528": {
       "uid": "jh194352528",
       "name": "ロデオクラフト モカ ラトル♪ SR SS 2HOOK #21ノブ",
@@ -90800,6 +90810,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh137980884": {
+      "uid": "jh137980884",
+      "name": "ValkeIN ライオーム NANO #パパラッチピンク",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=137980884",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh137980878": {
       "uid": "jh137980878",
       "name": "ValkeIN ライオーム NANO #マットメタルオリーブ",
@@ -102461,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T05:08:32.205300+03:00"
+  "last_check": "2026-12-27T05:15:38.902614+03:00"
 }
