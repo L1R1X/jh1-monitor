@@ -5330,16 +5330,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193470071": {
-      "uid": "jh193470071",
-      "name": "ロブルアー バービーガール F #LT1 がんぐろ",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193470071",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193463709": {
       "uid": "jh193463709",
       "name": "オフィスユーカリ B-SPA Tik 2.5g #からピンテール【有頂天】",
@@ -7235,16 +7225,6 @@
       "name": "ロデオクラフト ファットウッサJr XS #ラーテル",
       "price": "1,750 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192874028",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192874006": {
-      "uid": "jh192874006",
-      "name": "ロデオクラフト ファットウッサJr XS #19早乙女",
-      "price": "1,750 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192874006",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -23815,16 +23795,6 @@
       "name": "ValkeIN シャインライド #スルーパステル",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188899753",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188899749": {
-      "uid": "jh188899749",
-      "name": "ValkeIN シャインライド #スターゲイズ",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899749",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -67010,16 +66980,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh165923756": {
-      "uid": "jh165923756",
-      "name": "ロブルアー バベルエース 0.7g #21 しもペナ",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165923756",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh165923740": {
       "uid": "jh165923740",
       "name": "ロブルアー バベルエース 0.7g #G5 GP5",
@@ -67075,16 +67035,6 @@
       "name": "ロブルアー バベルエース 0.7g #2 レッドグロー",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165923720",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165923717": {
-      "uid": "jh165923717",
-      "name": "ロブルアー バベルエース 0.7g #1 枝豆グロー",
-      "price": "545 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165923717",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -94800,6 +94750,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh127402153": {
+      "uid": "jh127402153",
+      "name": "オフィスユーカリ B-SPARK 2.9g #7 Gマジョーラ JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=127402153",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh127402146": {
+      "uid": "jh127402146",
+      "name": "オフィスユーカリ B-SPARK 2.9g #6 薄茶 JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=127402146",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh127402144": {
       "uid": "jh127402144",
       "name": "オフィスユーカリ B-SPARK 2.9g #5 濃茶 JAPAN",
@@ -96595,6 +96565,36 @@
       "name": "なぶら家 accuracy アキュラシー1.0g #NO.46 バージニア",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=119136353",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh119136346": {
+      "uid": "jh119136346",
+      "name": "なぶら家 accuracy アキュラシー1.0g #NO.44 キシリトール",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=119136346",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh119136339": {
+      "uid": "jh119136339",
+      "name": "なぶら家 accuracy アキュラシー1.0g #NO.43 VAN",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=119136339",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh119136327": {
+      "uid": "jh119136327",
+      "name": "なぶら家 accuracy アキュラシー1.0g #NO.39 トキオ",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=119136327",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102311,5 +102311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T18:42:04.809126+03:00"
+  "last_check": "2026-12-27T18:47:22.351350+03:00"
 }
