@@ -2500,6 +2500,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194229890": {
+      "uid": "jh194229890",
+      "name": "カルティバ マイクロスプリットリングオープナー #グレー",
+      "price": "2,155 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194229890",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194229767": {
       "uid": "jh194229767",
       "name": "ロデオクラフト RCタイタニュームショートグローブ（パームレス）薄手 #ブラック×ホワイトロゴ",
@@ -51570,16 +51580,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh178565659": {
-      "uid": "jh178565659",
-      "name": "ラッキークラフト ワウ 37F #カニオレフリー",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178565659",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh178565596": {
       "uid": "jh178565596",
       "name": "ラッキークラフト ワウ 37F #リコピンク",
@@ -61200,6 +61200,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh171031466": {
+      "uid": "jh171031466",
+      "name": "ロデオクラフト QM キューム 1.8g #82 2014ノブカラー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171031466",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh171031460": {
       "uid": "jh171031460",
       "name": "ロデオクラフト QM キューム 1.8g #80 N.O 3",
@@ -66325,6 +66335,16 @@
       "name": "DECOY エリアフック TypeⅨ フロリア #14",
       "price": "270 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167130642",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh167130640": {
+      "uid": "jh167130640",
+      "name": "DECOY エリアフック TypeⅨ フロリア #12",
+      "price": "270 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=167130640",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102481,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T12:06:41.174320+03:00"
+  "last_check": "2026-12-27T12:14:31.778042+03:00"
 }
