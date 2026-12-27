@@ -76800,16 +76800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh155682731": {
-      "uid": "jh155682731",
-      "name": "ロブルアー BABELWZ zero 0.55g #23 ピンキー",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=155682731",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh155682724": {
       "uid": "jh155682724",
       "name": "ロブルアー BABELWZ zero 0.55g #22 麒麟",
@@ -102431,5 +102421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T13:56:09.923129+03:00"
+  "last_check": "2026-12-27T14:05:14.312066+03:00"
 }
