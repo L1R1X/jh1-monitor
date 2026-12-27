@@ -8430,6 +8430,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192650513": {
+      "uid": "jh192650513",
+      "name": "Deep Paradox TYSON 1.3g #1 炎ファースト",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192650513",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192635401": {
       "uid": "jh192635401",
       "name": "なぶら家 ULSRA ウルスラ 62L",
@@ -50410,6 +50420,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh179040134": {
+      "uid": "jh179040134",
+      "name": "Deep Paradox グラビティ 1.65g #11 キラービー",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179040134",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh179040117": {
       "uid": "jh179040117",
       "name": "Deep Paradox グラビティ 1.65g #10 オッシーフロッグ改",
@@ -54200,6 +54220,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh176993518": {
+      "uid": "jh176993518",
+      "name": "ロデオクラフト ノア NOA 1.5g #エルドラド【NewDrawerコラボ】",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176993518",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh176993510": {
+      "uid": "jh176993510",
+      "name": "ロデオクラフト ノア NOA 1.5g #開眼ブルオリ【NewDrawerコラボ】",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=176993510",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh176993497": {
       "uid": "jh176993497",
       "name": "ロデオクラフト ノア NOA 1.5g #ゴブラドール【NewDrawerコラボ】",
@@ -55415,6 +55455,16 @@
       "name": "ロデオクラフト BF 0.7g #93 2018松本カラー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=175650350",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh175650343": {
+      "uid": "jh175650343",
+      "name": "ロデオクラフト BF 0.7g #89 2014福田カラー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=175650343",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -84260,6 +84310,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146997897": {
+      "uid": "jh146997897",
+      "name": "ロデオクラフト BF 0.5g #76 K.FII",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146997897",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146997876": {
       "uid": "jh146997876",
       "name": "ロデオクラフト BF 0.5g #73 K.F",
@@ -94790,6 +94850,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh126807541": {
+      "uid": "jh126807541",
+      "name": "TIMON クロボール 2.0g #ショボクレきばみオリーブ",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=126807541",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh126807526": {
       "uid": "jh126807526",
       "name": "TIMON クロボール 2.0g #ショボクレきばみちゃ",
@@ -98730,6 +98800,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh108305645": {
+      "uid": "jh108305645",
+      "name": "ロデオクラフト ノア NOA 1.5g #30 和からし(マット)",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=108305645",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh108305641": {
       "uid": "jh108305641",
       "name": "ロデオクラフト ノア NOA 1.5g #27 表蛍R/裏ゴールド",
@@ -102131,5 +102211,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T04:45:08.651657+03:00"
+  "last_check": "2026-12-27T04:56:39.623628+03:00"
 }
