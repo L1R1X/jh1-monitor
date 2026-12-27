@@ -1640,16 +1640,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194459371": {
-      "uid": "jh194459371",
-      "name": "ベルベットアーツ Daisy デイジー 0.7g #69 ライトピンク/ココア",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194459371",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194459368": {
       "uid": "jh194459368",
       "name": "ベルベットアーツ Daisy デイジー 0.7g #35 イエローレッド/ブラウン",
@@ -81960,16 +81950,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh149127136": {
-      "uid": "jh149127136",
-      "name": "New Drawer Hunt ハント 0.7g #T-1 おんぶらこっこ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=149127136",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh149124244": {
       "uid": "jh149124244",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 1.5g #099 ダークキャトルココア",
@@ -102501,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T12:54:58.678514+03:00"
+  "last_check": "2026-12-27T13:06:40.190610+03:00"
 }
