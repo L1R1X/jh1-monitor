@@ -65400,16 +65400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167889882": {
-      "uid": "jh167889882",
-      "name": "サウリブ Shaath Fe フィー 0.4g #001 金GUV",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167889882",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167851442": {
       "uid": "jh167851442",
       "name": "FPBルアーズ ビーハート 2.8g #ゴールドエンド【1091】",
@@ -71745,16 +71735,6 @@
       "name": "REVIVE Funnel ファンネル シマノ用40ｍｍ #レッド",
       "price": "16,830 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=160476480",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh160476464": {
-      "uid": "jh160476464",
-      "name": "REVIVE Funnel ファンネル ダイワ用40ｍｍ #レッド",
-      "price": "16,830 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=160476464",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102271,5 +102251,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T23:10:15.555734+03:00"
+  "last_check": "2026-12-27T23:15:03.659968+03:00"
 }
