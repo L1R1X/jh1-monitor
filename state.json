@@ -7350,16 +7350,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819544": {
-      "uid": "jh192819544",
-      "name": "ロデオクラフト BF 0.5g #キャンタの飛沫【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819544",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819382": {
       "uid": "jh192819382",
       "name": "ロデオクラフト ノア NOA 1.8g #クズブルー【FORODOX】",
@@ -79800,6 +79790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154500378": {
+      "uid": "jh154500378",
+      "name": "VANFOOK エキスパートフック SW-21F #6 【50本入り】",
+      "price": "1,440 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154500378",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154467010": {
       "uid": "jh154467010",
       "name": "ロブルアー バベルエース 1.1g #25 かなで",
@@ -102501,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T12:45:21.015939+03:00"
+  "last_check": "2026-12-27T12:54:58.678514+03:00"
 }
