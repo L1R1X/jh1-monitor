@@ -6520,16 +6520,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161191": {
-      "uid": "jh193161191",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161191",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
@@ -69190,16 +69180,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh164470408": {
-      "uid": "jh164470408",
-      "name": "ロデオクラフト ノア NOA-B 2.2g #1 ゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=164470408",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh164306320": {
       "uid": "jh164306320",
       "name": "ラッキークラフト アンフェア35SP #リコピンク",
@@ -102191,5 +102171,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T00:56:02.883110+03:00"
+  "last_check": "2026-12-28T01:06:07.707626+03:00"
 }
