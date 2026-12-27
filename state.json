@@ -7570,6 +7570,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192818707": {
+      "uid": "jh192818707",
+      "name": "ロデオクラフト ノア NOA-S 1.0g #ゲンちゃんブラウニー【FORODOX】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192818707",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192818448": {
       "uid": "jh192818448",
       "name": "FULLCLIP ファストクリップ 15V2 FPU-040 #BWD",
@@ -98230,6 +98240,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh111503369": {
+      "uid": "jh111503369",
+      "name": "TIMON クロボール 2.0g #イエローオリーブ",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=111503369",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh111503276": {
+      "uid": "jh111503276",
+      "name": "TIMON クロボール 2.0g #からし",
+      "price": "625 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=111503276",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh111503265": {
       "uid": "jh111503265",
       "name": "TIMON クロボール 2.0g #オリーブ",
@@ -102441,5 +102471,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T07:57:35.935260+03:00"
+  "last_check": "2026-12-27T08:07:30.604806+03:00"
 }
