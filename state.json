@@ -27490,6 +27490,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188051819": {
+      "uid": "jh188051819",
+      "name": "TIMON PaniCra' MR #霞オリーブ【FOCUS】",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051819",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188051782": {
       "uid": "jh188051782",
       "name": "TIMON PaniCra' MR #VIBESオリーブ【FOCUS】",
@@ -102471,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-27T10:44:31.711663+03:00"
+  "last_check": "2026-12-27T10:54:53.069364+03:00"
 }
