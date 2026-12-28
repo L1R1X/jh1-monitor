@@ -420,16 +420,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195300560": {
-      "uid": "jh195300560",
-      "name": "ハンクル ザッガー ZAGGER 38F1 Rattlin’ BONE #TOPPING FOOD GLOW",
-      "price": "1,455 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195300560",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195300447": {
       "uid": "jh195300447",
       "name": "ハンクル CRANK 33TR Light #ESAKIN G",
@@ -102431,5 +102421,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T13:46:10.259149+03:00"
+  "last_check": "2026-12-28T13:56:20.668786+03:00"
 }
