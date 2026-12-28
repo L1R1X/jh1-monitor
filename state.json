@@ -43800,16 +43800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh181302086": {
-      "uid": "jh181302086",
-      "name": "サウリブ Shaath WE 0.9g #金虫",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181302086",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh181302044": {
       "uid": "jh181302044",
       "name": "サウリブ Shaath WE 0.9g #UVライム",
@@ -102531,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T07:05:51.317946+03:00"
+  "last_check": "2026-12-28T07:18:10.740598+03:00"
 }
