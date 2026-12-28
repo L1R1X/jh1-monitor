@@ -5910,16 +5910,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193381774": {
-      "uid": "jh193381774",
-      "name": "New Drawer BANNA バンナ 1.4g #T-43 ピングレ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193381774",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193381765": {
       "uid": "jh193381765",
       "name": "New Drawer BANNA バンナ 1.4g #T-42 ハイサイ",
@@ -20855,16 +20845,6 @@
       "name": "TIMON キビパニ MR-SS #ヤジーボンズ",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189661749",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189661746": {
-      "uid": "jh189661746",
-      "name": "TIMON キビパニ MR-SS #エンドグローペレオリーブ",
-      "price": "1,360 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189661746",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102481,5 +102461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T11:56:10.695271+03:00"
+  "last_check": "2026-12-28T12:05:06.499712+03:00"
 }
