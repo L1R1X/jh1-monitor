@@ -7350,16 +7350,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819590": {
-      "uid": "jh192819590",
-      "name": "ロデオクラフト BF 0.5g #ソルティマジョーラ改【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819590",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819544": {
       "uid": "jh192819544",
       "name": "ロデオクラフト BF 0.5g #キャンタの飛沫【FORODOX】",
@@ -100800,6 +100790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh98207159": {
+      "uid": "jh98207159",
+      "name": "ロデオクラフト BF 0.7g #18 草色",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=98207159",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh98207147": {
       "uid": "jh98207147",
       "name": "ロデオクラフト BF 0.7g #17 グロー（夜光）",
@@ -102321,5 +102321,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T15:13:53.889195+03:00"
+  "last_check": "2026-12-28T15:18:54.492589+03:00"
 }
