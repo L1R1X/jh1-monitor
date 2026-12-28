@@ -20850,6 +20850,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189661746": {
+      "uid": "jh189661746",
+      "name": "TIMON キビパニ MR-SS #エンドグローペレオリーブ",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189661746",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189661744": {
       "uid": "jh189661744",
       "name": "TIMON キビパニ MR-SS #エンドグローペレブラウン",
@@ -102461,5 +102471,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T12:26:27.756504+03:00"
+  "last_check": "2026-12-28T12:35:06.077317+03:00"
 }
