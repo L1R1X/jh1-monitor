@@ -6000,16 +6000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193345013": {
-      "uid": "jh193345013",
-      "name": "なぶら家 2WIN 2g #ペロコーク【HERO'S】",
-      "price": "730 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193345013",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193262256": {
       "uid": "jh193262256",
       "name": "スミス くるん Type2 1.5g #13 マットブラック",
@@ -16195,6 +16185,16 @@
       "name": "ValkeIN シャイラ 1.2g #PSLT6 リミテッドゴールドUV/ブラック",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190764201",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190764042": {
+      "uid": "jh190764042",
+      "name": "ValkeIN シャイラナノ 0.5g #PSLT7 リミテッドシルバーUV/Wブラウン",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190764042",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102351,5 +102351,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T14:16:19.627519+03:00"
+  "last_check": "2026-12-28T14:26:47.686145+03:00"
 }
