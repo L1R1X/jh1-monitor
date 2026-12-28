@@ -1670,16 +1670,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194459368": {
-      "uid": "jh194459368",
-      "name": "ベルベットアーツ Daisy デイジー 0.7g #35 イエローレッド/ブラウン",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194459368",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194459366": {
       "uid": "jh194459366",
       "name": "ベルベットアーツ Daisy デイジー 0.7g #34 グローオレンジバンド",
@@ -6545,16 +6535,6 @@
       "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
       "price": "605 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193161204",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193161191": {
-      "uid": "jh193161191",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161191",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -53995,6 +53975,16 @@
       "name": "ValkeIN サーヴァントスピア 1.4g #20 イエローオレンジ/ブラック",
       "price": "501 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=177106849",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh177106844": {
+      "uid": "jh177106844",
+      "name": "ValkeIN サーヴァントスピア 1.4g #15 シルバー/ブル",
+      "price": "501 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=177106844",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102471,5 +102461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T06:32:31.993860+03:00"
+  "last_check": "2026-12-28T06:38:18.670199+03:00"
 }
