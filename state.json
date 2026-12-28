@@ -5740,16 +5740,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193381897": {
-      "uid": "jh193381897",
-      "name": "New Drawer BANNA バンナ 1.7g #T-45 早熟マンゴー",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193381897",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193381886": {
       "uid": "jh193381886",
       "name": "New Drawer BANNA バンナ 1.7g #T-44 マッディキラー",
@@ -58350,16 +58340,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh173954476": {
-      "uid": "jh173954476",
-      "name": "TIMON リクーゼ 1.0g #208 元気ハツラツ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=173954476",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh173954457": {
       "uid": "jh173954457",
       "name": "TIMON リクーゼ 1.0g #207 枯れ金",
@@ -102501,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T05:56:13.350349+03:00"
+  "last_check": "2026-12-28T06:05:05.160246+03:00"
 }
