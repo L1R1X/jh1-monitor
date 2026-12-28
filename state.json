@@ -6580,16 +6580,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161224": {
-      "uid": "jh193161224",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161224",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161204": {
       "uid": "jh193161204",
       "name": "FOCUS フォーカス Sway 1.7ｇ #18 ヨッシー UV",
@@ -73800,6 +73790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh157892202": {
+      "uid": "jh157892202",
+      "name": "ウォーターランド アルミん 3.4g #B13 レンガ",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157892202",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh157892189": {
       "uid": "jh157892189",
       "name": "ウォーターランド アルミん 3.4g #B12 ブラック",
@@ -102461,5 +102461,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T12:46:02.156761+03:00"
+  "last_check": "2026-12-28T12:55:12.773263+03:00"
 }
