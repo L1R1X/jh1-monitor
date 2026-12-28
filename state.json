@@ -7280,6 +7280,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192873942": {
+      "uid": "jh192873942",
+      "name": "ロデオクラフト ファットウッサJr XS #さちおの茶",
+      "price": "1,750 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192873942",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192873934": {
       "uid": "jh192873934",
       "name": "ロデオクラフト ファットウッサJr XS #S.M VI C",
@@ -20260,6 +20270,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189786060": {
+      "uid": "jh189786060",
+      "name": "ValkeIN ハイドラム F #ヴィンテージイエロー",
+      "price": "1,900 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189786060",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189784616": {
       "uid": "jh189784616",
       "name": "ValkeIN ハイバースト2.4g #50 ブラックインセクター",
@@ -23845,6 +23865,16 @@
       "name": "ValkeIN シャインライド #スルーパステル",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188899753",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh188899749": {
+      "uid": "jh188899749",
+      "name": "ValkeIN シャインライド #スターゲイズ",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188899749",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -40005,6 +40035,16 @@
       "name": "TIMON ちび パニクラSR-SS #ヤジーペレットサン",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183120145",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183120140": {
+      "uid": "jh183120140",
+      "name": "TIMON ちび パニクラSR-SS #シャインBOR",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183120140",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -68485,6 +68525,16 @@
       "name": "ValkeIN シャインライド #マットメタルオリーブ",
       "price": "1,570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=164754206",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh164754083": {
+      "uid": "jh164754083",
+      "name": "ValkeIN シャインライド #フライングアーミー",
+      "price": "1,570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=164754083",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102421,5 +102471,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T04:16:11.555136+03:00"
+  "last_check": "2026-12-28T04:24:51.794199+03:00"
 }
