@@ -17990,6 +17990,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190157249": {
+      "uid": "jh190157249",
+      "name": "ヴァルケイン ジャイロスナップ#000",
+      "price": "630 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190157249",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190156948": {
       "uid": "jh190156948",
       "name": "ハンクル Shad 55SS AREA #YURAYURA BLUE",
@@ -34280,6 +34290,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh184771696": {
+      "uid": "jh184771696",
+      "name": "DAIWA PRESSO スナップ #SSSS",
+      "price": "395 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184771696",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184771629": {
+      "uid": "jh184771629",
+      "name": "DAIWA PRESSO スナップ #SSS",
+      "price": "395 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184771629",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh184771535": {
       "uid": "jh184771535",
       "name": "DAIWA PRESSO スナップ #SS",
@@ -49820,6 +49850,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh179281355": {
+      "uid": "jh179281355",
+      "name": "ユニチカ 弾力ナイロン 240m 4LB(0.8号)",
+      "price": "1,155 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=179281355",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh179281342": {
       "uid": "jh179281342",
       "name": "ユニチカ 弾力ナイロン 240m 3LB(0.6号)",
@@ -52795,6 +52835,16 @@
       "name": "ValkeIN UVルアーライト #ブラック",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=177967373",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh177967368": {
+      "uid": "jh177967368",
+      "name": "ValkeIN UVルアーライト #ブルー",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=177967368",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -81670,6 +81720,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh149127136": {
+      "uid": "jh149127136",
+      "name": "New Drawer Hunt ハント 0.7g #T-1 おんぶらこっこ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=149127136",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh149124244": {
       "uid": "jh149124244",
       "name": "ノリーズ Weeper 鱒玄人 ウィーパー 1.5g #099 ダークキャトルココア",
@@ -102171,5 +102231,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T03:55:17.889915+03:00"
+  "last_check": "2026-12-28T04:06:43.128178+03:00"
 }
