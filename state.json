@@ -1670,6 +1670,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194459371": {
+      "uid": "jh194459371",
+      "name": "ベルベットアーツ Daisy デイジー 0.7g #69 ライトピンク/ココア",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194459371",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194459368": {
+      "uid": "jh194459368",
+      "name": "ベルベットアーツ Daisy デイジー 0.7g #35 イエローレッド/ブラウン",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194459368",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194459366": {
       "uid": "jh194459366",
       "name": "ベルベットアーツ Daisy デイジー 0.7g #34 グローオレンジバンド",
@@ -1765,6 +1785,16 @@
       "name": "ベルベットアーツ Daisy デイジー 0.7g #7 ブルーシルバー",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194459315",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194458865": {
+      "uid": "jh194458865",
+      "name": "ベルベットアーツ Daisy デイジー 0.7g #6 UVシルバーオリーブ",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194458865",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102471,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T06:46:08.188330+03:00"
+  "last_check": "2026-12-28T06:56:16.724517+03:00"
 }
