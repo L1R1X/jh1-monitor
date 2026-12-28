@@ -7430,16 +7430,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819468": {
-      "uid": "jh192819468",
-      "name": "ロデオクラフト BF 0.5g #ゲンちゃんブラウニー【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819468",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819382": {
       "uid": "jh192819382",
       "name": "ロデオクラフト ノア NOA 1.8g #クズブルー【FORODOX】",
@@ -43795,6 +43785,16 @@
       "name": "サウリブ Shaath WE 1.2g #シルバーブルー",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181302095",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181302086": {
+      "uid": "jh181302086",
+      "name": "サウリブ Shaath WE 0.9g #金虫",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181302086",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102521,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T07:18:10.740598+03:00"
+  "last_check": "2026-12-28T07:24:37.942421+03:00"
 }
