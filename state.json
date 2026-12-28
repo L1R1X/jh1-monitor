@@ -540,6 +540,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195277372": {
+      "uid": "jh195277372",
+      "name": "ラッキークラフト WAH ワウ 33F #レッドラム",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195277372",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195275593": {
       "uid": "jh195275593",
       "name": "VEXION スプリットリングマスター プライヤー NANO",
@@ -555,6 +565,16 @@
       "name": "ラッキークラフト ワウ 37F #バインド【HERO'S】",
       "price": "1,400 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=195274577",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195274563": {
+      "uid": "jh195274563",
+      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
+      "price": "1,400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195274563",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -5335,6 +5355,16 @@
       "name": "ロブルアー バービーガール F #LT2 ノーベンバーレイン",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193470074",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh193470071": {
+      "uid": "jh193470071",
+      "name": "ロブルアー バービーガール F #LT1 がんぐろ",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193470071",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102471,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-28T04:24:51.794199+03:00"
+  "last_check": "2026-12-28T04:34:57.597665+03:00"
 }
