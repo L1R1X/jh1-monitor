@@ -760,6 +760,46 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195174741": {
+      "uid": "jh195174741",
+      "name": "O.S.P Melo メロ DR-F #038 ゴーシュリRG",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195174741",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195174726": {
+      "uid": "jh195174726",
+      "name": "O.S.P Melo メロ DR-F #035 グラペレRG",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195174726",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195174698": {
+      "uid": "jh195174698",
+      "name": "O.S.P Melo DR-SS #038 ゴーシュリRG",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195174698",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh195174689": {
+      "uid": "jh195174689",
+      "name": "O.S.P Melo DR-SS #035 グラペレRG",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195174689",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195174666": {
       "uid": "jh195174666",
       "name": "O.S.P Bottom Nuts HS #038 グラペレRG",
@@ -60550,6 +60590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh171801144": {
+      "uid": "jh171801144",
+      "name": "LEVITATION ドラグワッシャー ダイワ用 リアル用 3枚入り",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171801144",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh171801141": {
       "uid": "jh171801141",
       "name": "LEVITATION ドラグワッシャー ダイワ用 モノコック 3枚入り",
@@ -61015,6 +61065,16 @@
       "name": "ロデオクラフト ミニステッカー #スカイブルー",
       "price": "400 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=171416411",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh171416392": {
+      "uid": "jh171416392",
+      "name": "ロデオクラフト ミニステッカー #ネイビー",
+      "price": "400 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171416392",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -96023,7 +96083,7 @@
     "jh123142717": {
       "uid": "jh123142717",
       "name": "ロデオクラフト RCマイスター フロロ #0.4号（2lb）",
-      "price": "2,000 ¥(税込)",
+      "price": "2,160 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=123142717",
       "shop": "JH",
       "extra": "",
@@ -102761,5 +102821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T05:35:43.859013+03:00"
+  "last_check": "2026-12-29T05:47:09.480181+03:00"
 }
