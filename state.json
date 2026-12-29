@@ -27790,6 +27790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188051756": {
+      "uid": "jh188051756",
+      "name": "TIMON PaniCra' MR #カドピングロー",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188051756",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188051751": {
       "uid": "jh188051751",
       "name": "TIMON PaniCra' MR #Ueインパクトペレット",
@@ -102821,5 +102831,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T05:47:09.480181+03:00"
+  "last_check": "2026-12-29T05:54:49.938856+03:00"
 }
