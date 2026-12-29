@@ -6690,16 +6690,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161270": {
-      "uid": "jh193161270",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #20 ヤジーシルホワ UV【TIMON】",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161270",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161224": {
       "uid": "jh193161224",
       "name": "FOCUS フォーカス Sway 1.7ｇ #19 ウズラ【TIMON】",
@@ -26410,16 +26400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188253422": {
-      "uid": "jh188253422",
-      "name": "サウリブ Shaath P シャース ピー 1.1g #15 ビオラ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188253422",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188253332": {
       "uid": "jh188253332",
       "name": "サウリブ Shaath P シャース ピー 1.1g #14 マッドからし",
@@ -40305,6 +40285,16 @@
       "name": "TIMON ちび パニクラSR-SS #ラムレーズン",
       "price": "1,360 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183120133",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183120131": {
+      "uid": "jh183120131",
+      "name": "TIMON ちび パニクラSR-SS #ヤジーボンズ",
+      "price": "1,360 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183120131",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -60185,6 +60175,16 @@
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #14 蛍光イエロー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014540",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh172010824": {
+      "uid": "jh172010824",
+      "name": "ValkeIN ライオーム NANO #マットスプラッシュグロー",
+      "price": "1,500 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=172010824",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102741,5 +102741,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T07:05:50.952403+03:00"
+  "last_check": "2026-12-29T07:14:24.687177+03:00"
 }
