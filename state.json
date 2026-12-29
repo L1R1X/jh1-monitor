@@ -1340,6 +1340,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194527806": {
+      "uid": "jh194527806",
+      "name": "1089工房 さかさにょろ SLIM 45FS #三ヶ日みかん【1091】",
+      "price": null,
+      "link": "https://fishing-shop-jh.com/?pid=194527806",
+      "shop": "JH",
+      "extra": "распродано",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh194527794": {
+      "uid": "jh194527794",
+      "name": "1089工房 さかさにょろ SLIM 45FS #Gパン【1091】",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194527794",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194527792": {
       "uid": "jh194527792",
       "name": "ValkeIN ブラックブラスト 2.2g #栃林ゴールド【1091】",
@@ -4175,16 +4195,6 @@
       "name": "ラッキークラフト WAH ワウ 45 Beta MAX F #リコピンク",
       "price": "1,375 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=193656552",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh193656549": {
-      "uid": "jh193656549",
-      "name": "ラッキークラフト WAH ワウ 45 Beta MAX F #カフェオーレシャーベット",
-      "price": "1,375 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193656549",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102661,5 +102671,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T04:56:42.538348+03:00"
+  "last_check": "2026-12-29T05:05:57.846560+03:00"
 }
