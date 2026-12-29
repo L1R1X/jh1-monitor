@@ -5920,6 +5920,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh193381897": {
+      "uid": "jh193381897",
+      "name": "New Drawer BANNA バンナ 1.7g #T-45 早熟マンゴー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=193381897",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh193381886": {
       "uid": "jh193381886",
       "name": "New Drawer BANNA バンナ 1.7g #T-44 マッディキラー",
@@ -13785,16 +13795,6 @@
       "name": "スミス tictaclipper チクタクリッパー HS #09 マホガニスト",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190955841",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190955838": {
-      "uid": "jh190955838",
-      "name": "スミス tictaclipper チクタクリッパー HS #08 ショコラオーク",
-      "price": "1,615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190955838",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102761,5 +102761,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T07:54:38.609309+03:00"
+  "last_check": "2026-12-29T08:06:19.365567+03:00"
 }
