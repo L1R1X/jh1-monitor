@@ -9920,6 +9920,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192087672": {
+      "uid": "jh192087672",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #コヨーテダスト",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192087672",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192087669": {
       "uid": "jh192087669",
       "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #ネオンヴェノム",
@@ -17365,6 +17375,16 @@
       "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #2 枝豆監督",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190432035",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190432028": {
+      "uid": "jh190432028",
+      "name": "オフィスユーカリ ビークラッシュ アルミ 0.4g #1 桃色監督",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190432028",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102811,5 +102831,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T08:26:28.643149+03:00"
+  "last_check": "2026-12-29T08:36:32.767806+03:00"
 }
