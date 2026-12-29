@@ -6610,16 +6610,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161191": {
-      "uid": "jh193161191",
-      "name": "FOCUS フォーカス Sway 1.7ｇ #17 GAL",
-      "price": "605 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161191",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161144": {
       "uid": "jh193161144",
       "name": "ALFRED クリアアルフ 0.8g #T-07 クリアピンク",
@@ -7405,6 +7395,16 @@
       "name": "ロデオクラフト BF 0.5g #クズブルー【FORODOX】",
       "price": "570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192819644",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192819638": {
+      "uid": "jh192819638",
+      "name": "ロデオクラフト BF 0.5g #SHOW【FORODOX】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192819638",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -60140,31 +60140,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh172014515": {
-      "uid": "jh172014515",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #7 桃色KO",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014515",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh172014490": {
       "uid": "jh172014490",
       "name": "ロデオクラフト RCドリフトスピン37 1.3g #2 シルバー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=172014490",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh172014433": {
-      "uid": "jh172014433",
-      "name": "ロデオクラフト RCドリフトスピン37 1.3g #1 ゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=172014433",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102691,5 +102671,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T04:38:06.394072+03:00"
+  "last_check": "2026-12-29T04:44:38.825814+03:00"
 }
