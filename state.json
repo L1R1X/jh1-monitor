@@ -7530,16 +7530,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819468": {
-      "uid": "jh192819468",
-      "name": "ロデオクラフト BF 0.5g #ゲンちゃんブラウニー【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819468",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819382": {
       "uid": "jh192819382",
       "name": "ロデオクラフト ノア NOA 1.8g #クズブルー【FORODOX】",
@@ -101400,6 +101390,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh98206598": {
+      "uid": "jh98206598",
+      "name": "ロデオクラフト BF 1.4g #30 和からし（マット）",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=98206598",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh98206560": {
       "uid": "jh98206560",
       "name": "ロデオクラフト BF 1.4g #2 シルバー",
@@ -102811,5 +102811,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T12:16:24.280477+03:00"
+  "last_check": "2026-12-29T12:21:40.389383+03:00"
 }
