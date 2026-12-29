@@ -3200,16 +3200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193959769": {
-      "uid": "jh193959769",
-      "name": "カルテラス×ロブルアー ルラン 0.8g #R9 マジョクロ",
-      "price": "1,500 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193959769",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193959766": {
       "uid": "jh193959766",
       "name": "カルテラス×ロブルアー ルラン 0.8g #R8 イクラ",
@@ -12840,16 +12830,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191440138": {
-      "uid": "jh191440138",
-      "name": "アンカーコア セロ Cerro 1.2g #10 アーミーブラウン",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191440138",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191440116": {
       "uid": "jh191440116",
       "name": "アンカーコア セロ Cerro 1.2g #９ 花桃",
@@ -15435,16 +15415,6 @@
       "name": "なぶら家 accuracy アキュラシー0.9g #NO.37 悶絶ホワイトⅡ",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190932502",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190932499": {
-      "uid": "jh190932499",
-      "name": "なぶら家 accuracy アキュラシー0.9g #NO.34 赤マムシ",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190932499",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -65830,16 +65800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167890174": {
-      "uid": "jh167890174",
-      "name": "サウリブ Shaath Fe フィー 0.6g #001 金GUV",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890174",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167889935": {
       "uid": "jh167889935",
       "name": "サウリブ Shaath Fe フィー 0.4g #012 クリームラメ",
@@ -102861,5 +102821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T09:36:42.559734+03:00"
+  "last_check": "2026-12-29T09:45:38.003820+03:00"
 }
