@@ -88200,26 +88200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh142344647": {
-      "uid": "jh142344647",
-      "name": "オフィスユーカリ B-SPARK 2.0g #16 Gチョコ金",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=142344647",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh142344637": {
-      "uid": "jh142344637",
-      "name": "オフィスユーカリ B-SPARK 2.0g #14 茶点",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=142344637",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh142344627": {
       "uid": "jh142344627",
       "name": "オフィスユーカリ B-SPARK 2.0g #13 朱点",
@@ -88815,26 +88795,6 @@
       "name": "ValkeIN ハイバースト1.4g #6 カラシ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=140259457",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh140259446": {
-      "uid": "jh140259446",
-      "name": "ValkeIN ハイバースト1.4g #5 ベージュ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140259446",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh140259441": {
-      "uid": "jh140259441",
-      "name": "ValkeIN ハイバースト1.4g #4 ホワイト",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140259441",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102811,5 +102771,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T13:57:38.335400+03:00"
+  "last_check": "2026-12-29T14:06:30.519573+03:00"
 }
