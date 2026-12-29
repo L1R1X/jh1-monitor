@@ -19130,6 +19130,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh189953530": {
+      "uid": "jh189953530",
+      "name": "ロブルアー バベルV3 0.8g #グリーンチャート【1091】",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=189953530",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh189953493": {
       "uid": "jh189953493",
       "name": "ロブルアー S-Plug スプラグ 2.2g #グリーンチャート【1091】",
@@ -77713,7 +77723,7 @@
     "jh155537038": {
       "uid": "jh155537038",
       "name": "New Drawer Hunt ハント 0.7g #T-35 リボルバー(UV)",
-      "price": "525 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155537038",
       "shop": "JH",
       "extra": "",
@@ -77723,7 +77733,7 @@
     "jh155537018": {
       "uid": "jh155537018",
       "name": "New Drawer Hunt ハント 0.7g #T-34 ディメンション(UV)",
-      "price": "525 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155537018",
       "shop": "JH",
       "extra": "",
@@ -77733,7 +77743,7 @@
     "jh155536990": {
       "uid": "jh155536990",
       "name": "New Drawer Hunt ハント 0.7g #T-33 マッディー強太郎",
-      "price": "525 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155536990",
       "shop": "JH",
       "extra": "",
@@ -77743,7 +77753,7 @@
     "jh155536840": {
       "uid": "jh155536840",
       "name": "New Drawer Hunt ハント 0.7g #T-32 ラジカル(UV)",
-      "price": "525 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155536840",
       "shop": "JH",
       "extra": "",
@@ -77753,7 +77763,7 @@
     "jh155536801": {
       "uid": "jh155536801",
       "name": "New Drawer Hunt ハント 0.7g #T-31 キーマン",
-      "price": "525 ¥(税込)",
+      "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155536801",
       "shop": "JH",
       "extra": "",
@@ -102751,5 +102761,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T07:46:35.049379+03:00"
+  "last_check": "2026-12-29T07:54:38.609309+03:00"
 }
