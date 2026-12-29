@@ -34780,16 +34780,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184755065": {
-      "uid": "jh184755065",
-      "name": "RIDEMARVEL エフドラッグ 1.2g #15 ダイナソー",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184755065",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184755060": {
       "uid": "jh184755060",
       "name": "RIDEMARVEL エフドラッグ 1.2g #14 レモンどう？",
@@ -34810,16 +34800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184755046": {
-      "uid": "jh184755046",
-      "name": "RIDEMARVEL エフドラッグ 1.2g #12 メロンヨーダⅡ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184755046",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184755041": {
       "uid": "jh184755041",
       "name": "RIDEMARVEL エフドラッグ 1.2g #11 辛辛オレキン",
@@ -34830,41 +34810,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184755033": {
-      "uid": "jh184755033",
-      "name": "RIDEMARVEL エフドラッグ 1.2g #10 カメムシ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184755033",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184755029": {
-      "uid": "jh184755029",
-      "name": "RIDEMARVEL エフドラッグ 1.2g #9 バナナブーメラン",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184755029",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184755022": {
       "uid": "jh184755022",
       "name": "RIDEMARVEL エフドラッグ 1.2g #8 蛍光ピンク",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184755022",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh184755019": {
-      "uid": "jh184755019",
-      "name": "RIDEMARVEL エフドラッグ 1.2g #7 赤レンガ",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184755019",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -63600,6 +63550,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh169701311": {
+      "uid": "jh169701311",
+      "name": "ウォーターランド アルミん 3.4g #C02 ブラウン/オレンジカモ",
+      "price": "700 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=169701311",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh169701301": {
       "uid": "jh169701301",
       "name": "ウォーターランド アルミん 3.4g #B14 アルミ",
@@ -64795,6 +64755,16 @@
       "name": "MEIHO VS-388SD",
       "price": "880 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=168422483",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh168422364": {
+      "uid": "jh168422364",
+      "name": "MEIHO VS-388DD",
+      "price": "880 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=168422364",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -67195,6 +67165,36 @@
       "name": "ロブルアー バベコン 0.6g #30 カラコン",
       "price": "715 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=166165643",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166165628": {
+      "uid": "jh166165628",
+      "name": "ロブルアー バベコン 0.6g #29 ロブスター",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165628",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166165613": {
+      "uid": "jh166165613",
+      "name": "ロブルアー バベコン 0.6g #28 頂鱒の素",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165613",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166165594": {
+      "uid": "jh166165594",
+      "name": "ロブルアー バベコン 0.6g #27 スケスケオリーブ",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165594",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102711,5 +102711,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T16:01:31.815230+03:00"
+  "last_check": "2026-12-29T16:07:36.592005+03:00"
 }
