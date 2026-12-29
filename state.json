@@ -53900,16 +53900,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh177355809": {
-      "uid": "jh177355809",
-      "name": "TIMON ランディングシャフト 600 #NATURAL CORK",
-      "price": "7,700 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=177355809",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh177325362": {
       "uid": "jh177325362",
       "name": "ハンクル K-I MINNOW 65F1 #ALL BROWN RG",
@@ -56995,6 +56985,16 @@
       "name": "アンデッドファクトリー HAZARD ハザードEX 1.1g #P7 スカイハイ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=174939216",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh174938971": {
+      "uid": "jh174938971",
+      "name": "アンデッドファクトリー HAZARD ハザードEX 0.9g #P7 スカイハイ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174938971",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102691,5 +102691,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T16:54:50.815691+03:00"
+  "last_check": "2026-12-29T17:06:16.219403+03:00"
 }
