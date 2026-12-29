@@ -18080,6 +18080,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190225147": {
+      "uid": "jh190225147",
+      "name": "DAIWA PRESSO エリアデュラセンサーX8EX+Si3 #0.25",
+      "price": "3,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190225147",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190225130": {
+      "uid": "jh190225130",
+      "name": "DAIWA PRESSO エリアデュラセンサーX8EX+Si3 #0.2",
+      "price": "3,280 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190225130",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190211542": {
       "uid": "jh190211542",
       "name": "TIMON クロボールガンマ 2.5g #カドチャグロー",
@@ -29020,11 +29040,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh187765108": {
+      "uid": "jh187765108",
+      "name": "DAIWA ニョロクレイジー 57S #チャーミングパプリカ",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187765108",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh187765088": {
       "uid": "jh187765088",
       "name": "DAIWA ニョロクレイジー 57S #ツートンバイト",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187765088",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187765041": {
+      "uid": "jh187765041",
+      "name": "DAIWA ニョロクレイジー 57S #トリプルRG",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187765041",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102721,5 +102761,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T05:26:25.441118+03:00"
+  "last_check": "2026-12-29T05:35:43.859013+03:00"
 }
