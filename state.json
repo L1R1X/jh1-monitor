@@ -48380,26 +48380,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180219842": {
-      "uid": "jh180219842",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #42 宇治金時",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219842",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180219826": {
-      "uid": "jh180219826",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #41 オリーブブルーパール",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219826",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180219816": {
       "uid": "jh180219816",
       "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #40 ブラウングリーンパール",
@@ -102591,5 +102571,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T23:54:50.605410+03:00"
+  "last_check": "2026-12-30T00:05:05.380254+03:00"
 }
