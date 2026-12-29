@@ -580,16 +580,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195274563": {
-      "uid": "jh195274563",
-      "name": "ラッキークラフト ワウ 37F #シュバルツ【HERO'S】",
-      "price": "1,400 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195274563",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195269697": {
       "uid": "jh195269697",
       "name": "ロブルアー ケーニッヒ ゾナー KZ63-MH【1091ブラウン】",
@@ -9600,6 +9590,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192175558": {
+      "uid": "jh192175558",
+      "name": "ロブルアー バベルエース zero 0.4g #LT16 ずぼらの片思い",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192175558",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192175543": {
       "uid": "jh192175543",
       "name": "ロブルアー バベルエース zero 0.4g #LT15 ずぼら社畜生活",
@@ -13795,6 +13795,16 @@
       "name": "スミス tictaclipper チクタクリッパー HS #09 マホガニスト",
       "price": "1,615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190955841",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190955838": {
+      "uid": "jh190955838",
+      "name": "スミス tictaclipper チクタクリッパー HS #08 ショコラオーク",
+      "price": "1,615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190955838",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -45105,6 +45115,16 @@
       "name": "TIMON ティーグラベル 1.7g #118 ロイヤルグリーン",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181102259",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181102252": {
+      "uid": "jh181102252",
+      "name": "TIMON ティーグラベル 1.7g #117 タッキーオレンジ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181102252",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101730,6 +101750,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh97494164": {
+      "uid": "jh97494164",
+      "name": "TIMON ティアロ1.3g #ダイゴマイトⅡ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=97494164",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh97494155": {
       "uid": "jh97494155",
       "name": "TIMON ティアロ1.3g #46 ブルーヤマメ",
@@ -102761,5 +102791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-29T08:06:19.365567+03:00"
+  "last_check": "2026-12-29T08:16:14.938256+03:00"
 }
