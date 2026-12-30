@@ -35870,16 +35870,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh184706961": {
-      "uid": "jh184706961",
-      "name": "ロデオクラフト 999.9 キメラ Chimera 62L+",
-      "price": "68,000 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=184706961",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh184667114": {
       "uid": "jh184667114",
       "name": "ロデオクラフト プチモカSR SS #FOCUSオリーブ",
@@ -102781,5 +102771,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T06:56:06.993605+03:00"
+  "last_check": "2026-12-30T07:06:33.574916+03:00"
 }
