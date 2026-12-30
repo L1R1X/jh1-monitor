@@ -17000,16 +17000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190540686": {
-      "uid": "jh190540686",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #67 源氏蛍",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190540686",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190533969": {
       "uid": "jh190533969",
       "name": "ムカイ UpWard残無35S #柑橘RG",
@@ -97800,6 +97790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh113407930": {
+      "uid": "jh113407930",
+      "name": "ロデオクラフト ノア NOA 1.8g #US-11 グローOLBD/DKOL【有頂天】",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=113407930",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh113407905": {
       "uid": "jh113407905",
       "name": "ロデオクラフト ノア NOA Jr 1.2g #US-13 ピンクゴールド【有頂天】",
@@ -102841,5 +102841,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T04:14:59.885583+03:00"
+  "last_check": "2026-12-30T04:26:46.325010+03:00"
 }
