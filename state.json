@@ -55200,16 +55200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh175810869": {
-      "uid": "jh175810869",
-      "name": "ValkeIN ハイバースト0.4g #No.80 おいしい桃",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=175810869",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh175810867": {
       "uid": "jh175810867",
       "name": "ValkeIN ハイバースト0.4g #No.74 ゴールデンブラウン",
@@ -89840,16 +89830,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138954739": {
-      "uid": "jh138954739",
-      "name": "ムカイ POGO38 HS #マスターオリーブ",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138954739",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138954736": {
       "uid": "jh138954736",
       "name": "ムカイ POGO38 HS #ガチブラウン",
@@ -100130,16 +100110,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh99972182": {
-      "uid": "jh99972182",
-      "name": "FOREST MIU ミュー 2.2g #NO.7 ネイティブSP",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=99972182",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh99972165": {
       "uid": "jh99972165",
       "name": "FOREST MIU ミュー 2.2g #NO.6 メタリックブルー",
@@ -102471,5 +102441,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T16:16:02.764206+03:00"
+  "last_check": "2026-12-30T16:26:17.698458+03:00"
 }
