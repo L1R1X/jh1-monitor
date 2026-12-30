@@ -16150,16 +16150,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190869936": {
-      "uid": "jh190869936",
-      "name": "ノリーズ LOKI 鱒玄人ロキ 1.7g #MK01 HOT GOLD",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190869936",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190859751": {
       "uid": "jh190859751",
       "name": "ラッキークラフト UN-FAIR 33F アンフェア#フィールメロン【1091】",
@@ -43250,16 +43240,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh181443058": {
-      "uid": "jh181443058",
-      "name": "ノリーズ GHEE 鱒玄人ギー 1.3g #100 放流オレ金",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181443058",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh181443036": {
       "uid": "jh181443036",
       "name": "ノリーズ GHEE 鱒玄人ギー 1.3g #093 メタメタブルー",
@@ -43295,16 +43275,6 @@
       "name": "ノリーズ GHEE 鱒玄人ギー 1.3g #089 ハーブティ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181442979",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181442858": {
-      "uid": "jh181442858",
-      "name": "ノリーズ GHEE 鱒玄人ギー 0.9g #100 放流オレ金",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181442858",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -43375,16 +43345,6 @@
       "name": "ノリーズ GHEE 鱒玄人ギー 0.5g #101 放流ヤマメ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181442598",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181442441": {
-      "uid": "jh181442441",
-      "name": "ノリーズ GHEE 鱒玄人ギー 0.5g #100 放流オレ金",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181442441",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -92400,6 +92360,46 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh134057028": {
+      "uid": "jh134057028",
+      "name": "オフィスユーカリ B-SPARK 2.9g #19 母ちゃんゴメン JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=134057028",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh134057015": {
+      "uid": "jh134057015",
+      "name": "オフィスユーカリ B-SPARK 2.9g #14 茶点 JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=134057015",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh134057007": {
+      "uid": "jh134057007",
+      "name": "オフィスユーカリ B-SPARK 2.9g #13 朱点 JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=134057007",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh134056993": {
+      "uid": "jh134056993",
+      "name": "オフィスユーカリ B-SPARK 2.9g #12 黄点 JAPAN",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=134056993",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh134056982": {
       "uid": "jh134056982",
       "name": "オフィスユーカリ B-SPARK 2.9g #11 粒茶 JAPAN",
@@ -102401,5 +102401,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T17:06:02.286761+03:00"
+  "last_check": "2026-12-30T17:16:18.067757+03:00"
 }
