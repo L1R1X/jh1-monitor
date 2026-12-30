@@ -85530,16 +85530,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146608527": {
-      "uid": "jh146608527",
-      "name": "TIMON DEKABUNG デカブング 1.3g #169 Wグローオレンジ/チャート",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146608527",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146608507": {
       "uid": "jh146608507",
       "name": "TIMON DEKABUNG デカブング 1.3g #165 レッドグローオレンジ",
@@ -85550,31 +85540,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146507005": {
-      "uid": "jh146507005",
-      "name": "TIMON DEKABUNG デカブング 1.0g #172 ソリッドレッドグロー",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146507005",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146507000": {
       "uid": "jh146507000",
       "name": "TIMON DEKABUNG デカブング 1.0g #171 ソリッドオレンジグロー",
       "price": "615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146507000",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146506998": {
-      "uid": "jh146506998",
-      "name": "TIMON DEKABUNG デカブング 1.0g #170 Wグローオレンジ/ピンク",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146506998",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -85595,16 +85565,6 @@
       "name": "TIMON DEKABUNG デカブング 1.0g #165 レッドグローオレンジ",
       "price": "615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146506948",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146506933": {
-      "uid": "jh146506933",
-      "name": "TIMON DEKABUNG デカブング 1.0g #164 グローチャート",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146506933",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90840,26 +90800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138116035": {
-      "uid": "jh138116035",
-      "name": "TIMON BUNG ブング 0.6g #168 タッキーブラウン",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138116035",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh138116024": {
-      "uid": "jh138116024",
-      "name": "TIMON BUNG ブング 0.6g #167 グローペレット",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138116024",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138116017": {
       "uid": "jh138116017",
       "name": "TIMON BUNG ブング 0.6g #166 レッドグローピンク",
@@ -90935,26 +90875,6 @@
       "name": "TIMON BUNG ブング 0.4g #169 Wグローオレンジ/チャート",
       "price": "570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138115916",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh138115869": {
-      "uid": "jh138115869",
-      "name": "TIMON BUNG ブング 0.4g #168 タッキーブラウン",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138115869",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh138115837": {
-      "uid": "jh138115837",
-      "name": "TIMON BUNG ブング 0.4g #167 グローペレット",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138115837",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102861,5 +102781,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T06:44:53.155221+03:00"
+  "last_check": "2026-12-30T06:56:06.993605+03:00"
 }
