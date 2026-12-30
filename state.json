@@ -320,16 +320,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh195313172": {
-      "uid": "jh195313172",
-      "name": "なぶら家 accuracy アキュラシー1.2g #2026ネコソギK改",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=195313172",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh195313154": {
       "uid": "jh195313154",
       "name": "なぶら家 accuracy アキュラシー1.2g #2026ホワイトアイK",
@@ -36595,6 +36585,16 @@
       "name": "ロデオクラフト モカSR SS 2HOOK #FOCUSオリーブ",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184568528",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184568521": {
+      "uid": "jh184568521",
+      "name": "ロデオクラフト モカSR SS 2HOOK #ラーテル",
+      "price": "1,425 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184568521",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102711,5 +102711,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T13:16:23.863378+03:00"
+  "last_check": "2026-12-30T13:25:21.299176+03:00"
 }
