@@ -7510,16 +7510,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819620": {
-      "uid": "jh192819620",
-      "name": "ロデオクラフト BF 0.5g #茶ッキン【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819620",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819590": {
       "uid": "jh192819590",
       "name": "ロデオクラフト BF 0.5g #ソルティマジョーラ改【FORODOX】",
@@ -61200,6 +61190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh171401543": {
+      "uid": "jh171401543",
+      "name": "New Drawer BANNA バンナ 1.4g #放流オレピン【1091】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171401543",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh171401501": {
       "uid": "jh171401501",
       "name": "New Drawer BANNA バンナ 1.4g #シルバーエンド【1091】",
@@ -85510,6 +85510,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146608527": {
+      "uid": "jh146608527",
+      "name": "TIMON DEKABUNG デカブング 1.3g #169 Wグローオレンジ/チャート",
+      "price": "615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146608527",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146608507": {
       "uid": "jh146608507",
       "name": "TIMON DEKABUNG デカブング 1.3g #165 レッドグローオレンジ",
@@ -85520,11 +85530,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh146507005": {
+      "uid": "jh146507005",
+      "name": "TIMON DEKABUNG デカブング 1.0g #172 ソリッドレッドグロー",
+      "price": "615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146507005",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh146507000": {
       "uid": "jh146507000",
       "name": "TIMON DEKABUNG デカブング 1.0g #171 ソリッドオレンジグロー",
       "price": "615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=146507000",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh146506998": {
+      "uid": "jh146506998",
+      "name": "TIMON DEKABUNG デカブング 1.0g #170 Wグローオレンジ/ピンク",
+      "price": "615 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=146506998",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90780,6 +90810,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh138116035": {
+      "uid": "jh138116035",
+      "name": "TIMON BUNG ブング 0.6g #168 タッキーブラウン",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138116035",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138116024": {
+      "uid": "jh138116024",
+      "name": "TIMON BUNG ブング 0.6g #167 グローペレット",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138116024",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh138116017": {
       "uid": "jh138116017",
       "name": "TIMON BUNG ブング 0.6g #166 レッドグローピンク",
@@ -90855,6 +90905,26 @@
       "name": "TIMON BUNG ブング 0.4g #169 Wグローオレンジ/チャート",
       "price": "570 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=138115916",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138115869": {
+      "uid": "jh138115869",
+      "name": "TIMON BUNG ブング 0.4g #168 タッキーブラウン",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138115869",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh138115837": {
+      "uid": "jh138115837",
+      "name": "TIMON BUNG ブング 0.4g #167 グローペレット",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=138115837",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102761,5 +102831,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T07:15:01.627620+03:00"
+  "last_check": "2026-12-30T07:25:56.749632+03:00"
 }
