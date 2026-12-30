@@ -48190,36 +48190,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh180219816": {
-      "uid": "jh180219816",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #40 ブラウングリーンパール",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219816",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180219794": {
-      "uid": "jh180219794",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #39 マホガニー",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219794",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh180219752": {
-      "uid": "jh180219752",
-      "name": "ベルベットアーツ ゴーレム GOLEM 2.9g #38 ダークアース",
-      "price": "890 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=180219752",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh180203546": {
       "uid": "jh180203546",
       "name": "Richaeds Pentastick PS2F 6LB-506R",
@@ -86400,6 +86370,36 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh145875909": {
+      "uid": "jh145875909",
+      "name": "なぶら家 CHIP チップ 0.6g #NO.16 コルコバード",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145875909",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145875901": {
+      "uid": "jh145875901",
+      "name": "なぶら家 CHIP チップ 0.6g #NO.15 泥人参",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145875901",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh145875887": {
+      "uid": "jh145875887",
+      "name": "なぶら家 CHIP チップ 0.6g #NO.14 とびがらし",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=145875887",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh145875881": {
       "uid": "jh145875881",
       "name": "なぶら家 CHIP チップ 0.6g #NO.13 ウィード",
@@ -102261,5 +102261,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T19:36:16.534540+03:00"
+  "last_check": "2026-12-30T19:40:43.102478+03:00"
 }
