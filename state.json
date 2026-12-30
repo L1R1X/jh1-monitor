@@ -25450,16 +25450,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188563302": {
-      "uid": "jh188563302",
-      "name": "SHIMANO カーディフ ダイバライズ 45F#007 ツブマスタード",
-      "price": "1,216 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188563302",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188563294": {
       "uid": "jh188563294",
       "name": "SHIMANO カーディフ ダイバライズ 45F#006 イッタンショコラ",
@@ -25485,16 +25475,6 @@
       "name": "SHIMANO カーディフ ダイバライズ 45F#003 ロマンス",
       "price": "1,216 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=188563237",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh188563171": {
-      "uid": "jh188563171",
-      "name": "SHIMANO カーディフ ダイバライズ 45F#001 クリアダイブ",
-      "price": "1,216 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188563171",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -29730,16 +29710,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh187431281": {
-      "uid": "jh187431281",
-      "name": "ValkeIN ハイバースト1.3g #ブラックルドルフ【有頂天】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=187431281",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh187425072": {
       "uid": "jh187425072",
       "name": "サウリブ Shaath シャース 1.9g #SS030",
@@ -31675,16 +31645,6 @@
       "name": "ValkeIN ハイバースト1.3g #PSLT8 リミテッドグロー/オリーブ",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186303719",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh186303710": {
-      "uid": "jh186303710",
-      "name": "ValkeIN ハイバースト1.3g #PSLT7 リミテッドシルバーUV/Wブラウン",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=186303710",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -38495,16 +38455,6 @@
       "name": "ラッキークラフト ディープクラピー #マツComo【ヤリエコラボ】",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183858183",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh183818500": {
-      "uid": "jh183818500",
-      "name": "SHIMANO カーディフ ダイバライズ #006 イッタンショコラ",
-      "price": "1,216 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183818500",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -91800,16 +91750,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh136399946": {
-      "uid": "jh136399946",
-      "name": "ValkeIN ハイバースト1.3g #LT7 イエロー/ブラック",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=136399946",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh136399925": {
       "uid": "jh136399925",
       "name": "ValkeIN ハイバースト1.3g #LT4 グリーンフィニッシュ",
@@ -102801,5 +102741,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T12:24:59.302673+03:00"
+  "last_check": "2026-12-30T12:35:55.140038+03:00"
 }
