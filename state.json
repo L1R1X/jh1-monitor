@@ -57730,6 +57730,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh174512268": {
+      "uid": "jh174512268",
+      "name": "ロブルアー バベコンジャイアント 2.5g #2 レッドグロー",
+      "price": "810 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174512268",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh174512263": {
       "uid": "jh174512263",
       "name": "ロブルアー バベコン 0.6g #G5 KP",
@@ -68630,6 +68640,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh165215060": {
+      "uid": "jh165215060",
+      "name": "FPBルアーズ ナイアス 3.0g #13 つぶつぶグリーン",
+      "price": "655 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165215060",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh165215048": {
       "uid": "jh165215048",
       "name": "FPBルアーズ ナイアス 3.0g #12 つぶつぶブラウン",
@@ -68655,6 +68675,16 @@
       "name": "FPBルアーズ ナイアス 3.0g #9 黄蜜柑(キミカン)",
       "price": "655 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165213828",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh165210478": {
+      "uid": "jh165210478",
+      "name": "FPBルアーズ ナイアス 3.0g #8 グリンピ",
+      "price": "655 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=165210478",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102791,5 +102821,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T07:45:30.560064+03:00"
+  "last_check": "2026-12-30T07:55:25.575047+03:00"
 }
