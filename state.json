@@ -88800,26 +88800,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh140259482": {
-      "uid": "jh140259482",
-      "name": "ValkeIN ハイバースト1.4g #9 ブラウン",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140259482",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh140259470": {
-      "uid": "jh140259470",
-      "name": "ValkeIN ハイバースト1.4g #8 ピンク",
-      "price": "475 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=140259470",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh140259466": {
       "uid": "jh140259466",
       "name": "ValkeIN ハイバースト1.4g #7 オレンジ",
@@ -90015,26 +89995,6 @@
       "name": "FOREST FIX フィックス 0.7g #NO.13 サンドブラウン",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=139034119",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh139034087": {
-      "uid": "jh139034087",
-      "name": "FOREST FIX フィックス 0.7g #NO.12 オレンジウグイス",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=139034087",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh139034073": {
-      "uid": "jh139034073",
-      "name": "FOREST FIX フィックス 0.7g #NO.11 グラスオリーブ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=139034073",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102831,5 +102791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T07:25:56.749632+03:00"
+  "last_check": "2026-12-30T07:36:29.158863+03:00"
 }
