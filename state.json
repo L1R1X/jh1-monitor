@@ -9723,7 +9723,7 @@
     "jh192175084": {
       "uid": "jh192175084",
       "name": "ロブルアー バベルV3 0.8g #LT15 ずぼら社畜生活",
-      "price": "525 ¥(税込)",
+      "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192175084",
       "shop": "JH",
       "extra": "",
@@ -29385,6 +29385,16 @@
       "name": "ロブルアー バベルV3 0.8g #LT10 ずぼらの夜明け",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187627856",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187627473": {
+      "uid": "jh187627473",
+      "name": "ロブルアー バベルV3 0.38g #LT10 ずぼらの夜明け",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187627473",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102841,5 +102851,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T05:34:56.145566+03:00"
+  "last_check": "2026-12-30T05:46:10.264111+03:00"
 }
