@@ -57830,16 +57830,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh174270913": {
-      "uid": "jh174270913",
-      "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #10 ペレットチョコレート",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=174270913",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh174270911": {
       "uid": "jh174270911",
       "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #9 黄蜜柑(キミカン)",
@@ -68285,16 +68275,6 @@
       "name": "FPBルアーズ ナイアス 3.0g #3 撫子(ナデシコ)",
       "price": "655 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165209004",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165208810": {
-      "uid": "jh165208810",
-      "name": "FPBルアーズ ナイアス 3.0g #2 黒狛（クロコマ）",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165208810",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -89680,16 +89660,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138954729": {
-      "uid": "jh138954729",
-      "name": "ムカイ POGO38 HS #チカチカペレット",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138954729",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138954728": {
       "uid": "jh138954728",
       "name": "ムカイ POGO38 HS #ウイニングブラウン",
@@ -102251,5 +102221,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T20:44:21.937939+03:00"
+  "last_check": "2026-12-30T20:55:17.893405+03:00"
 }
