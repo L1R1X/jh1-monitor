@@ -57730,16 +57730,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh174512268": {
-      "uid": "jh174512268",
-      "name": "ロブルアー バベコンジャイアント 2.5g #2 レッドグロー",
-      "price": "810 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=174512268",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh174512263": {
       "uid": "jh174512263",
       "name": "ロブルアー バベコン 0.6g #G5 KP",
@@ -68640,16 +68630,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh165215060": {
-      "uid": "jh165215060",
-      "name": "FPBルアーズ ナイアス 3.0g #13 つぶつぶグリーン",
-      "price": "655 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165215060",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh165215048": {
       "uid": "jh165215048",
       "name": "FPBルアーズ ナイアス 3.0g #12 つぶつぶブラウン",
@@ -68670,31 +68650,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh165214013": {
-      "uid": "jh165214013",
-      "name": "FPBルアーズ ナイアス 3.0g #10 ペレットチョコレート",
-      "price": "740 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165214013",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh165213828": {
       "uid": "jh165213828",
       "name": "FPBルアーズ ナイアス 3.0g #9 黄蜜柑(キミカン)",
       "price": "655 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165213828",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh165210478": {
-      "uid": "jh165210478",
-      "name": "FPBルアーズ ナイアス 3.0g #8 グリンピ",
-      "price": "655 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=165210478",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -88800,6 +88760,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh140259482": {
+      "uid": "jh140259482",
+      "name": "ValkeIN ハイバースト1.4g #9 ブラウン",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140259482",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh140259470": {
+      "uid": "jh140259470",
+      "name": "ValkeIN ハイバースト1.4g #8 ピンク",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=140259470",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh140259466": {
       "uid": "jh140259466",
       "name": "ValkeIN ハイバースト1.4g #7 オレンジ",
@@ -89995,6 +89975,26 @@
       "name": "FOREST FIX フィックス 0.7g #NO.13 サンドブラウン",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=139034119",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh139034087": {
+      "uid": "jh139034087",
+      "name": "FOREST FIX フィックス 0.7g #NO.12 オレンジウグイス",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=139034087",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh139034073": {
+      "uid": "jh139034073",
+      "name": "FOREST FIX フィックス 0.7g #NO.11 グラスオリーブ",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=139034073",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102791,5 +102791,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-30T07:36:29.158863+03:00"
+  "last_check": "2026-12-30T07:45:30.560064+03:00"
 }
