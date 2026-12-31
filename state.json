@@ -49323,10 +49323,10 @@
     "jh179949277": {
       "uid": "jh179949277",
       "name": "TIMON TC レイゲン DR #キャン花水月",
-      "price": "1,360 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=179949277",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -51595,16 +51595,6 @@
       "name": "ロデオクラフト シャドウアタッカーJr 1.8g #88 薄チャ/グリーンブラウン",
       "price": "615 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178603276",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh178603275": {
-      "uid": "jh178603275",
-      "name": "ロデオクラフト シャドウアタッカーJr 1.8g #87 Mチョコ/グリーンブラン",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=178603275",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102511,5 +102501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T08:05:12.128633+03:00"
+  "last_check": "2026-12-31T08:15:20.916537+03:00"
 }
