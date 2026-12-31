@@ -7500,6 +7500,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192819468": {
+      "uid": "jh192819468",
+      "name": "ロデオクラフト BF 0.5g #ゲンちゃんブラウニー【FORODOX】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192819468",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192819382": {
       "uid": "jh192819382",
       "name": "ロデオクラフト ノア NOA 1.8g #クズブルー【FORODOX】",
@@ -8505,16 +8515,6 @@
       "name": "Deep Paradox タイソン 1.6g #3 コバユウの金",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192650908",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192650897": {
-      "uid": "jh192650897",
-      "name": "Deep Paradox タイソン 1.6g #2 2022松本カラー",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192650897",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -30670,6 +30670,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186655198": {
+      "uid": "jh186655198",
+      "name": "VANFOOK フックストッカー ST-288BK",
+      "price": "3,300 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186655198",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186642463": {
       "uid": "jh186642463",
       "name": "なぶら家 CHIP チップ 0.8g #金萬【HERO'S】",
@@ -42000,6 +42010,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh182340112": {
+      "uid": "jh182340112",
+      "name": "ムカイ トレモ スリム28MR SS 細軸仕様#10 #スイカちゃん",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=182340112",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh182340107": {
       "uid": "jh182340107",
       "name": "ムカイ トレモ スリム28MR SS 細軸仕様#10 #チカチカ",
@@ -51300,6 +51320,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh178631188": {
+      "uid": "jh178631188",
+      "name": "サウリブ Shaath P シャース ピー 1.4g #8 シルバー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178631188",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh178631184": {
       "uid": "jh178631184",
       "name": "サウリブ Shaath P シャース ピー 1.4g #7 ゴールドグリーン",
@@ -51355,6 +51385,16 @@
       "name": "サウリブ Shaath P シャース ピー 1.4g #2 オレ金",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=178631174",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh178631171": {
+      "uid": "jh178631171",
+      "name": "サウリブ Shaath P シャース ピー 1.4g #1 ゴールド",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=178631171",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -92120,6 +92160,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh135180267": {
+      "uid": "jh135180267",
+      "name": "サウリブ Shaath シャース 1.3g #SD002 シルバー",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=135180267",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh135180265": {
+      "uid": "jh135180265",
+      "name": "サウリブ Shaath シャース 1.3g #SD001 ゴールド",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=135180265",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh134192331": {
       "uid": "jh134192331",
       "name": "TIMON ちびパニクラSR #神グリーングロー",
@@ -96645,6 +96705,16 @@
       "name": "ロデオクラフト BF 0.5g #17 グロー（夜光）",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=117203171",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh117203148": {
+      "uid": "jh117203148",
+      "name": "ロデオクラフト BF 0.5g #13 ブラック",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=117203148",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102191,5 +102261,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T03:36:23.653585+03:00"
+  "last_check": "2026-12-31T03:45:16.766225+03:00"
 }
