@@ -2310,26 +2310,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh194355991": {
-      "uid": "jh194355991",
-      "name": "エバーグリーン クラッシュダイバー 40F #49 スモーキーオリーブ",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194355991",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194355988": {
-      "uid": "jh194355988",
-      "name": "エバーグリーン クラッシュダイバー 40F #48 サイティングシルバー",
-      "price": "1,280 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194355988",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh194355980": {
       "uid": "jh194355980",
       "name": "エバーグリーン クラッシュダイバー 40F #47 シルバーサイド",
@@ -8400,6 +8380,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192652921": {
+      "uid": "jh192652921",
+      "name": "ロデオクラフト モカDR F 2HOOK #オレンジクラウン【1091】",
+      "price": "1,595 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192652921",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192652913": {
       "uid": "jh192652913",
       "name": "アンデッドファクトリー レム 23FSR #MS06S",
@@ -10200,6 +10190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh191991579": {
+      "uid": "jh191991579",
+      "name": "ムカイ 鯱 シャチホコ 23S#レッドバグ【有頂天】",
+      "price": "1,520 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191991579",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh191991237": {
       "uid": "jh191991237",
       "name": "ムカイ UpWard残無35S #琥珀【有頂天】",
@@ -11895,6 +11895,26 @@
       "name": "ウォーターランド アルミん 5.0g #OK オレキン",
       "price": "850 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191650562",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191650546": {
+      "uid": "jh191650546",
+      "name": "ウォーターランド アルミん 4.3g #OK オレキン",
+      "price": "750 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191650546",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh191650514": {
+      "uid": "jh191650514",
+      "name": "ウォーターランド アルミん 3.4g #OK オレキン",
+      "price": "700 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=191650514",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -25390,6 +25410,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188563171": {
+      "uid": "jh188563171",
+      "name": "SHIMANO カーディフ ダイバライズ 45F#001 クリアダイブ",
+      "price": "1,216 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188563171",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188555930": {
       "uid": "jh188555930",
       "name": "ValkeIN HAZE NANO SS #ツブラッシュ・マウンテン",
@@ -29670,6 +29700,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh187306092": {
+      "uid": "jh187306092",
+      "name": "なぶら家 転ニョロ S#NO.7 スプラッシュクリアVer",
+      "price": "1,550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187306092",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh187306080": {
       "uid": "jh187306080",
       "name": "なぶら家 転ニョロ S#NO.５鵺(ヌエ)GG",
@@ -29705,6 +29745,16 @@
       "name": "なぶら家 転ニョロ F #NO.8 High Sauce UV",
       "price": "1,550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187305964",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187305934": {
+      "uid": "jh187305934",
+      "name": "なぶら家 転ニョロ F #NO.5 鵺(ヌエ)GG",
+      "price": "1,550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187305934",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -39710,6 +39760,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh183308773": {
+      "uid": "jh183308773",
+      "name": "オフィスユーカリ B-SPARK 2.5g #26 森チョコ",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183308773",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh183308767": {
       "uid": "jh183308767",
       "name": "オフィスユーカリ B-SPARK 2.5g #25 アイアンソール",
@@ -39870,11 +39930,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh183122094": {
+      "uid": "jh183122094",
+      "name": "deps サーキットバイブ トラウトモデル 3.5g #05 からし",
+      "price": "855 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183122094",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh183122090": {
       "uid": "jh183122090",
       "name": "deps サーキットバイブ トラウトモデル 3.5g #04 Mチョコ/グリーンブラウン",
       "price": "855 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183122090",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183122084": {
+      "uid": "jh183122084",
+      "name": "deps サーキットバイブ トラウトモデル 3.5g #03 茶銀",
+      "price": "855 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183122084",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -57920,6 +58000,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh174270913": {
+      "uid": "jh174270913",
+      "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #10 ペレットチョコレート",
+      "price": "740 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=174270913",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh174270911": {
       "uid": "jh174270911",
       "name": "FPBルアーズ ナイアス 2.0g TitaniumHead #9 黄蜜柑(キミカン)",
@@ -60210,6 +60300,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh171900558": {
+      "uid": "jh171900558",
+      "name": "ウォーターランド アルミん 3.4g #B11 ダークグリーン",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171900558",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh171900534": {
+      "uid": "jh171900534",
+      "name": "ウォーターランド アルミん 3.4g #B08 カラシ",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=171900534",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh171900337": {
       "uid": "jh171900337",
       "name": "ウォーターランド アルミん 2.5g #B14 アルミ",
@@ -60475,16 +60585,6 @@
       "name": "DAYSPROUT ディスプラウト ガメクラ F #一撃パンダ",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=171650931",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh171650806": {
-      "uid": "jh171650806",
-      "name": "DAYSPROUT ディスプラウト ガメクラ F #マットピンクグロー",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=171650806",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -73795,6 +73895,16 @@
       "name": "ウォーターランド アルミん 3.4g #C01 グリーン/ブラウンカモ",
       "price": "700 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=157892232",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh157892202": {
+      "uid": "jh157892202",
+      "name": "ウォーターランド アルミん 3.4g #B13 レンガ",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=157892202",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102411,5 +102521,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T03:56:05.629583+03:00"
+  "last_check": "2026-12-31T04:06:37.483855+03:00"
 }
