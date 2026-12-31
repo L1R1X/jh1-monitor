@@ -13310,16 +13310,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh191140498": {
-      "uid": "jh191140498",
-      "name": "ValkeIN ブラックブラスト 1.8g #CHG3【CGカラー】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191140498",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh191140486": {
       "uid": "jh191140486",
       "name": "ValkeIN ハイバースト1.6g #CHG5【CGカラー】",
@@ -58800,6 +58790,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh173482271": {
+      "uid": "jh173482271",
+      "name": "X-BRAID ハイエンドフロロ 80yds #0.6号（3.5lb）",
+      "price": "1,880 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=173482271",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh173482247": {
       "uid": "jh173482247",
       "name": "X-BRAID ハイエンドフロロ 80yds #0.5号（2.8lb）",
@@ -102311,5 +102311,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T16:56:44.881046+03:00"
+  "last_check": "2026-12-31T17:06:46.696871+03:00"
 }
