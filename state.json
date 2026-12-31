@@ -170,6 +170,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh195420829": {
+      "uid": "jh195420829",
+      "name": "ValkeIN ブラックブラスト 2.2g #グリーンチャート【1091】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=195420829",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh195420785": {
       "uid": "jh195420785",
       "name": "ValkeIN ブラックブラスト 1.3g #グリーンチャート 【1091】",
@@ -8390,16 +8400,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192652921": {
-      "uid": "jh192652921",
-      "name": "ロデオクラフト モカDR F 2HOOK #オレンジクラウン【1091】",
-      "price": "1,595 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192652921",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192652913": {
       "uid": "jh192652913",
       "name": "アンデッドファクトリー レム 23FSR #MS06S",
@@ -9550,6 +9550,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192175658": {
+      "uid": "jh192175658",
+      "name": "ロブルアー BABELWZ zero 0.55g #LT16 ずぼらの片思い",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192175658",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192175628": {
       "uid": "jh192175628",
       "name": "ロブルアー バベルエース 1.1g #LT12 頂鱒の素Gグロー",
@@ -9565,6 +9575,16 @@
       "name": "ロブルアー バベルエース 1.1g #LT17 ずぼら〇薬",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192175621",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192175602": {
+      "uid": "jh192175602",
+      "name": "ロブルアー バベルエース 0.7g #LT12 頂鱒の素Gグロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192175602",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -10175,16 +10195,6 @@
       "name": "ムカイ 鯱 シャチホコ 23S#マイティパール【有頂天】",
       "price": "1,520 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=191991582",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh191991579": {
-      "uid": "jh191991579",
-      "name": "ムカイ 鯱 シャチホコ 23S#レッドバグ【有頂天】",
-      "price": "1,520 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=191991579",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -15190,6 +15200,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190932652": {
+      "uid": "jh190932652",
+      "name": "なぶら家 accuracy アキュラシー0.9g #NO.83 青角",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190932652",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190932649": {
       "uid": "jh190932649",
       "name": "なぶら家 accuracy アキュラシー0.9g #NO.82 銀角",
@@ -15250,6 +15270,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190932614": {
+      "uid": "jh190932614",
+      "name": "なぶら家 accuracy アキュラシー0.9g #NO.76 フラッシュピンク",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190932614",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190932609": {
       "uid": "jh190932609",
       "name": "なぶら家 accuracy アキュラシー0.9g #NO.75 銀の匙",
@@ -15265,6 +15295,16 @@
       "name": "なぶら家 accuracy アキュラシー0.9g #NO.74 金の匙",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190932608",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh190932597": {
+      "uid": "jh190932597",
+      "name": "なぶら家 accuracy アキュラシー0.9g #NO.53 ゴージャスペレットグロー",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190932597",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -31460,6 +31500,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh186303710": {
+      "uid": "jh186303710",
+      "name": "ValkeIN ハイバースト1.3g #PSLT7 リミテッドシルバーUV/Wブラウン",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186303710",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh186303700": {
       "uid": "jh186303700",
       "name": "ValkeIN ハイバースト1.3g #PSLT6 リミテッドゴールドUV/ブラック",
@@ -37175,6 +37225,16 @@
       "name": "ロブルアー バベルV3 0.8g #2 レッドグロー",
       "price": "545 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=184194301",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh184194296": {
+      "uid": "jh184194296",
+      "name": "ロブルアー バベルV3 0.8g #1 枝豆グロー",
+      "price": "545 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=184194296",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -46525,6 +46585,16 @@
       "name": "ValkeIN ブラックブラスト 1.8g #77 アイスブルー",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180824103",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180824093": {
+      "uid": "jh180824093",
+      "name": "ValkeIN ブラックブラスト 1.8g #74 ゴールデンブラウン",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180824093",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -66880,6 +66950,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh166165643": {
+      "uid": "jh166165643",
+      "name": "ロブルアー バベコン 0.6g #30 カラコン",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165643",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh166165628": {
       "uid": "jh166165628",
       "name": "ロブルアー バベコン 0.6g #29 ロブスター",
@@ -66945,6 +67025,26 @@
       "name": "ロブルアー バベコン 0.6g #G1 RP",
       "price": "715 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=166165520",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166165369": {
+      "uid": "jh166165369",
+      "name": "ロブルアー バベコン 0.6g #5 凸ポングロー",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165369",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh166165327": {
+      "uid": "jh166165327",
+      "name": "ロブルアー バベコン 0.6g #1 枝豆グロー",
+      "price": "715 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=166165327",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -76640,6 +76740,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155682803": {
+      "uid": "jh155682803",
+      "name": "ロブルアー BABELWZ 1.2g #21 しもペナ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155682803",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155682784": {
       "uid": "jh155682784",
       "name": "ロブルアー BABELWZ 1.2g #G5 GP5",
@@ -76740,6 +76850,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh155682724": {
+      "uid": "jh155682724",
+      "name": "ロブルアー BABELWZ zero 0.55g #22 麒麟",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155682724",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155682718": {
+      "uid": "jh155682718",
+      "name": "ロブルアー BABELWZ zero 0.55g #21 しもペナ",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155682718",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh155682711": {
       "uid": "jh155682711",
       "name": "ロブルアー BABELWZ zero 0.55g #G5 GP5",
@@ -76775,6 +76905,16 @@
       "name": "ロブルアー BABELWZ zero 0.55g #9 キンバク",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=155672747",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh155672739": {
+      "uid": "jh155672739",
+      "name": "ロブルアー BABELWZ zero 0.55g #5 凸ポングロー",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=155672739",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -91290,6 +91430,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh136399946": {
+      "uid": "jh136399946",
+      "name": "ValkeIN ハイバースト1.3g #LT7 イエロー/ブラック",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=136399946",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh136399925": {
       "uid": "jh136399925",
       "name": "ValkeIN ハイバースト1.3g #LT4 グリーンフィニッシュ",
@@ -102261,5 +102411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T03:45:16.766225+03:00"
+  "last_check": "2026-12-31T03:56:05.629583+03:00"
 }
