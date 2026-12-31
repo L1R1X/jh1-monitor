@@ -24240,16 +24240,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188899008": {
-      "uid": "jh188899008",
-      "name": "ValkeIN ブラックブラスト 2.2g #63 カニバルグローゴールド",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188899008",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188899003": {
       "uid": "jh188899003",
       "name": "ValkeIN ブラックブラスト 2.2g #49 ターニンググリーン",
@@ -28795,6 +28785,16 @@
       "name": "ムカイ POGOリリーサー #クワトロピンク",
       "price": "4,980 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=187834844",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh187834838": {
+      "uid": "jh187834838",
+      "name": "ムカイ POGOリリーサー #クワトログリーン",
+      "price": "4,980 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=187834838",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102411,5 +102411,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T11:45:55.556302+03:00"
+  "last_check": "2026-12-31T11:55:28.395400+03:00"
 }
