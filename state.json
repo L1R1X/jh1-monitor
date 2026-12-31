@@ -85270,26 +85270,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh146507000": {
-      "uid": "jh146507000",
-      "name": "TIMON DEKABUNG デカブング 1.0g #171 ソリッドオレンジグロー",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146507000",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh146506998": {
-      "uid": "jh146506998",
-      "name": "TIMON DEKABUNG デカブング 1.0g #170 Wグローオレンジ/ピンク",
-      "price": "615 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=146506998",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh146506995": {
       "uid": "jh146506995",
       "name": "TIMON DEKABUNG デカブング 1.0g #169 Wグローオレンジ/チャート",
@@ -94200,6 +94180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh127984448": {
+      "uid": "jh127984448",
+      "name": "ValkeIN ハイバースト1.3g #GLT2 ジャポネスク",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=127984448",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh127984431": {
       "uid": "jh127984431",
       "name": "ValkeIN ハイバースト1.3g #GLT1 アナグラムバグ",
@@ -94795,6 +94785,16 @@
       "name": "FOREST FIX フィックス 2.5g #NO.14 カラスミ",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=127549160",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh127549157": {
+      "uid": "jh127549157",
+      "name": "FOREST FIX フィックス 2.5g #NO.13 オレンジウグイス",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=127549157",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102481,5 +102481,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T08:37:17.296538+03:00"
+  "last_check": "2026-12-31T08:46:08.206568+03:00"
 }
