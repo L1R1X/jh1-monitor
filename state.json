@@ -90810,16 +90810,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138111342": {
-      "uid": "jh138111342",
-      "name": "ValkeIN クーガ NANO #コアグリーン",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138111342",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138045176": {
       "uid": "jh138045176",
       "name": "オフィスユーカリ B-SPARK 2.0g #10 Dオリーブ",
@@ -102581,5 +102571,5 @@
       "tag": ""
     }
   },
-  "last_check": "2026-12-31T05:44:40.805441+03:00"
+  "last_check": "2026-12-31T05:54:26.198657+03:00"
 }
