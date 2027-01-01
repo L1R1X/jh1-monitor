@@ -25120,16 +25120,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh188604171": {
-      "uid": "jh188604171",
-      "name": "DAIWA ワブクラJr.25SS SR#レッドグローライン",
-      "price": "1,235 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=188604171",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh188604158": {
       "uid": "jh188604158",
       "name": "DAIWA ワブクラJr.25SS SR#グリパRGスカッパノン",
@@ -102001,5 +101991,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-01T16:56:21.827186+03:00"
+  "last_check": "2027-01-01T17:06:56.537538+03:00"
 }
