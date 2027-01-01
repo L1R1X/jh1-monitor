@@ -39000,16 +39000,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh183527243": {
-      "uid": "jh183527243",
-      "name": "Deep Paradox KID 0.6g #3 南国ナッポー",
-      "price": "600 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183527243",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh183527240": {
       "uid": "jh183527240",
       "name": "Deep Paradox KID 0.6g #2 パパイヤン",
@@ -102041,5 +102031,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-01T13:56:22.168784+03:00"
+  "last_check": "2027-01-01T14:06:41.849058+03:00"
 }
