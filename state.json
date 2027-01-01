@@ -16370,16 +16370,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh190721033": {
-      "uid": "jh190721033",
-      "name": "DAIWA プレッソロッドスタンドαブースターキット",
-      "price": "2,290 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190721033",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh190720989": {
       "uid": "jh190720989",
       "name": "DAIWA プレッソロッドスタンドα452 ガンメタ",
@@ -38995,6 +38985,16 @@
       "name": "Deep Paradox KID 0.6g #4 脱法スパイス",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183527251",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183527243": {
+      "uid": "jh183527243",
+      "name": "Deep Paradox KID 0.6g #3 南国ナッポー",
+      "price": "600 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183527243",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102031,5 +102031,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-01T14:06:41.849058+03:00"
+  "last_check": "2027-01-01T14:16:23.223975+03:00"
 }
