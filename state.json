@@ -64070,51 +64070,11 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh167890532": {
-      "uid": "jh167890532",
-      "name": "サウリブ Shaath Fe フィー 0.6g #012 クリームラメ",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890532",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167890507": {
-      "uid": "jh167890507",
-      "name": "サウリブ Shaath Fe フィー 0.6g #011 かげぼうし",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890507",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167890478": {
-      "uid": "jh167890478",
-      "name": "サウリブ Shaath Fe フィー 0.6g #010 いなご",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890478",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh167890438": {
       "uid": "jh167890438",
       "name": "サウリブ Shaath Fe フィー 0.6g #009 やまかがし",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167890438",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167890403": {
-      "uid": "jh167890403",
-      "name": "サウリブ Shaath Fe フィー 0.6g #008 ひねとうがらし",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167890403",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -94010,16 +93970,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh122885568": {
-      "uid": "jh122885568",
-      "name": "TIMON タップダンサー #ショボクレレッドグロー",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=122885568",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh122885545": {
       "uid": "jh122885545",
       "name": "TIMON タップダンサー #ショボクレグロー",
@@ -97005,16 +96955,6 @@
       "name": "クレハ シーガーグランドマックスFX 0.5号 60M",
       "price": "2,240 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=108441413",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh108441392": {
-      "uid": "jh108441392",
-      "name": "クレハ シーガーグランドマックスFX 0.4号 60M",
-      "price": "2,240 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108441392",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100431,5 +100371,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T16:45:45.503710+03:00"
+  "last_check": "2027-01-02T16:56:06.899073+03:00"
 }
