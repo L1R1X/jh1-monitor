@@ -2300,6 +2300,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194412733": {
+      "uid": "jh194412733",
+      "name": "1089工房 さかさにょろ SLIM 70XS #1 クリアー",
+      "price": "1,760 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194412733",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194356026": {
       "uid": "jh194356026",
       "name": "エバーグリーン クラッシュダイバー 40F #53 コハク",
@@ -8285,6 +8295,16 @@
       "name": "ValkeIN クーガ ハイドラ S #マットレッドグロー",
       "price": "1,760 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192653890",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh192653873": {
+      "uid": "jh192653873",
+      "name": "ValkeIN クーガ ハイドラ S #ポンダリンオレンジ",
+      "price": "1,760 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192653873",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -25160,6 +25180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188604171": {
+      "uid": "jh188604171",
+      "name": "DAIWA ワブクラJr.25SS SR#レッドグローライン",
+      "price": "1,235 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188604171",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188604158": {
       "uid": "jh188604158",
       "name": "DAIWA ワブクラJr.25SS SR#グリパRGスカッパノン",
@@ -39065,6 +39095,16 @@
       "name": "Deep Paradox KID 0.6g #1 イケオレ!",
       "price": "600 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=183527221",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh183507512": {
+      "uid": "jh183507512",
+      "name": "スミス 団子魚 DR-Low #12.アーベントロートRG",
+      "price": "1,330 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=183507512",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -68013,10 +68053,10 @@
     "jh165537651": {
       "uid": "jh165537651",
       "name": "アングラーズシステム ドーナ DOHNA 2.5g #放流オレピン【1091】",
-      "price": null,
+      "price": "590 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=165537651",
       "shop": "JH",
-      "extra": "распродано",
+      "extra": "",
       "prefiltered": true,
       "tag": ""
     },
@@ -70765,6 +70805,16 @@
       "name": "ロデオクラフト ノア NOA-L 0.4g #23 サンドベージュ(マット)",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=162285931",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh162285857": {
+      "uid": "jh162285857",
+      "name": "ロデオクラフト ノア NOA-L 0.4g #21 ブラック(マット)",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=162285857",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -102321,5 +102371,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T11:46:15.805786+03:00"
+  "last_check": "2027-01-02T11:54:58.250271+03:00"
 }
