@@ -83,10 +83,10 @@
     "jh195457137": {
       "uid": "jh195457137",
       "name": "DeepParadox/城峰オリカラ グラビティ 1.35g",
-      "price": "700 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=195457137",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -1385,16 +1385,6 @@
       "name": "1089工房 さかさにょろ SLIM 45FS #カフェシャレッドグロー【1091】",
       "price": "1,650 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=194527790",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh194527775": {
-      "uid": "jh194527775",
-      "name": "ValkeIN ブラックブラスト 1.8g #メロンソーダ【1091】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=194527775",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -18995,16 +18985,6 @@
       "name": "TIMON ペピーノ MR-SS #MSTカルテットチャート",
       "price": "1,235 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=189877160",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh189824410": {
-      "uid": "jh189824410",
-      "name": "スミス 団子魚 DR-Low #18 バシリスク",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=189824410",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -38390,16 +38370,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh183507473": {
-      "uid": "jh183507473",
-      "name": "スミス 団子魚 DR-Low #03.エレクトリックRG",
-      "price": "1,330 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=183507473",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh183507212": {
       "uid": "jh183507212",
       "name": "スミス 団子魚 DR-Low #01.クリアー",
@@ -40003,10 +39973,10 @@
     "jh183013488": {
       "uid": "jh183013488",
       "name": "アンデッドファクトリー ヘルドライブ 44FS #マッドハウス",
-      "price": "1,520 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=183013488",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -42000,6 +41970,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh181703520": {
+      "uid": "jh181703520",
+      "name": "ロデオクラフト にゃんプップ ラトルin #4 クリアーホロ",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181703520",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh181703518": {
+      "uid": "jh181703518",
+      "name": "ロデオクラフト にゃんプップ ラトルin #3 クリアーピンク",
+      "price": "1,650 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=181703518",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh181703512": {
       "uid": "jh181703512",
       "name": "ロデオクラフト にゃんプップ ラトルin #2 クリアー(マット)",
@@ -43805,26 +43795,6 @@
       "name": "LEVITATION チューニングラインローラー ダイワ18系用 #ガンメタ",
       "price": "7,700 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181106590",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181106253": {
-      "uid": "jh181106253",
-      "name": "LEVITATION チューニングラインローラー シマノ用 #ブルー",
-      "price": "8,800 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181106253",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181106238": {
-      "uid": "jh181106238",
-      "name": "LEVITATION チューニングラインローラー シマノ用 #パープル",
-      "price": "8,800 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181106238",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -100531,5 +100501,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T16:06:28.035871+03:00"
+  "last_check": "2027-01-02T16:15:04.022328+03:00"
 }
