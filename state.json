@@ -15410,6 +15410,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh190932467": {
+      "uid": "jh190932467",
+      "name": "なぶら家 accuracy アキュラシー0.9g #NO.4 AZUKI",
+      "price": "505 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=190932467",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh190931443": {
       "uid": "jh190931443",
       "name": "ValkeIN ブラックブラスト 1.8g #CRM5 ローズ",
@@ -24070,6 +24080,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh188899008": {
+      "uid": "jh188899008",
+      "name": "ValkeIN ブラックブラスト 2.2g #63 カニバルグローゴールド",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=188899008",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh188899003": {
       "uid": "jh188899003",
       "name": "ValkeIN ブラックブラスト 2.2g #49 ターニンググリーン",
@@ -31645,6 +31665,16 @@
       "name": "ロブルアー S-Plug スプラグ 2.2g #ゴールドエンド【1091】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186174359",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh186174353": {
+      "uid": "jh186174353",
+      "name": "ロブルアー S-Plug スプラグ 2.2g #放流オレピン 【1091】",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=186174353",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -46335,6 +46365,16 @@
       "name": "neo-STYLE NST ボトムキラー 0.4g #4 グリーンティー",
       "price": "450 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=180847235",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh180824205": {
+      "uid": "jh180824205",
+      "name": "ValkeIN ブラックブラスト 1.8g #84 シューティングスター",
+      "price": "525 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=180824205",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -72230,6 +72270,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh158868523": {
+      "uid": "jh158868523",
+      "name": "FPBルアーズ ビーハート 2.8g #4 リリポップ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=158868523",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh158868521": {
       "uid": "jh158868521",
       "name": "FPBルアーズ ビーハート 2.8g #3 ロイヤルフレイム",
@@ -75415,6 +75465,16 @@
       "name": "ValkeIN ギガバースト 2.0g #27 シャインライムゴールド",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=156159410",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh156159407": {
+      "uid": "jh156159407",
+      "name": "ValkeIN ギガバースト 2.0g #26 ファイナルレッドゴールド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=156159407",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -79820,6 +79880,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh154170647": {
+      "uid": "jh154170647",
+      "name": "TIMON ティアロ1.6g #176 ヤジーセカンドゴールド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=154170647",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh154170631": {
       "uid": "jh154170631",
       "name": "TIMON ティアロ1.6g #175 ダイゴグリーンボー",
@@ -82625,6 +82695,16 @@
       "name": "TIMON ティアロ1.9g #175 ダイゴグリーンボー",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=148450708",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh148450699": {
+      "uid": "jh148450699",
+      "name": "TIMON ティアロ1.9g #161 ダイゴシークレットブルー",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=148450699",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -90830,11 +90910,31 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh137513215": {
+      "uid": "jh137513215",
+      "name": "TIMON ティアロ1.6g #162 ダイゴシークレットグロー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=137513215",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh137513126": {
       "uid": "jh137513126",
       "name": "TIMON ティアロ1.6g #160 ダイゴシークレットグリーン",
       "price": "465 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=137513126",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh137513052": {
+      "uid": "jh137513052",
+      "name": "TIMON ティアロ1.6g #159 ダイゴシークレットゴールド",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=137513052",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -97540,6 +97640,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh111584996": {
+      "uid": "jh111584996",
+      "name": "TIMON ティアロ1.6g #125 ダイゴマイトマッディー",
+      "price": "465 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=111584996",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh111584860": {
       "uid": "jh111584860",
       "name": "TIMON ティアロ1.6g #58 オレインボー",
@@ -99140,6 +99250,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh107408359": {
+      "uid": "jh107408359",
+      "name": "TIMON ティアロ1.6g #ダイゴマイトⅡ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=107408359",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh107408334": {
       "uid": "jh107408334",
       "name": "TIMON ティアロ1.6g #134 蛍光イエロー",
@@ -99175,6 +99295,16 @@
       "name": "TIMON ティアロ1.6g #31 ダークブラウン",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=107407835",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh107407812": {
+      "uid": "jh107407812",
+      "name": "TIMON ティアロ1.6g #15 赤金ヤマメ",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=107407812",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101050,6 +101180,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh96283265": {
+      "uid": "jh96283265",
+      "name": "TIMON ティアロ1.6g #126 エンドクロチャー",
+      "price": "475 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=96283265",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh96283222": {
       "uid": "jh96283222",
       "name": "TIMON ティアロ1.6g #98 エンドブラスター",
@@ -102001,5 +102141,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T11:15:27.218791+03:00"
+  "last_check": "2027-01-02T11:24:50.697122+03:00"
 }
