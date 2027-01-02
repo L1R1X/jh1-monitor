@@ -7410,16 +7410,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh192819638": {
-      "uid": "jh192819638",
-      "name": "ロデオクラフト BF 0.5g #SHOW【FORODOX】",
-      "price": "570 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192819638",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh192819590": {
       "uid": "jh192819590",
       "name": "ロデオクラフト BF 0.5g #ソルティマジョーラ改【FORODOX】",
@@ -8105,16 +8095,6 @@
       "name": "ロデオクラフト ノア NOA-B 2.2g #放流ボンバー【HERO'S】",
       "price": "550 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=192670077",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh192670001": {
-      "uid": "jh192670001",
-      "name": "ロデオクラフト ノア NOA 1.8g #蛍雪グロー【HERO'S】",
-      "price": "550 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=192670001",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -44305,16 +44285,6 @@
       "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #72 K.F Ⅵ",
       "price": "525 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=181116293",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh181116268": {
-      "uid": "jh181116268",
-      "name": "ロデオクラフト ジキル JEKYLL-L 0.6g #62 安塚リクエスト",
-      "price": "525 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=181116268",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101861,5 +101831,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T05:45:16.398212+03:00"
+  "last_check": "2027-01-02T05:55:51.488804+03:00"
 }
