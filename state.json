@@ -88460,16 +88460,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh138954731": {
-      "uid": "jh138954731",
-      "name": "ムカイ POGO38 HS #ナチュラルストーン",
-      "price": "1,425 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=138954731",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh138954729": {
       "uid": "jh138954729",
       "name": "ムカイ POGO38 HS #チカチカペレット",
@@ -100821,5 +100811,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T15:06:27.189619+03:00"
+  "last_check": "2027-01-02T15:15:53.836802+03:00"
 }
