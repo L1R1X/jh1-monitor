@@ -7420,6 +7420,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh192819638": {
+      "uid": "jh192819638",
+      "name": "ロデオクラフト BF 0.5g #SHOW【FORODOX】",
+      "price": "570 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=192819638",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh192819590": {
       "uid": "jh192819590",
       "name": "ロデオクラフト BF 0.5g #ソルティマジョーラ改【FORODOX】",
@@ -101731,5 +101741,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T10:44:40.974709+03:00"
+  "last_check": "2027-01-02T10:56:02.281378+03:00"
 }
