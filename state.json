@@ -2190,6 +2190,16 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh194412804": {
+      "uid": "jh194412804",
+      "name": "1089工房 さかさにょろ SLIM 70XS #12 レッドグロー",
+      "price": "1,760 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=194412804",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh194412801": {
       "uid": "jh194412801",
       "name": "1089工房 さかさにょろ SLIM 70XS #11 KIWI",
@@ -101831,5 +101841,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T05:55:51.488804+03:00"
+  "last_check": "2027-01-02T06:05:34.711662+03:00"
 }
