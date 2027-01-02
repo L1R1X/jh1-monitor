@@ -33,10 +33,10 @@
     "jh195457635": {
       "uid": "jh195457635",
       "name": "DAYSPROUT/城峰オリジナル EAGLE PLAYER GJ",
-      "price": "1,430 ¥(税込)",
+      "price": null,
       "link": "https://fishing-shop-jh.com/?pid=195457635",
       "shop": "JH",
-      "extra": "",
+      "extra": "распродано",
       "prefiltered": true,
       "tag": ""
     },
@@ -30265,16 +30265,6 @@
       "name": "なぶら家 accuracy アキュラシー1.2g #きりたんぽ【HERO'S】",
       "price": "505 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=186641880",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh186641853": {
-      "uid": "jh186641853",
-      "name": "なぶら家 accuracy アキュラシー1.2g #竿燈【HERO'S】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=186641853",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -64210,16 +64200,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh168340244": {
-      "uid": "jh168340244",
-      "name": "ValkeIN ギガバースト 2.0g #AJM9【安島SECRET】",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=168340244",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh168340227": {
       "uid": "jh168340227",
       "name": "ValkeIN ギガバースト 2.0g #AJM8【安島SECRET】",
@@ -65165,16 +65145,6 @@
       "name": "リングスター DMA1500SS #オリーブ",
       "price": "1,560 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=167602139",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh167571265": {
-      "uid": "jh167571265",
-      "name": "リングスター DMA1500SS #ブラック",
-      "price": "1,560 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=167571265",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -92040,16 +92010,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh130435858": {
-      "uid": "jh130435858",
-      "name": "なぶら家 accuracy アキュラシー1.2g #NO.15 TD1",
-      "price": "505 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=130435858",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh130435591": {
       "uid": "jh130435591",
       "name": "なぶら家 accuracy アキュラシー1.2g #NO.13 BINGO",
@@ -97670,16 +97630,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh108441429": {
-      "uid": "jh108441429",
-      "name": "クレハ シーガーグランドマックスFX 0.6号 60M",
-      "price": "2,240 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=108441429",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh108441413": {
       "uid": "jh108441413",
       "name": "クレハ シーガーグランドマックスFX 0.5号 60M",
@@ -98315,26 +98265,6 @@
       "name": "TIMON ティアロ1.6g #15 赤金ヤマメ",
       "price": "475 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=107407812",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh107219381": {
-      "uid": "jh107219381",
-      "name": "バリバス VARIVAS PEにシュッ!",
-      "price": "1,620 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=107219381",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh107218225": {
-      "uid": "jh107218225",
-      "name": "バリバス VARIVAS PEにシュッ!［プロ仕様］",
-      "price": "1,980 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=107218225",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -101161,5 +101091,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T13:46:31.127261+03:00"
+  "last_check": "2027-01-02T13:54:40.289516+03:00"
 }
