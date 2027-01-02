@@ -6500,16 +6500,6 @@
       "prefiltered": true,
       "tag": ""
     },
-    "jh193161129": {
-      "uid": "jh193161129",
-      "name": "ALFRED クリアアルフ 0.8g #T-05 撒き餌クリアベージュ",
-      "price": "805 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=193161129",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
     "jh193161101": {
       "uid": "jh193161101",
       "name": "ALFRED クリアアルフ 0.8g #T-02 フロッグクリアオリーブ",
@@ -16495,16 +16485,6 @@
       "name": "ムカイ 鯱 シャチホコ 23S#チカチカRG",
       "price": "1,425 ¥(税込)",
       "link": "https://fishing-shop-jh.com/?pid=190533710",
-      "shop": "JH",
-      "extra": "",
-      "prefiltered": true,
-      "tag": ""
-    },
-    "jh190531279": {
-      "uid": "jh190531279",
-      "name": "LEVITATION スプールスリーブ #グリーン（夜光）",
-      "price": "990 ¥(税込)",
-      "link": "https://fishing-shop-jh.com/?pid=190531279",
       "shop": "JH",
       "extra": "",
       "prefiltered": true,
@@ -70200,6 +70180,26 @@
       "prefiltered": true,
       "tag": ""
     },
+    "jh161875949": {
+      "uid": "jh161875949",
+      "name": "New Drawer Hunt GRANDE 1.0g #T-26 メイアン(グロー)",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=161875949",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
+    "jh161875946": {
+      "uid": "jh161875946",
+      "name": "New Drawer Hunt GRANDE 1.0g #T-25 ゴルカラ丸",
+      "price": "550 ¥(税込)",
+      "link": "https://fishing-shop-jh.com/?pid=161875946",
+      "shop": "JH",
+      "extra": "",
+      "prefiltered": true,
+      "tag": ""
+    },
     "jh161875936": {
       "uid": "jh161875936",
       "name": "New Drawer Hunt GRANDE 1.0g #T-24 2丁目",
@@ -100921,5 +100921,5 @@
       "tag": ""
     }
   },
-  "last_check": "2027-01-02T14:37:40.894657+03:00"
+  "last_check": "2027-01-02T14:46:06.822896+03:00"
 }
